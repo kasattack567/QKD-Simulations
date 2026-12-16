@@ -1,0 +1,33 @@
+{
+  "dataset_doi": "10.5281/zenodo.13921775",
+  "archive_md5": "bcb92010a9116f575851781436528eb0",
+  "baseline": {
+    "floor_bps": 1000.0,
+    "clock_hz": 1000000000.0,
+    "workers": 8,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.0",
+      "qosst-skr": "0.10.0",
+      "tno.quantum.communication.qkd_key_rate": "2.0.4"
+    },
+    "total_seconds": 38.77389550599992,
+    "completed": 105
+  },
+  "cached": {
+    "floor_bps": 1000.0,
+    "clock_hz": 1000000000.0,
+    "workers": 8,
+    "reuse_exact_rates": true,
+    "packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.17.0",
+      "qosst-skr": "0.10.0",
+      "tno.quantum.communication.qkd_key_rate": "2.0.4"
+    },
+    "total_seconds": 27.535867427999847,
+    "completed": 105
+  },
+  "identical_result_cases": 420,
+  "source_revision": "b9c34c0b2ccafa02e6d9261f9afd8ec842514b2a"
+}
