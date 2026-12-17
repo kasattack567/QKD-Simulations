@@ -18,4 +18,4 @@
   validate links before extending to all 105. Equal states and equal time are
   separate comparisons. Allocate network failure budgets across used hop blocks.
 - No library patched, no finite-key protocol ranking, no user results overwritten.
-- Memory unavailable; this repository is the durable record. Draft report pending.
+- Memory unavailable; this repository is the durable record. [Draft PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8) is open to main; nothing merged.
