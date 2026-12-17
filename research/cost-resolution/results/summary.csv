@@ -1,0 +1,3 @@
+step_km,cases,changed_resource_cases,equal_price_class_changes,max_relative_break_even_change,p95_relative_break_even_change
+0.25,16380,1052,0,0.08970047598970932,0.0009447778568636643
+0.125,16380,1169,0,0.19794085971387843,0.0018395470257105949
