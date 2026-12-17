@@ -1,0 +1,53 @@
+{
+  "python": "3.12.12",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5",
+    "qosst-skr": "0.10.0",
+    "tno.quantum.communication.qkd_key_rate": "2.0.4"
+  },
+  "floor_bps": 256.0,
+  "dv_clock_hz": 1000000000.0,
+  "cv_clock_hz": 1000000000.0,
+  "base_revision": "940607fa5be39e00065b2fdcc72c74fb88ccf759",
+  "profiler_source_revision": "7f12570fe38072d58b738ebd8296830b88cd7665",
+  "raw_sha256": "de006afb2a7d1964023e121ed7a47ad362972eecd5c9c41482e243c58c01bf06",
+  "note": "Unmodified upstream computation, cProfile overhead included; not benchmark wall time. Profiler exported to /tmp, so its own revision field was null.",
+  "cases": [
+    {
+      "topology": "TATANID",
+      "input_sha256": "1a9948bb9351811273e6fe1603874dcf2b5914ed60c7c00088c081ad143fa6ca",
+      "protocol": "dv",
+      "mode": "direct",
+      "analysis_seconds": 55.26808454499405,
+      "profile": "         10440622 function calls (10412783 primitive calls) in 55.265 seconds\n\n   Ordered by: cumulative time\n   List reduced from 435 to 20 due to restriction <20>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.002    0.002   55.267   55.267 topo_direct.py:85(analyse)\n      180    0.001    0.000   55.234    0.307 net_common.py:244(link_rate)\n      180    0.001    0.000   55.233    0.307 net_common.py:237(_cached)\n      180    0.006    0.000   55.230    0.307 net_common.py:248(<lambda>)\n      180    0.018    0.000   55.224    0.307 sens_common.py:140(dv_rate)\n      180    0.014    0.000   55.138    0.306 bb84.py:543(optimize_rate)\n      180    0.019    0.000   55.076    0.306 _minimize.py:54(minimize)\n      180    0.051    0.000   55.011    0.306 minimize_trustregion_constr.py:117(_minimize_trustregion_constr)\n      180    0.129    0.001   52.298    0.291 tr_interior_point.py:280(tr_interior_point)\n     1247    0.463    0.000   44.225    0.035 equality_constrained_sqp.py:17(equality_constrained_sqp)\n     2317    0.122    0.000   18.986    0.008 projections.py:295(projections)\n     7131    1.082    0.000   17.187    0.002 _construct.py:1217(_block)\n     2317    0.066    0.000   16.794    0.007 projections.py:96(augmented_system_projections)\n     2317    0.059    0.000   13.968    0.006 _construct.py:1171(block_array)\n     2137    0.291    0.000   13.844    0.006 tr_interior_point.py:131(gradient_and_jacobian)\n    38327    1.153    0.000   11.355    0.000 _compressed.py:30(__init__)\n16219/9268    0.849    0.000   10.162    0.001 _coo.py:32(__init__)\n     2137    0.075    0.000   10.117    0.005 canonical_constraint.py:296(jac)\n     9448    0.167    0.000    6.910    0.001 _index.py:29(__getitem__)\n    77716    1.031    0.000    6.691    0.000 _base.py:1525(_get_index_dtype)\n\n\n"
+    },
+    {
+      "topology": "TATANID",
+      "input_sha256": "1a9948bb9351811273e6fe1603874dcf2b5914ed60c7c00088c081ad143fa6ca",
+      "protocol": "dv",
+      "mode": "relay",
+      "analysis_seconds": 35.40049724200799,
+      "profile": "         13028929 function calls (12994934 primitive calls) in 35.399 seconds\n\n   Ordered by: cumulative time\n   List reduced from 409 to 20 due to restriction <20>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.021    0.021   35.400   35.400 topo_realscale_relays.py:98(analyse)\n      180    0.002    0.000   35.202    0.196 topo_realscale_relays.py:63(edge_relays_and_rate)\n      241    0.001    0.000   35.199    0.146 net_common.py:244(link_rate)\n      241    0.001    0.000   35.198    0.146 net_common.py:237(_cached)\n      196    0.002    0.000   35.191    0.180 net_common.py:248(<lambda>)\n      196    0.011    0.000   35.189    0.180 sens_common.py:140(dv_rate)\n      196    0.005    0.000   35.132    0.179 bb84.py:543(optimize_rate)\n      196    0.012    0.000   35.104    0.179 _minimize.py:54(minimize)\n      196    0.030    0.000   35.065    0.179 minimize_trustregion_constr.py:117(_minimize_trustregion_constr)\n      196    0.119    0.001   33.622    0.172 tr_interior_point.py:280(tr_interior_point)\n     1599    0.332    0.000   28.303    0.018 equality_constrained_sqp.py:17(equality_constrained_sqp)\n     2899    0.080    0.000   12.039    0.004 projections.py:295(projections)\n     8893    0.699    0.000   10.810    0.001 _construct.py:1217(_block)\n     2899    0.051    0.000   10.490    0.004 projections.py:96(augmented_system_projections)\n     2703    0.058    0.000    9.219    0.003 tr_interior_point.py:131(gradient_and_jacobian)\n     2899    0.035    0.000    8.535    0.003 _construct.py:1171(block_array)\n    47755    0.788    0.000    7.232    0.000 _compressed.py:30(__init__)\n     2703    0.060    0.000    6.665    0.002 canonical_constraint.py:296(jac)\n20293/11596    0.346    0.000    6.000    0.001 _coo.py:32(__init__)\n    11792    0.133    0.000    4.622    0.000 _index.py:29(__getitem__)\n\n\n"
+    },
+    {
+      "topology": "TATANID",
+      "input_sha256": "1a9948bb9351811273e6fe1603874dcf2b5914ed60c7c00088c081ad143fa6ca",
+      "protocol": "cv_het",
+      "mode": "direct",
+      "analysis_seconds": 1.568959823998739,
+      "profile": "         564017 function calls in 1.569 seconds\n\n   Ordered by: cumulative time\n   List reduced from 119 to 20 due to restriction <20>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.001    0.001    1.569    1.569 topo_direct.py:85(analyse)\n      180    0.001    0.000    1.565    0.009 net_common.py:244(link_rate)\n      180    0.001    0.000    1.564    0.009 net_common.py:237(_cached)\n      180    0.002    0.000    1.562    0.009 net_common.py:250(<lambda>)\n      180    0.064    0.000    1.560    0.009 sens_common.py:92(cv_rate)\n    21977    0.200    0.000    1.297    0.000 sens_common.py:110(neg)\n    21977    0.094    0.000    1.097    0.000 gaussian_trusted_heterodyne_asymptotic.py:41(skr)\n    21977    0.086    0.000    0.930    0.000 gaussian_trusted_heterodyne_asymptotic.py:69(_skr)\n    21977    0.489    0.000    0.753    0.000 gaussian_trusted_heterodyne_asymptotic.py:121(_holevo_bound)\n   109885    0.195    0.000    0.264    0.000 utils.py:24(g)\n      175    0.012    0.000    0.127    0.001 function_base.py:190(logspace)\n      175    0.010    0.000    0.118    0.001 _minimize.py:831(minimize_scalar)\n      175    0.015    0.000    0.106    0.001 function_base.py:24(linspace)\n      175    0.038    0.000    0.104    0.001 _optimize.py:2289(_minimize_scalar_bounded)\n    21977    0.074    0.000    0.090    0.000 gaussian_trusted_heterodyne_asymptotic.py:96(_iab)\n      179    0.088    0.000    0.088    0.000 {built-in method numpy.arange}\n   197793    0.086    0.000    0.086    0.000 {built-in method math.log2}\n   131862    0.073    0.000    0.073    0.000 {method 'pop' of 'dict' objects}\n      350    0.006    0.000    0.007    0.000 _optimize.py:185(is_finite_scalar)\n      350    0.001    0.000    0.006    0.000 fromnumeric.py:53(_wrapfunc)\n\n\n"
+    },
+    {
+      "topology": "TATANID",
+      "input_sha256": "1a9948bb9351811273e6fe1603874dcf2b5914ed60c7c00088c081ad143fa6ca",
+      "protocol": "cv_het",
+      "mode": "relay",
+      "analysis_seconds": 1.8345866480085533,
+      "profile": "         723840 function calls in 1.834 seconds\n\n   Ordered by: cumulative time\n   List reduced from 72 to 20 due to restriction <20>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.011    0.011    1.834    1.834 topo_realscale_relays.py:98(analyse)\n      180    0.002    0.000    1.718    0.010 topo_realscale_relays.py:63(edge_relays_and_rate)\n      241    0.001    0.000    1.715    0.007 net_common.py:244(link_rate)\n      241    0.001    0.000    1.714    0.007 net_common.py:237(_cached)\n      191    0.001    0.000    1.706    0.009 net_common.py:250(<lambda>)\n      191    0.049    0.000    1.704    0.009 sens_common.py:92(cv_rate)\n    24381    0.209    0.000    1.461    0.000 sens_common.py:110(neg)\n    24381    0.105    0.000    1.252    0.000 gaussian_trusted_heterodyne_asymptotic.py:41(skr)\n    24381    0.091    0.000    1.078    0.000 gaussian_trusted_heterodyne_asymptotic.py:69(_skr)\n    24381    0.567    0.000    0.878    0.000 gaussian_trusted_heterodyne_asymptotic.py:121(_holevo_bound)\n   121905    0.223    0.000    0.311    0.000 utils.py:24(g)\n      180    0.001    0.000    0.221    0.001 net_common.py:167(span_km)\n      191    0.009    0.000    0.181    0.001 _minimize.py:831(minimize_scalar)\n      191    0.071    0.000    0.165    0.001 _optimize.py:2289(_minimize_scalar_bounded)\n    24381    0.089    0.000    0.109    0.000 gaussian_trusted_heterodyne_asymptotic.py:96(_iab)\n   219429    0.108    0.000    0.108    0.000 {built-in method math.log2}\n      142    0.052    0.000    0.103    0.001 topo_realscale_relays.py:81(widest_paths_from)\n      191    0.010    0.000    0.083    0.000 function_base.py:190(logspace)\n   146286    0.070    0.000    0.070    0.000 {method 'pop' of 'dict' objects}\n      191    0.040    0.000    0.044    0.000 shape_base.py:512(expand_dims)\n\n\n"
+    }
+  ]
+}
