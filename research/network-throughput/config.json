@@ -1,0 +1,16 @@
+{
+  "seed": 61715,
+  "repetitions": 3,
+  "distance_grid_km": [0, 320, 161],
+  "floor_neighbourhood_km": [277.3, 277.7, 41],
+  "parameter_draws": 64,
+  "floor_bps": 256,
+  "clock_hz": 1000000000,
+  "bands": {
+    "eta": [0.411, 0.580],
+    "dark_pergate_log10": [-9, -7.154901959985743],
+    "qber": [0.005, 0.018],
+    "f_ec": [1.036, 1.20],
+    "alpha": [0.19, 0.23]
+  }
+}

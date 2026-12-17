@@ -56,7 +56,7 @@ CROSSOVER_KM = 59.0    # CV wins (bits/channel use) below this, DV above.
                        # budget (26 km at 0 dB RX loss, 71 km at 3 dB). Quote as
                        # a range, not a point. This is the 2.0 dB / beta=0.95 case.
 # NB these are ZERO-RATE distances: the point at which the key rate reaches
-# zero. They are NOT the usable reach under the 1 kbit/s reachability floor —
+# zero. They are NOT the usable reach under the 256 bit/s reachability floor —
 # for that use span_km(protocol, 'reach'), which is shorter. Kept for reference
 # and for the plotting/annotation call sites that want the asymptotic limit.
 CV_REACH_KM  = 94.4    # CV hits zero here (agrees with the 100 km / 20 dB spec of
@@ -74,7 +74,7 @@ DETOUR = 1.0           # 1.0 = Euclidean (stated simplification); ~1.5 = real fi
 # goal, so both are CLOCK-DEPENDENT (threshold = goal / clock):
 #
 #   'reach' — each hop must clear the reachability floor, REACHABLE_BPS
-#             (1 kbit/s). "Relay only where the link would otherwise fail."
+#             (256 bit/s). "Relay only where the link would otherwise fail."
 #             This is the sizing the relay-count comparison wants, because it
 #             lets each protocol's reach show through.
 #   'rate'  — each hop must meet a service key rate, TARGET_BPS (10 Mbps), as
@@ -151,7 +151,7 @@ CLOCK_LABEL = (f"DV {_fmt_hz(DV_CLOCK_HZ)}, CV {_fmt_hz(CV_CLOCK_HZ)}"
 # that length carries no usable key.
 #
 #   'reach' -> longest hop still clearing REACHABLE_BPS (the reachability floor,
-#              1 kbit/s). "Relay only where the link would otherwise fail."
+#              256 bit/s). "Relay only where the link would otherwise fail."
 #   'rate'  -> longest hop still clearing TARGET_BPS (a service level, 10 Mbps).
 #              For costing a network at a usable rate.
 #
@@ -267,24 +267,10 @@ def pair_rates(users, protocol):
 # A link counts as REACHABLE if SKR >= REACHABLE_BPS. One definition, used
 # everywhere, so coverage figures across the suite mean the same thing.
 #
-# WHY 1 kbps, NOT ZERO. The engines are asymptotic and return positive rates
-# down to the rate-distance limit, including a few bits/s that no finite-size
-# analysis would certify. A non-zero floor is the honest reading of "works".
-# 1 kbps sits below every deployed system in the literature:
-#   - CN-QCN backbone: 9.75-360 kbps across 64 links over 10 weeks (npj QI 11, 2025)
-#   - Tokyo metro: 2.8-141 kbps; Shanghai CV metro: 0.25-10 kbps (ACM CSUR 53, 2020)
-#   - Application demand: 7.4 kbps for quantum-safe IPsec at 46 km (arXiv:2405.04415);
-#     DCI trial 2.392 kbps (arXiv:2410.10245). At 1 kbps ~4 fresh AES-256 keys/s.
-#   - Finite-size: no key from fewer than ~10^5-10^6 signals (Scarani, arXiv:1010.0521);
-#     Wang 2019 shows finite-size reach ~200 km vs asymptotic ~500 km.
-#
-# ASYMMETRY. A positive floor costs DV more than CV (Wang Eq. 12's 1/(eta*T)
-# makes CV's rate fall vertically at its limit while DV's tail decays gently),
-# but the effect is small: DV reach moves ~279.1 km -> ~265 km. Not a large
-# correction. Sensitivity runs:
-#     QKD_REACHABLE_BPS=256    # one AES-256 key/s
-#     QKD_REACHABLE_BPS=1e3    # default
-#     QKD_REACHABLE_BPS=1e4    # carrier-grade
+# Thesis Section 3.4: one AES-256 key per second requires 256 bit/s.
+# This operational demand floor is not a substitute for finite-key security.
+# Both engines remain asymptotic. Keep the same floor for both protocols.
+# Override only for an explicitly labelled service-demand experiment.
 
 REACHABLE_BPS = float(os.environ.get("QKD_REACHABLE_BPS", 256))
 

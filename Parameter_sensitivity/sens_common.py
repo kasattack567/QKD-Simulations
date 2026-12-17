@@ -21,6 +21,10 @@ import textwrap
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import minimize_scalar
+if __package__:
+    from .dv_optimizer import optimize_dense
+else:
+    from dv_optimizer import optimize_dense
 
 from qosst_skr.gaussian_trusted_heterodyne_asymptotic import (
     GaussianTrustedHeterodyneAsymptotic)
@@ -137,12 +141,18 @@ def _h(p):
     return -p*np.log2(p) - (1-p)*np.log2(1-p)
 
 
-def dv_rate(L_km=L_KM, eta=None, dark_pergate=None, qber=None, f_ec=None, alpha=None):
+def dv_rate(L_km=L_KM, eta=None, dark_pergate=None, qber=None, f_ec=None, alpha=None,
+            optimizer_backend=None):
     """DV decoy BB84 bits/pulse, asymptotic, with post-hoc error correction f_EC.
 
     f_ec is the DV-convention error-correction efficiency (leak = f_EC * Q * h(E)),
     NOT a CV-convention reconciliation efficiency beta. A caller sweeping a shared
     beta axis against CV must pass f_ec = 1/beta and label the axis accordingly.
+
+    optimizer_backend='dense' uses the same TNO objective and trust-constr
+    settings with dense constraint Jacobians. 'upstream' calls TNO unchanged.
+    The QKD_DV_OPTIMIZER environment variable overrides the dense default for scripts.
+    Change backend only between runs, after clearing any caller's rate caches.
 
     NB: TNO's asymptotic BB84 derives the channel error rate from dark counts and
     POLARIZATION DRIFT, not from the detector's `error_detector` field (which is
@@ -150,6 +160,9 @@ def dv_rate(L_km=L_KM, eta=None, dark_pergate=None, qber=None, f_ec=None, alpha=
     a drift angle: polarization_drift = arcsin(sqrt(QBER)) reproduces the target
     QBER to <1e-3 across 0-11% (verified against compute_gain_and_error_rate).
     """
+    backend = optimizer_backend or os.environ.get("QKD_DV_OPTIMIZER", "dense")
+    if backend not in ("dense", "upstream"):
+        raise ValueError("QKD_DV_OPTIMIZER must be 'dense' or 'upstream'")
     eta = DV_EFFICIENCY if eta is None else eta
     dark_pergate = DV_DARK_COUNT if dark_pergate is None else dark_pergate
     qber = DV_QBER if qber is None else qber
@@ -161,8 +174,11 @@ def dv_rate(L_km=L_KM, eta=None, dark_pergate=None, qber=None, f_ec=None, alpha=
         efficiency_party=eta, dark_count_rate=dark_pergate,
         error_detector=qber, polarization_drift=drift)
     try:
-        mu_opt, r_ideal = BB84FullyAsymptoticKeyRateEstimate(
-            detector=det).optimize_rate(attenuation=att)
+        estimator = BB84FullyAsymptoticKeyRateEstimate(detector=det)
+        if backend == "dense":
+            mu_opt, r_ideal = optimize_dense(estimator, att)
+        else:
+            mu_opt, r_ideal = estimator.optimize_rate(attenuation=att)
     except Exception:
         return 0.0
     r_ideal = max(r_ideal, 0.0)

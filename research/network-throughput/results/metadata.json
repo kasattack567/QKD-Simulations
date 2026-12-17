@@ -1,0 +1,120 @@
+{
+  "config": {
+    "seed": 61715,
+    "repetitions": 3,
+    "distance_grid_km": [
+      0,
+      320,
+      161
+    ],
+    "floor_neighbourhood_km": [
+      277.3,
+      277.7,
+      41
+    ],
+    "parameter_draws": 64,
+    "floor_bps": 256,
+    "clock_hz": 1000000000,
+    "bands": {
+      "eta": [
+        0.411,
+        0.58
+      ],
+      "dark_pergate_log10": [
+        -9,
+        -7.154901959985743
+      ],
+      "qber": [
+        0.005,
+        0.018
+      ],
+      "f_ec": [
+        1.036,
+        1.2
+      ],
+      "alpha": [
+        0.19,
+        0.23
+      ]
+    }
+  },
+  "revision": "4f78aff0efe8a1ed0d260e148f51bf5759f16c75",
+  "working_diff": "",
+  "python": "3.12.12 (main, Oct 31 2025, 23:14:57) [Clang 21.1.4 ]",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "logical_cpus": 4,
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "qosst-skr": "0.10.0",
+    "tno.quantum.communication.qkd_key_rate": "2.0.4"
+  },
+  "sources_sha256": {
+    "research/network-throughput/benchmark_optimizer.py": "4ffa052cb02e3b805bfae1c9c9cda4d1c31af7ca3263217157eb60892d420598",
+    "Parameter_sensitivity/sens_common.py": "d5d03cbce1ff4a2810b389cb2fdc8de304b6977733c890d6449cb73b9ecdaef4",
+    "Parameter_sensitivity/dv_optimizer.py": "cae336300903f16affda2ffcc764bdc1c280988239c2981afa33d4b486ef7da8"
+  },
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": null
+  },
+  "note": "Alternating backend order; no rate memoisation; imports excluded.",
+  "statistics": {
+    "timing_seconds": {
+      "upstream": {
+        "median": 24.360140033983043,
+        "min": 22.150560126217897,
+        "max": 30.97980671512778
+      },
+      "dense": {
+        "median": 15.022583350146306,
+        "min": 13.010909117860137,
+        "max": 16.358192593979766
+      }
+    },
+    "paired_speedup": {
+      "median": 1.872285772909117,
+      "min": 1.4744840890499817,
+      "max": 1.8938404433830387
+    },
+    "max_relative_rate_difference": 0.00038048426003707423,
+    "max_difference_case": {
+      "case": "80",
+      "upstream": "0.00011214796573342442",
+      "upstream_median_s": "0.11161359799734782",
+      "upstream_reachable": "1",
+      "dense": "0.00011210529519766767",
+      "dense_median_s": "0.05367283499799669",
+      "dense_reachable": "1",
+      "L_km": "160.0",
+      "eta": "",
+      "dark_pergate": "",
+      "qber": "",
+      "f_ec": "",
+      "alpha": ""
+    },
+    "floor_classification_changes": 0
+  },
+  "raw_sha256": {
+    "timings.csv": "84015a1a86c0385cd422435de0a9e6d2987d9c80ff12c7486c0e737b04d4d51f",
+    "qkd-throughput-upstream-105.jsonl": "ab8b4ccc0143730cc1fde2f51ebf53c0fe27e7b5589f26a2794b5423262058f5",
+    "qkd-throughput-dense-105.jsonl": "02c89f2b21460747e05d9e43849d74a1ec9e5ecfb79f0a55a01343c27294ff69"
+  },
+  "integration": {
+    "upstream": {
+      "workers": 1,
+      "seconds": 478.93666292598937
+    },
+    "dense": {
+      "workers": 2,
+      "seconds": 229.55686084499757
+    },
+    "cases_each": 420,
+    "floor_bps": 256,
+    "non_rate_differences": 0,
+    "cv_differences": 0,
+    "max_relative_dv_mean_rate_difference": 0.0002968120833872767,
+    "timing_caveat": "Different worker counts, initial upstream overlap with exploratory tests; operational observations only."
+  }
+}

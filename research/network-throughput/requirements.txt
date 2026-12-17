@@ -1,0 +1,9 @@
+# Environment used for the recorded experiment (Python 3.12.12).
+numpy==1.26.4
+scipy==1.17.1
+matplotlib==3.11.2
+pandas==2.3.3
+networkx==3.7
+openpyxl==3.1.5
+qosst-skr==0.10.0
+tno.quantum.communication.qkd_key_rate==2.0.4

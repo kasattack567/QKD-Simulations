@@ -20,7 +20,7 @@ we compare on two axes:
 
 RELAY SIZING (--criterion). Default is 'reach': a hop may be as long as the
 distance at which that protocol's key rate falls to the REACHABILITY FLOOR
-(net_common.REACHABLE_BPS, 1 kbit/s), so relays are inserted only where a link
+(net_common.REACHABLE_BPS, 256 bit/s), so relays are inserted only where a link
 would otherwise fail. Note this is NOT the zero-rate distance: sizing hops at
 279 km for DV would produce segments carrying a few hundred bit/s, which the
 floor then rejects, leaving dead edges in a graph the script claims is fully
@@ -130,7 +130,7 @@ def main():
     p.add_argument("--cv", choices=["heterodyne", "homodyne"], default="heterodyne")
     p.add_argument("--criterion", choices=["reach", "rate"], default="reach",
                    help="hop sizing: 'reach' = hops sized at the reachability "
-                        "floor, 1 kbit/s (default); 'rate' = hops sized to hold "
+                        "floor, 256 bit/s (default); 'rate' = hops sized to hold "
                         "--target-bps")
     p.add_argument("--target-bps", type=float, default=TARGET_BPS,
                    help="service key rate, used only with --criterion rate "
