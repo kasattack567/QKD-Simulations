@@ -1,7 +1,7 @@
 {
   "baseline_revision": "940607fa5be39e00065b2fdcc72c74fb88ccf759",
   "seeds": [10, 11],
-  "floors_bps": [256, 1000],
+  "floors_bps": [256],
   "max_samples": 4,
   "samples": 2
 }

@@ -1,5 +1,11 @@
 # Prevent incompatible uncertainty runs from being combined
 
+**Scope correction (17 December 2026):** the thesis uses 256 bit/s only.
+The user rejected further 1,000 bit/s runs. The historical results below retain
+what was actually executed, but their off-scope floor cases are not thesis or
+paper evidence. The current configuration now runs only 256 bit/s; historical
+metadata retains its original configuration. Do not rerun the historical matrix.
+
 ## Question and scope
 
 Can interrupted uncertainty sampling resume without mixing designs or operating
@@ -168,6 +174,5 @@ three variants per seed/floor; verify incompatible runs leave both files unchang
 confirm legacy data is preserved; retain the distinction between a reproducibility
 test and a security or protocol-performance result.
 
-Next increment: reproduce the six thesis topologies at both 256 and 1,000 bit/s
-using pinned engines, with independent output traces, before interpreting the
-105-topology extension's reach and relay differences.
+Next increment: run the existing original topology scripts at 256 bit/s only
+and compare their outputs with the thesis tables. No replacement runner is needed.

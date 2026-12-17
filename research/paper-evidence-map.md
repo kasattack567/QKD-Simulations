@@ -12,3 +12,6 @@
 Protocol model references consulted are linked in the experiment's assumptions.
 Hardware parameter citations remain inherited, not independently verified here.
 External Memory is unavailable; this file is the durable repository fallback.
+
+User correction: thesis/paper comparisons use 256 bit/s only. Historical
+1,000 bit/s cases are excluded; no further runs at that floor are authorised.

@@ -37,10 +37,13 @@ For the six thesis topologies it reports BB84 relay totals 143 versus 165, and G
 records 41 workbook warnings. No 105-topology cost, homodyne or deployed-clock
 comparison is established by that extension.
 
-## Next task
+## User correction and next task
 
-Run the six bundled topologies at 256 and 1,000 bit/s with pinned engines and
-independent paired traces, checking source/workbook hashes and threshold handling.
-Avoid duplicating the pending topology runner. Open questions include rounded-cache
+The thesis uses **256 bit/s only**. The user explicitly rejected further
+1,000 bit/s runs on 17 December 2026. Historical off-scope results are retained
+only as an audit trail, not thesis or paper evidence.
+Run the existing original scripts for the six bundled topologies at 256 bit/s;
+do not write a new simulation runner. Compare their outputs directly with thesis
+Tables 2–3, recording the environment and source/workbook hashes. Open questions include rounded-cache
 order effects, silent engine-error zeros, full-LHS versus prefix inference, source
 provenance of physical parameters, and consistent security/rate normalization.
