@@ -1,0 +1,10 @@
+{
+  "baseline_rows": 840,
+  "cost_rows": 16380,
+  "cost_crossings": {
+    "interior": 16380
+  },
+  "matched_zero_dv_relay_topologies": 12,
+  "matched_total_dv_relays": 6071,
+  "matched_total_cv_relays": 21018
+}

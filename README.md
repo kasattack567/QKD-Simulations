@@ -258,3 +258,13 @@ MSc dissertation, University College London.
 ## Licence
 
 <!-- Add a licence, e.g. MIT, and a LICENSE file. Without one, others have no legal right to reuse the code. -->
+
+## Comparison across all 105 real topologies
+
+The [all-topology experiment](research/all-topologies/README.md) provides a single
+entry point for direct coverage/rates, reach-sized trusted chains, cost surfaces,
+price curves and propagation of the saved parameter-uncertainty results across
+all 105 TopologyBench networks. Both thesis clock scenarios use **256 bit/s**.
+See its dependency instructions (pending research PRs), reproducible commands,
+[results and limits](research/all-topologies/results.md), and per-network CSV/SVG
+outputs. Original six-network scripts and saved thesis results remain available.

@@ -1,0 +1,64 @@
+{
+  "baseline_cases": 840,
+  "cost_cases": 16380,
+  "uncertainty_topologies": 105,
+  "oracle_cases": 2520,
+  "max_absolute_cost_difference": 0.0,
+  "oracle_seconds": 11.332320939545752,
+  "batch_seconds_including_preparation": 4.831583573439275,
+  "timing_scope": "single interleaved observation; not a controlled speedup estimate",
+  "zero_site_analytic_check": "pass",
+  "same_clock_dv_check": "pass",
+  "legacy_design": {
+    "n": 1024,
+    "seed": 20260805,
+    "all_parameters_match": true
+  },
+  "legacy_spot_checks_original_solver_256bps": [
+    {
+      "row_zero_based": 0,
+      "computed": {
+        "crossover_km": 58.78118896484375,
+        "dv_reach_km": 255.47695922851562,
+        "cv_reach_km": 88.55203247070312,
+        "span_ratio": 2.8850490734138545
+      },
+      "saved": {
+        "crossover_km": 58.78118896,
+        "dv_reach_km": 255.4769592,
+        "cv_reach_km": 88.55203247,
+        "span_ratio": 2.885049073
+      }
+    },
+    {
+      "row_zero_based": 511,
+      "computed": {
+        "crossover_km": 31.74713134765625,
+        "dv_reach_km": 253.72354125976562,
+        "cv_reach_km": 62.290985107421875,
+        "span_ratio": 4.073198406193368
+      },
+      "saved": {
+        "crossover_km": 31.74713135,
+        "dv_reach_km": 253.7235413,
+        "cv_reach_km": 62.29098511,
+        "span_ratio": 4.073198406
+      }
+    },
+    {
+      "row_zero_based": 1023,
+      "computed": {
+        "crossover_km": 81.62176513671875,
+        "dv_reach_km": 265.3886413574219,
+        "cv_reach_km": 107.33078002929688,
+        "span_ratio": 2.4726238017182185
+      },
+      "saved": {
+        "crossover_km": 81.62176514,
+        "dv_reach_km": 265.3886414,
+        "cv_reach_km": 107.33078,
+        "span_ratio": 2.472623802
+      }
+    }
+  ]
+}

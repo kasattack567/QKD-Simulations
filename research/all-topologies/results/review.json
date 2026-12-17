@@ -1,0 +1,8 @@
+{
+  "source_fingerprints_checked": 18,
+  "curve_rows": 8610,
+  "curve_surface_overlap_cases": 210,
+  "resource_counts_equal": true,
+  "costs_equal_to_1e_minus12_relative": true,
+  "parity_tie_regression": "pass"
+}

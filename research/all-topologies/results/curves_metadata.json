@@ -1,0 +1,15 @@
+{
+  "rows": 8610,
+  "config": {
+    "demand_bps": 10000000,
+    "site_cost_cv_units": 5,
+    "price_log10": [
+      -1,
+      1,
+      41
+    ]
+  },
+  "source_sha256": "47c9f3ba8429544c95a845baffbe0e263334ff511ebfb0d216b825b8c82eac8b",
+  "rate_tables_sha256": "924782e39e9c9ee1dc6ddb102fdbd5893ca7134bf2bc38398ddbd02cb636097d",
+  "config_sha256": "0af17a294acbb8f63d62e6990acc5bb1d2c197c4388bd22a2e433b05aab56202"
+}

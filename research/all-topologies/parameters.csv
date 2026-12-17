@@ -1,0 +1,32 @@
+category,parameter,value,units,provenance,fairness_rationale
+shared,attenuation,0.20,dB/km,sens_common baseline,same fibre attenuation
+shared,geometry,native workbook,km,TopologyBench 13921775,no protocol-dependent rescaling
+shared,operational floor,256,bit/s,thesis and net_common,same usable key rate
+scenario,matched DV/CV clocks,1e9 / 1e9,Hz,thesis,hypothetical clock parity
+scenario,deployed DV/CV clocks,1e9 / 1e8,Hz,thesis,fixed thesis hardware scenario
+DV,detector efficiency,0.92,dimensionless,sens_common,protocol-specific receiver
+DV,receiver optical loss,2.0,dB,sens_common,total efficiency 0.92*10^(-2/10)
+DV,dark count,3e-8,per gate,sens_common,not numerically equated to CV noise
+DV,intrinsic QBER,0.005,dimensionless,sens_common,mapped to polarization drift
+DV,reconciliation f_EC,1.036,dimensionless,sens_common,post-hoc leakage correction
+CV,receiver efficiency,0.60,dimensionless,sens_common,trusted receiver model
+CV,electronic noise,0.10,SNU,sens_common,trusted receiver model
+CV,reconciliation beta,0.95,dimensionless,sens_common,multiplies mutual information
+CV,channel noise coefficient,0.005,SNU,sens_common,xi=0.005+0.0005/(eta*T)
+CV,receiver-origin noise coefficient,0.0005,SNU,sens_common,distance dependence retained
+optimisation,DV mu,0.1 to 0.9,photons/pulse,TNO configuration,accepted dense solver same objective
+optimisation,CV modulation,0.01 to 10,SNU,sens_common,same bounded search as thesis
+implementation,cost rate table,0.5 to 300 step 0.5,km,cost_common,identical interpolation for both
+cost,per-edge service demand,1e4 to 1e8 13 log points,bit/s,thesis cost surface,distinct from 256 bit/s validity floor
+cost,site price,0 / 1 / 2 / 5 / 10 / 20,CV system units,original topo_cost grid,both protocols use same site price
+cost,CV system price,1,normalised unit,cost_common,relative prices not market estimates
+uncertainty,samples / seed,1024 / 20260805,draws / integer,saved parameter design verified,unchanged original samples
+uncertainty,DV efficiency,0.411 to 0.731,dimensionless,uncertainty_analysis PRIORS,independent uniform band
+uncertainty,DV dark rate,1 to 70,Hz,uncertainty_analysis PRIORS,log-uniform converted at 1 GHz
+uncertainty,DV QBER,0.005 to 0.018,dimensionless,uncertainty_analysis PRIORS,uniform
+uncertainty,DV f_EC,1.036 to 1.20,dimensionless,uncertainty_analysis PRIORS,uniform
+uncertainty,CV eta,0.56 to 0.68,dimensionless,uncertainty_analysis PRIORS,uniform
+uncertainty,CV electronic noise,0.01 to 0.27,SNU,uncertainty_analysis PRIORS,uniform
+uncertainty,CV receiver-origin coefficient,0.0001 to 0.002,SNU,uncertainty_analysis PRIORS,uniform
+uncertainty,CV beta,0.90 to 0.96,dimensionless,uncertainty_analysis PRIORS,uniform
+uncertainty,attenuation,0.19 to 0.23,dB/km,uncertainty_analysis PRIORS,one shared draw for both
