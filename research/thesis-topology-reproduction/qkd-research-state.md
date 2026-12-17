@@ -16,7 +16,8 @@
   not validate the thesis baseline. Neither pending PR is part of main.
 - Memory tools are unavailable. These notes sit with the experiment to avoid
   duplicating the shared continuity files proposed in pending PR #4.
-- PR publication for this record is pending; implementation and workbooks remain
+- [PR #5](https://github.com/kasattack567/QKD-Simulations/pull/5) is open for review,
+  not merged. Evidence commit: `c96838c`. Implementation and workbooks remain
   byte-identical to main.
 
 Next increment: validate the existing 105-topology runner's six-topology subset
