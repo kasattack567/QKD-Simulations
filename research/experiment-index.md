@@ -10,4 +10,4 @@ physical-model improvement. PR #5's thesis-reproduction work was closed and is
 not an active research increment.
 
 [All-105 comparison](all-topologies/README.md): completed baseline, cost surfaces,
-price curves and legacy uncertainty propagation; draft being prepared.
+price curves and legacy uncertainty propagation; [draft PR #7](https://github.com/kasattack567/QKD-Simulations/pull/7), implementation/results `a39455f`.

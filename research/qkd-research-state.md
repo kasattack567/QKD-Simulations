@@ -41,4 +41,4 @@
 - Original samples match N=1024 / seed=20260805, not default N=4096. No historical
   manifest; legacy provenance caveat remains. Only matched-clock sensitivity.
 - Next: cost-grid interpolation/ceiling sensitivity on all 105 before paper claims.
-- PR status: preparing draft to main; no merge/auto-merge.
+- [Draft PR #7](https://github.com/kasattack567/QKD-Simulations/pull/7) is open to main; implementation/results commit `a39455f`. No merge/auto-merge.
