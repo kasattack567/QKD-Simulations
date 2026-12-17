@@ -1,0 +1,88 @@
+{
+  "source_revision": "940607fa5be39e00065b2fdcc72c74fb88ccf759",
+  "python": "3.12.12 (main, Oct 31 2025, 23:14:57) [Clang 21.1.4 ]",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "pandas": "2.3.3",
+    "openpyxl": "3.1.5",
+    "networkx": "3.7",
+    "qosst-skr": "0.10.0",
+    "tno.quantum.communication.qkd_key_rate": "2.0.4",
+    "pypdf": "7.4.0"
+  },
+  "floor_bps": 256.0,
+  "dv_clock_hz": 1000000000.0,
+  "cv_clock_hz": 1000000000.0,
+  "criterion": "reach",
+  "cv_detection": "heterodyne",
+  "seed": null,
+  "repetitions": 1,
+  "source_and_workbook_sha256": {
+    "Networks/TOP_101_TATANID.xlsx": "1a9948bb9351811273e6fe1603874dcf2b5914ed60c7c00088c081ad143fa6ca",
+    "Networks/TOP_96_SAGO.xlsx": "32cf3adf0f0d71fbc21c4830b89121cacfc6bd4c9c1fc8f7e605c37349d9af76",
+    "Networks/TOP_37_GERMANY50.xlsx": "a06c38d404e4bbb672a5cbf14aee6b89bae44c25a0aec9ce95ba93842b8a9462",
+    "Networks/TOP_14_CESNET.xlsx": "3c0a0f7e5c020cd2c44068da80319e4e0e62be423eedaecfff09c1c73589867e",
+    "Networks/TOP_61_LAYER42.xlsx": "71c878238a5eb079eb8142145e8e40fe2884b6cd227dc58c7abd36d32a1ba01d",
+    "Networks/TOP_95_RNPBRAZIL.xlsx": "2b39514be45d71ba34351e15e19917ff3a08b5e15c0389a3a910a346baa9698d",
+    "Networks/net_common.py": "0add4b1131fdbbe8c8879f6a2f1dcbd2099e68dda63150712361585f717aee03",
+    "Networks/topo_loader.py": "4a3d6c22d2a8b899eb62b6e843e493cf335f90bd392de57f95661d0e86ca99c1",
+    "Networks/topo_direct.py": "cae5f47586905e9e857b5f8c357f74f984ca8e338503e2491a3742e396a7e7ca",
+    "Networks/topo_realscale_relays.py": "3b3e65164aa5f04a7b5a06c5e7b9e008d9e09f132ce322c34baf7ff739ba5a04",
+    "Parameter_sensitivity/sens_common.py": "45d2bc3ec3bf5213cd552bd1eb66a0ab98fb9295ff252c405af518120c3cfebf"
+  },
+  "thesis_sha256": "1fcb6128fa2fc4a0e6d803198281844cecacd232ad0c6123d203c6f912d0f88d",
+  "thesis_tables": {
+    "2": {
+      "pdf_page": 33,
+      "printed_page": 29
+    },
+    "3": {
+      "pdf_page": 34,
+      "printed_page": 30
+    }
+  },
+  "parameters": {
+    "ALPHA_DB_KM": 0.2,
+    "DV_DETECTOR_ETA": 0.92,
+    "DV_RX_LOSS_DB": 2.0,
+    "DV_EFFICIENCY": 0.5804807569217778,
+    "DV_DARK_COUNT": 3e-08,
+    "DV_QBER": 0.005,
+    "DV_F_EC": 1.036,
+    "CV_ETA": 0.6,
+    "CV_VEL": 0.1,
+    "CV_BETA": 0.95,
+    "CV_XI_AL": 0.005,
+    "CV_XI_B": 0.0005,
+    "VA_LO": 0.01,
+    "VA_HI": 10.0
+  },
+  "run_output_directory": "/tmp/qkd-thesis256.LSwqgr",
+  "notes": "Original scripts and bundled workbooks unchanged from source_revision. No replacement runner. Deterministic evaluation; no stochastic confidence intervals. Concurrent processes; no runtime comparison.",
+  "raw_output_sha256": {
+    "topo_direct_coverage_rate.png": "1c242cd0767b9813ec2fe718e1e44df983686e1db60a672526abbc39d1aab1c3",
+    "relay.svg": "d8f0b7bb425f57a7ee5ac25a318e1775d1b53c691782b1b0601a916c69b9460e",
+    "relay.stdout.txt": "4526d06a78b87214395bbc13a1393f218c8eef0daf562cc25dc2ef64f7c05437",
+    "topo_direct_summary.csv": "45c81da90ea5562b41937fb9bdcc70b714841c2bd3aa0b79782dada0f6a022e8",
+    "direct.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "relay.stderr.txt": "f6bd634b7af2189b55a1afa3c916045d743672f600a88c1a0881978c0dcf2d7b",
+    "direct.stdout.txt": "facbaa486171e36a348bc58207fdeb5c5d774b6428e59f6dec647da07e85fdf7"
+  },
+  "exit_codes": {
+    "direct": 0,
+    "relay": 0
+  },
+  "comparison": {
+    "metric_cells_checked": 60,
+    "metric_cells_matching": 60,
+    "edge_counts_matching": 6,
+    "relay_count_totals": {
+      "dv": 143,
+      "cv_het": 727
+    }
+  },
+  "log_normalization": "relay.stderr.txt replaces the absolute checkout path with <checkout>; raw hash retained."
+}

@@ -1,0 +1,61 @@
+topology,protocol,metric,thesis_value,observed,comparison_precision,match
+TATANID,dv,direct_link_percent,78.9,78.88888888888889,0.1 percentage point,True
+TATANID,dv,direct_pair_percent,21.8,21.79602437318949,0.1 percentage point,True
+TATANID,dv,direct_rate_bps,77700.0,77726.35473624656,3 significant digits,True
+TATANID,dv,relays,43,43,integer,True
+TATANID,dv,relay_rate_bps,91800.0,91800.0,3 significant digits,True
+TATANID,cv_het,direct_link_percent,20.6,20.555555555555554,0.1 percentage point,True
+TATANID,cv_het,direct_pair_percent,0.6,0.5793627010288682,0.1 percentage point,True
+TATANID,cv_het,direct_rate_bps,70600.0,70597.65245765391,3 significant digits,True
+TATANID,cv_het,relays,288,288,integer,True
+TATANID,cv_het,relay_rate_bps,1250000.0,1250000.0,3 significant digits,True
+SAGO,dv,direct_link_percent,100,100.0,0.1 percentage point,True
+SAGO,dv,direct_pair_percent,100,100.0,0.1 percentage point,True
+SAGO,dv,direct_rate_bps,621000.0,620942.6836462144,3 significant digits,True
+SAGO,dv,relays,0,0,integer,True
+SAGO,dv,relay_rate_bps,621000.0,621000.0,3 significant digits,True
+SAGO,cv_het,direct_link_percent,23.5,23.52941176470588,0.1 percentage point,True
+SAGO,cv_het,direct_pair_percent,2.6,2.6143790849673203,0.1 percentage point,True
+SAGO,cv_het,direct_rate_bps,87100.0,87080.46394405601,3 significant digits,True
+SAGO,cv_het,relays,13,13,integer,True
+SAGO,cv_het,relay_rate_bps,2640000.0,2640000.0,3 significant digits,True
+GERMANY50,dv,direct_link_percent,86.4,86.36363636363636,0.1 percentage point,True
+GERMANY50,dv,direct_pair_percent,100,100.0,0.1 percentage point,True
+GERMANY50,dv,direct_rate_bps,246000.0,245665.4143845499,3 significant digits,True
+GERMANY50,dv,relays,12,12,integer,True
+GERMANY50,dv,relay_rate_bps,267000.0,267000.0,3 significant digits,True
+GERMANY50,cv_het,direct_link_percent,11.4,11.363636363636363,0.1 percentage point,True
+GERMANY50,cv_het,direct_pair_percent,2.1,2.122448979591837,0.1 percentage point,True
+GERMANY50,cv_het,direct_rate_bps,121000.0,121194.8553548918,3 significant digits,True
+GERMANY50,cv_het,relays,133,133,integer,True
+GERMANY50,cv_het,relay_rate_bps,3550000.0,3550000.0,3 significant digits,True
+CESNET,dv,direct_link_percent,100,100.0,0.1 percentage point,True
+CESNET,dv,direct_pair_percent,100,100.0,0.1 percentage point,True
+CESNET,dv,direct_rate_bps,1000000.0,1001898.1638207688,3 significant digits,True
+CESNET,dv,relays,0,0,integer,True
+CESNET,dv,relay_rate_bps,1000000.0,1000000.0,3 significant digits,True
+CESNET,cv_het,direct_link_percent,15.8,15.789473684210526,0.1 percentage point,True
+CESNET,cv_het,direct_pair_percent,4.5,4.545454545454546,0.1 percentage point,True
+CESNET,cv_het,direct_rate_bps,500000.0,499865.45979720884,3 significant digits,True
+CESNET,cv_het,relays,19,19,integer,True
+CESNET,cv_het,relay_rate_bps,7760000.0,7760000.0,3 significant digits,True
+LAYER42,dv,direct_link_percent,0,0.0,0.1 percentage point,True
+LAYER42,dv,direct_pair_percent,0,0.0,0.1 percentage point,True
+LAYER42,dv,direct_rate_bps,0,0.0,3 significant digits,True
+LAYER42,dv,relays,49,49,integer,True
+LAYER42,dv,relay_rate_bps,1680.0,1680.0,3 significant digits,True
+LAYER42,cv_het,direct_link_percent,0,0.0,0.1 percentage point,True
+LAYER42,cv_het,direct_pair_percent,0,0.0,0.1 percentage point,True
+LAYER42,cv_het,direct_rate_bps,0,0.0,3 significant digits,True
+LAYER42,cv_het,relays,148,148,integer,True
+LAYER42,cv_het,relay_rate_bps,325000.0,325000.0,3 significant digits,True
+RNPBRAZIL,dv,direct_link_percent,0,0.0,0.1 percentage point,True
+RNPBRAZIL,dv,direct_pair_percent,0,0.0,0.1 percentage point,True
+RNPBRAZIL,dv,direct_rate_bps,0,0.0,3 significant digits,True
+RNPBRAZIL,dv,relays,39,39,integer,True
+RNPBRAZIL,dv,relay_rate_bps,3150.0,3150.0,3 significant digits,True
+RNPBRAZIL,cv_het,direct_link_percent,0,0.0,0.1 percentage point,True
+RNPBRAZIL,cv_het,direct_pair_percent,0,0.0,0.1 percentage point,True
+RNPBRAZIL,cv_het,direct_rate_bps,0,0.0,3 significant digits,True
+RNPBRAZIL,cv_het,relays,126,126,integer,True
+RNPBRAZIL,cv_het,relay_rate_bps,349000.0,349000.0,3 significant digits,True

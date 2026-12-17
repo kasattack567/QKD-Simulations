@@ -1,0 +1,15 @@
+   TATANID      dv | link_cov  78.9% (142/180) | pair_cov  21.8% | rate 7.773e-05 b/ch, 7.773e+04 b/s
+   TATANID  cv_het | link_cov  20.6% (37/180) | pair_cov   0.6% | rate 7.060e-05 b/ch, 7.060e+04 b/s
+      SAGO      dv | link_cov 100.0% (17/17) | pair_cov 100.0% | rate 6.209e-04 b/ch, 6.209e+05 b/s
+      SAGO  cv_het | link_cov  23.5% (4/17) | pair_cov   2.6% | rate 8.708e-05 b/ch, 8.708e+04 b/s
+ GERMANY50      dv | link_cov  86.4% (76/88) | pair_cov 100.0% | rate 2.457e-04 b/ch, 2.457e+05 b/s
+ GERMANY50  cv_het | link_cov  11.4% (10/88) | pair_cov   2.1% | rate 1.212e-04 b/ch, 1.212e+05 b/s
+    CESNET      dv | link_cov 100.0% (19/19) | pair_cov 100.0% | rate 1.002e-03 b/ch, 1.002e+06 b/s
+    CESNET  cv_het | link_cov  15.8% (3/19) | pair_cov   4.5% | rate 4.999e-04 b/ch, 4.999e+05 b/s
+   LAYER42      dv | link_cov   0.0% (0/7) | pair_cov   0.0% | rate 0.000e+00 b/ch, 0.000e+00 b/s
+   LAYER42  cv_het | link_cov   0.0% (0/7) | pair_cov   0.0% | rate 0.000e+00 b/ch, 0.000e+00 b/s
+ RNPBRAZIL      dv | link_cov   0.0% (0/12) | pair_cov   0.0% | rate 0.000e+00 b/ch, 0.000e+00 b/s
+ RNPBRAZIL  cv_het | link_cov   0.0% (0/12) | pair_cov   0.0% | rate 0.000e+00 b/ch, 0.000e+00 b/s
+
+Saved: topo_direct_summary.csv
+Saved: topo_direct_coverage_rate.png

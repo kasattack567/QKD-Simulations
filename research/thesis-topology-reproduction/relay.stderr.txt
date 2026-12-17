@@ -1,0 +1,2 @@
+<checkout>/Networks/topo_realscale_relays.py:215: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()

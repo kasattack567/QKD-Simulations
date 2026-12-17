@@ -1,0 +1,15 @@
+Real-scale midpoint-chain relays. CV=heterodyne. criterion=reach
+  hop span: DV 277.5 km, CV 94.4 km
+
+Topology     nodes edges DV relays CV relays  ratio   DV bit/s   CV bit/s
+TATANID        142   180        43       288    6.7   9.18e+04   1.25e+06
+SAGO            18    17         0        13    inf   6.21e+05   2.64e+06
+GERMANY50       50    88        12       133   11.1   2.67e+05   3.55e+06
+CESNET          12    19         0        19    inf   1.00e+06   7.76e+06
+LAYER42          6     7        49       148    3.0   1.68e+03   3.25e+05
+RNPBRAZIL       10    12        39       126    3.2   3.15e+03   3.49e+05
+
+  [note] a protocol needs zero relays on: SAGO, CESNET
+         the CV/DV ratio is undefined there (division by zero).
+
+Saved: /tmp/qkd-thesis256.LSwqgr/relay.svg
