@@ -2,7 +2,9 @@
 
 - Main inspected/fetched: `940607fa5be39e00065b2fdcc72c74fb88ccf759`.
 - Active increment: `fix/uncertainty-resume-provenance`; see the
-  [experiment record](uncertainty-resume/README.md). Validated; PR publication pending.
+  [experiment record](uncertainty-resume/README.md) and
+  [draft PR #4](https://github.com/kasattack567/QKD-Simulations/pull/4).
+  Implementation commit: `bcb1faa`; not merged. Draft awaits scientific review.
 - Reproduced an engineering defect: a CSV accepted rows from changed seeds and
   usability floors. New guard preserves files and rejects incompatible provenance.
 - Validation: 13 focused tests; four real-engine seed/floor cases with baseline,
