@@ -1,0 +1,41 @@
+{
+  "coverage": [
+    {
+      "step_km": 0.5,
+      "cases": 16380,
+      "class_changes_vs_baseline": 0,
+      "max_relative_break_even_change": 0.0
+    },
+    {
+      "step_km": 0.25,
+      "cases": 16380,
+      "class_changes_vs_baseline": 0,
+      "max_relative_break_even_change": 0.08970047598970932
+    },
+    {
+      "step_km": 0.125,
+      "cases": 16380,
+      "class_changes_vs_baseline": 0,
+      "max_relative_break_even_change": 0.19794085971387843
+    }
+  ],
+  "quarter_to_eighth_max_relative_break_even_change": 0.19794085971387843,
+  "quarter_to_eighth_p95_relative_break_even_change": 0.0,
+  "exact_hop_diagnostics": [
+    {
+      "table": "coarse",
+      "checks": 48,
+      "capacity_shortfalls_beyond_1e_minus8_relative": 0,
+      "worst_relative_capacity_margin": 50.018789078487885,
+      "max_relative_rate_interpolation_error": 1.9559341502106697e-05
+    },
+    {
+      "table": "fine",
+      "checks": 48,
+      "capacity_shortfalls_beyond_1e_minus8_relative": 0,
+      "worst_relative_capacity_margin": 0.013412079617116615,
+      "max_relative_rate_interpolation_error": 0.3939501222462598
+    }
+  ],
+  "scope": "targeted changed decisions, not a random error-rate survey"
+}
