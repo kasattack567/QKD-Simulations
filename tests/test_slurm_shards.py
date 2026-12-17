@@ -24,6 +24,7 @@ class SlurmShardTests(unittest.TestCase):
                 "import json,os,sys\nfrom pathlib import Path\n"
                 "assert os.environ['QKD_REACHABLE_BPS']=='256'\n"
                 "assert os.environ['OPENBLAS_NUM_THREADS']=='1'\n"
+                "assert os.environ['QKD_DV_OPTIMIZER']=='dense'\n"
                 "assert sys.argv[3:]==['--workers','2','--reuse-exact-rates']\n"
                 "names=[p.name for p in Path(sys.argv[1]).glob('TOP_*.xlsx') "
                 "if p.read_text()]\n"
@@ -34,6 +35,7 @@ class SlurmShardTests(unittest.TestCase):
                        QKD_OUTPUT_DIR=str(root / "out"), SLURM_ARRAY_TASK_COUNT="8",
                        SLURM_ARRAY_TASK_MIN="0", SLURM_ARRAY_TASK_MAX="7",
                        SLURM_ARRAY_JOB_ID="test", SLURM_CPUS_PER_TASK="2")
+            env.pop("QKD_DV_OPTIMIZER", None)
             for i in range(8):
                 env["SLURM_ARRAY_TASK_ID"] = str(i)
                 subprocess.run(["bash", str(SCRIPT)], cwd=ROOT, env=env,

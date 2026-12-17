@@ -12,7 +12,9 @@
 - Active branch: `research/network-throughput`; implementation commit `44bd6c6`.
   [PR #6](https://github.com/kasattack567/QKD-Simulations/pull/6) is open as a
   draft to main; nothing merged or set to auto-merge.
-  Dense trust-constr backend is experimental and opt-in; upstream stays default.
+  User accepted the measured rate differences on 2026-12-17: dense is now
+  the default in Python and Slurm; upstream remains an explicit option.
+  Ten tests plus lint/syntax/diff checks pass after the default change.
   Slurm launcher reuses PR #3's runner instead of duplicating it.
 - Memory tools are unavailable; these repository notes are the durable fallback.
 - Results: nine tests passed; 266 link cases × three paired repetitions gave
@@ -20,5 +22,5 @@
   Both 105-topology/420-case runs completed at 256 bit/s; all non-rate metrics
   and CV outputs agree; maximum DV mean-rate difference 0.030%. Faster two-worker
   run took 229.557 s locally; no isolated full-workload speedup claim.
-- Next: assess numerical optimiser sensitivity independently before promoting the
-  dense backend; cluster scaling remains unmeasured without a cluster connection.
+- Next: measure parallel scaling; cluster scaling remains unmeasured without
+  a cluster connection. Independent optimiser accuracy analysis remains follow-up.

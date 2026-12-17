@@ -12,11 +12,12 @@ for integration checks. This is a software-performance experiment, not new
 experimental evidence favouring either QKD protocol. It does not attempt to
 re-establish the thesis results.
 
-The new backend is opt-in: `QKD_DV_OPTIMIZER=dense`. The default remains
-`upstream`. Preliminary testing found a numerical difference of 0.038% at 160 km;
-the faster backend is **not bitwise equivalent** and is not approved as a drop-in
-replacement for published results. No tolerances or test requirements were
-relaxed to promote it. The upstream mode calls TNO's original optimiser.
+The dense backend is now the default for Python calls and Slurm jobs, following
+user acceptance of the measured rate differences on 2026-12-17. It is **not
+bitwise equivalent**: the measured maximum link-rate difference was 0.038%.
+Set `QKD_DV_OPTIMIZER=upstream` to reproduce the original optimiser, or pass
+`optimizer_backend="upstream"` explicitly to `dv_rate`. Recorded historical
+results and benchmark source hashes remain unchanged.
 
 The local profile identifies sparse matrix construction inside TNO's optimiser
 as a major overhead. Routing is a small fraction of this workload. Dense mode
@@ -127,8 +128,8 @@ This example permits four simultaneous two-process jobs, with eight disjoint
 shards in total. Choose counts within the cluster allocation; every task must
 see the same immutable source/data tree. One BLAS/OpenMP thread per process
 avoids oversubscription. Output and source/input provenance are separate per
-shard and existing files are refused. The default backend remains upstream;
-export dense explicitly for experimental runs. A single batch job also works.
+shard and existing files are refused. The default backend is dense;
+export `QKD_DV_OPTIMIZER=upstream` for the original optimiser. A single batch job also works.
 No cluster connection was available: only local shard assignment/launch tests
 were executed. This is not a measured HPC scaling claim. CPU job-level
 parallelism is appropriate here; no GPU performance claim is made.
@@ -141,6 +142,6 @@ parallelism is appropriate here; no GPU performance claim is made.
 - The full original thesis and installed TNO 2.0.4 source: objective, optimiser settings and comparison baseline. No new physical assumptions are introduced.
 
 See [results.md](results.md) for executed commands, measured outcomes and the
-promotion decision. Next increment: resolve the optimiser's numerical sensitivity
-against an independent one-dimensional reference before promoting any alternative
-backend; retain upstream results for paper claims in the meantime.
+default-selection decision. Next increment: measure parallel scaling on the
+available hardware or a cluster allocation. An independent optimiser accuracy
+benchmark remains useful follow-up, not a prerequisite for the accepted default.

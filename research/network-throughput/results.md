@@ -1,9 +1,9 @@
 # Results and review decision
 
-The faster backend remains **experimental and opt-in**. Upstream is still the
-default. Dense linear algebra changes floating-point optimisation trajectories;
-these results do not establish exact equivalence or justify silently replacing
-published rates.
+The user accepted the measured numerical differences on 2026-12-17. The faster
+**dense backend is now the default**, with upstream retained as an explicit
+option. Dense linear algebra changes floating-point optimisation trajectories;
+this selection does not imply bitwise equivalence or alter historical results.
 
 ## Full TopologyBench integration
 
@@ -52,13 +52,13 @@ for timing medians/ranges and maximum numerical error.
 
 ## Validation and limits
 
-Nine focused tests pass: representative rate/floor agreement, unchanged default
+The original nine focused tests passed: representative rate/floor agreement, unchanged default
 selection, invalid configuration errors, private optimiser settings, negative-rate
 behaviour, and local Slurm-shard coverage/overwrite protection. The representative
 rate test retains its 1e-4 relative and 1e-12 absolute tolerances; it is not a
 claim that every input meets that bound. The broader sweep exposed a larger
-0.038% difference at 160 km, which prevents an exact-equivalence claim and keeps
-the backend experimental. No test was weakened to hide this finding.
+0.038% difference at 160 km, which prevents an exact-equivalence claim.
+The user accepted this difference when selecting the dense default. No test was weakened to hide this finding.
 
 Ruff checks on new Python files, Bash syntax checking and `git diff --check`
 passed. The original scripts and package dependencies were used for the full
@@ -79,7 +79,10 @@ assignment, process-local solver state, output overwrite refusal, dependency
 provenance, hard-coded runtime paths and unsupported speed claims. The source
 uses configured paths; `/tmp` paths in the execution record are examples/logs.
 
-Next increment: quantify optimiser accuracy against an independent 1-D reference
-before selecting a faster default. In parallel, the unchanged upstream backend
-can use the existing process pool and the new Slurm launcher; cluster scaling
-needs an actual allocation and measurement.
+The default-selection update adds a test of the unset-environment dense path,
+retains the upstream override test, and checks the Slurm dense default.
+All ten tests pass after the default-selection update, along with Ruff, Bash
+syntax and diff checks. The numerical regression tolerances are unchanged.
+
+Next increment: measure parallel scaling on available hardware or an actual
+cluster allocation. Independent optimiser accuracy analysis remains follow-up.

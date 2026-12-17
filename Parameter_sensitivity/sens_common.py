@@ -151,7 +151,7 @@ def dv_rate(L_km=L_KM, eta=None, dark_pergate=None, qber=None, f_ec=None, alpha=
 
     optimizer_backend='dense' uses the same TNO objective and trust-constr
     settings with dense constraint Jacobians. 'upstream' calls TNO unchanged.
-    The QKD_DV_OPTIMIZER environment variable sets the default for scripts.
+    The QKD_DV_OPTIMIZER environment variable overrides the dense default for scripts.
     Change backend only between runs, after clearing any caller's rate caches.
 
     NB: TNO's asymptotic BB84 derives the channel error rate from dark counts and
@@ -160,7 +160,7 @@ def dv_rate(L_km=L_KM, eta=None, dark_pergate=None, qber=None, f_ec=None, alpha=
     a drift angle: polarization_drift = arcsin(sqrt(QBER)) reproduces the target
     QBER to <1e-3 across 0-11% (verified against compute_gain_and_error_rate).
     """
-    backend = optimizer_backend or os.environ.get("QKD_DV_OPTIMIZER", "upstream")
+    backend = optimizer_backend or os.environ.get("QKD_DV_OPTIMIZER", "dense")
     if backend not in ("dense", "upstream"):
         raise ValueError("QKD_DV_OPTIMIZER must be 'dense' or 'upstream'")
     eta = DV_EFFICIENCY if eta is None else eta
