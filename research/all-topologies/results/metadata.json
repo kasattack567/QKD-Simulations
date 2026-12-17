@@ -1,0 +1,102 @@
+{
+  "status": "complete",
+  "config": {
+    "expected_topologies": 105,
+    "floor_bps": 256.0,
+    "optimizer": "dense",
+    "workers": 2,
+    "regimes": {
+      "matched": {
+        "dv_hz": 1000000000.0,
+        "cv_hz": 1000000000.0
+      },
+      "deployed": {
+        "dv_hz": 1000000000.0,
+        "cv_hz": 100000000.0
+      }
+    },
+    "demand_log10_bps": [
+      4.0,
+      8.0,
+      13
+    ],
+    "site_cost_cv_units": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      20
+    ],
+    "rate_table_km": {
+      "min": 0.5,
+      "max": 300.0,
+      "step": 0.5
+    },
+    "uncertainty_samples": "Parameter_sensitivity/uncertainty/uncertainty_samples.csv",
+    "uncertainty_regime": "matched",
+    "uncertainty_quantiles": [
+      0.05,
+      0.5,
+      0.95
+    ]
+  },
+  "python": "3.12.12 (main, Oct 31 2025, 23:14:57) [Clang 21.1.4 ]",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "command": [
+    "research/all-topologies/run.py",
+    "/tmp/qkd-topologybench",
+    "research/all-topologies/results",
+    "--engine-dir",
+    "/tmp/qkd-accepted-engine",
+    "--topology-runner",
+    "/tmp/qkd-run-topologybench.py"
+  ],
+  "commit": "940607fa5be39e00065b2fdcc72c74fb88ccf759",
+  "dirty": [
+    " M Cost/cost_common.py",
+    "?? Cost/cost_batch.py",
+    "?? research/",
+    "?? tests/"
+  ],
+  "source_sha256": {
+    "research/all-topologies/run.py": "281ee17eb6abed73a1ac4dec18c3c2c767f12fa553536f035405882057f4f059",
+    "research/all-topologies/config.json": "18ac4a4218081a4850fcffe29dfedafd2d537274ac4c90b13950eb63ee92ed9b",
+    "Parameter_sensitivity/uncertainty/uncertainty_samples.csv": "e66a159833c6b45eab17f8848c3dd1d35df3887c6fd0d4a509526323c8a9f12b",
+    "external/qkd-run-topologybench.py": "871cb178119e02098880139202ce736c38802242708a46876fa4f678d6a1ddf9",
+    "external/dv_optimizer.py": "cae336300903f16affda2ffcc764bdc1c280988239c2981afa33d4b486ef7da8",
+    "external/sens_common.py": "d18aaf091b33d6d6a4ba65cb62a6841a49122fcec296d03ece07c2c9f1550a40",
+    "Cost/cost_batch.py": "2b30b44377a2103d3c8ab80fc522f665fe172c2a1956f8f1801da7f92c5188f9",
+    "Cost/topo_cost.py": "720c23ea3eaadaeece30a76ba26239e0790282fb4550af8e85834190b31795e5",
+    "Cost/topo_cost_summary.py": "1920a53e26aeade541feb8abf820ca267517f7e8833d516330018acf2e4bcce8",
+    "Cost/cost_common.py": "2225c217ba561fda5d943ca84e956d4dbd9cbbe776ae9ab1e10f37c16cf23dc1",
+    "Networks/topo_direct.py": "cae5f47586905e9e857b5f8c357f74f984ca8e338503e2491a3742e396a7e7ca",
+    "Networks/network_topology.py": "71b7a014e79ce08d24ad2b484e96aef6272aff89bfca843f4ccbdf1aa1c2e8f5",
+    "Networks/topo_realscale_relays.py": "3b3e65164aa5f04a7b5a06c5e7b9e008d9e09f132ce322c34baf7ff739ba5a04",
+    "Networks/network_users.py": "c31f32297b33ef866d581c79801504b72c85cbf9717ad0fa602e8bf7ff41ead0",
+    "Networks/topo_maps.py": "baf9bc0192aae57d9c6a92b802da6542ee14ba31abbadc6c9c7ae456952f3a34",
+    "Networks/topo_loader.py": "4a3d6c22d2a8b899eb62b6e843e493cf335f90bd392de57f95661d0e86ca99c1",
+    "Networks/net_common.py": "0add4b1131fdbbe8c8879f6a2f1dcbd2099e68dda63150712361585f717aee03",
+    "Networks/network.py": "1945fec133e10ecee7ef92c2dc6eb0d889d9696ed820aa2e33bf7fcfee4f5d70",
+    "Networks/network_topology_shapes.py": "4025c761e701eaca5f4406e1e29f8a53a2d88b13b33ffc6812d4a8c76848f818",
+    "Networks/network_sweep.py": "9e07e5ad00e1a98822a0d96a0e1a8370a23f9c65fcf0c04485bb86e5939d4f9c",
+    "Networks/network_tradeoff.py": "9bc6dc5c80e5a1464145975085a3e134c99a34980caede566ff77bdd92b79dc9"
+  },
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "qosst-skr": "0.10.0",
+    "tno.quantum.communication.qkd_key_rate": "2.0.4"
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "elapsed_seconds": 247.99185645200487,
+  "baseline_cases": 840,
+  "topology_count": 105
+}

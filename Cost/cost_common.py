@@ -27,7 +27,7 @@ n is chosen to MINIMISE edge cost
 
 so each protocol picks its own cost-optimal relay spacing, and that optimum
 shifts with the site-to-system cost ratio q = c_site / c_sys. Hops must clear
-the suite's reachability floor (net_common.REACHABLE_BPS, 1 kbit/s) to count
+the suite's reachability floor (net_common.REACHABLE_BPS, 256 bit/s) to count
 at all — same validity floor as every other script.
 
 Dividing by c_sys, provisioning depends only on q, and
@@ -68,7 +68,7 @@ to carry c_min (per-edge service level, not routed end-to-end demands); relays
 sit mid-span per edge and are not shared between edges; fibre is assumed
 available with unlimited wavelengths (hardware + sites only — no fibre lease,
 no quantum-channel co-existence penalty); rates are the suite's asymptotic
-engines with the 1 kbit/s validity floor.
+engines with the 256 bit/s validity floor.
 """
 import math
 import os
@@ -105,7 +105,7 @@ def _add_candidates():
 
 _add_candidates()
 
-from net_common import REACHABLE_BPS                      # noqa: E402  1 kbit/s validity floor
+from net_common import REACHABLE_BPS                      # noqa: E402  256 bit/s validity floor
 from sens_common import dv_rate, cv_rate                  # noqa: E402  locked-baseline engines
 from topo_loader import (TOPOLOGY_FILES, load_topology,   # noqa: E402
                          edge_lengths)
@@ -282,11 +282,12 @@ class CostModel:
     """Caches provisioning per (topology, protocol, c_min, q) so sweeps and
     bisections stay fast. Topologies are loaded once."""
 
-    def __init__(self, tables, cv_key, floor_bps=REACHABLE_BPS):
+    def __init__(self, tables, cv_key, floor_bps=REACHABLE_BPS, *, topologies=None):
         self.rt = tables
         self.cv_key = cv_key
         self.floor = floor_bps
-        self.topos = {n: load_topology(n) for n in TOPOLOGY_FILES}
+        self.topos = (dict(topologies) if topologies is not None else
+                      {n: load_topology(n) for n in TOPOLOGY_FILES})
         self._cache = {}
 
     def provision(self, name, proto, cmin_bps, q):
