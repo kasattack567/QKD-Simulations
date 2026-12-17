@@ -62,4 +62,4 @@
   records QOSST's missing finite-key support and TNO 2.0.4 source issues. Nine
   positive diagnostic returns are not secure-rate evidence. Next finite-key step:
   audited BB84 security budget and phase-error reference, then CV finite layer.
-- Cost-resolution draft PR being prepared. Memory unavailable; repo notes used.
+- [Draft PR #9](https://github.com/kasattack567/QKD-Simulations/pull/9) is open; experiment commit `043cf29`. Memory unavailable; repo notes used.

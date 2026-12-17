@@ -14,5 +14,6 @@ price curves and legacy uncertainty propagation; [draft PR #7](https://github.co
 
 [Cost-resolution sensitivity](cost-resolution/README.md): two all-105 refined
 grids complete; equal-price rankings stable but some break-even values unconverged.
+[Draft PR #9](https://github.com/kasattack567/QKD-Simulations/pull/9), commit `043cf29`.
 [Finite-key investigation, separate branch](https://github.com/kasattack567/QKD-Simulations/pull/8):
 capability/source audit only; no validated finite-key rate results.
