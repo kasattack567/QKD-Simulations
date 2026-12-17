@@ -1,0 +1,11 @@
+# Paper evidence map
+
+| Statement | Evidence | Classification |
+|---|---|---|
+| Installed QOSST lacks finite-key calculators | Module inventory and official calculator documentation linked in finite-key README | Established version-specific capability |
+| TNO's finite-key implementation needs audit before comparison | probe_results.json, source constants and cited paper | Engineering finding; positive return is not proof of security |
+| Trusted-heterodyne finite-key extension is feasible | Pirandola 2021 candidate construction and implementation plan | Research proposal, not validated implementation |
+| Finite blocks change topology rankings or protocol advantage | None yet | Hypothesis; no paper claim permitted |
+
+Use the asymptotic evidence from PR #7 separately. No finite-key numbers from the
+diagnostic probe may be presented as secure-key rates or protocol-ranking evidence.
