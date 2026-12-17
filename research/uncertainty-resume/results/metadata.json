@@ -1,0 +1,413 @@
+{
+  "config": {
+    "baseline_revision": "940607fa5be39e00065b2fdcc72c74fb88ccf759",
+    "seeds": [
+      10,
+      11
+    ],
+    "floors_bps": [
+      256,
+      1000
+    ],
+    "max_samples": 4,
+    "samples": 2
+  },
+  "source_revision": "940607fa5be39e00065b2fdcc72c74fb88ccf759",
+  "working_tree_status": "M Parameter_sensitivity/uncertainty_analysis.py\n M README.md\n?? Parameter_sensitivity/uncertainty_provenance.py\n?? research/\n?? tests/",
+  "cases": [
+    {
+      "seed": 10,
+      "floor_bps": 256,
+      "equal": true,
+      "manifest": {
+        "clock_hz": 1000000000.0,
+        "columns": [
+          "dv_eta",
+          "dv_dark",
+          "dv_qber",
+          "dv_f_ec",
+          "cv_eta",
+          "cv_vel",
+          "cv_xib",
+          "cv_beta",
+          "alpha",
+          "crossover_km",
+          "dv_reach_km",
+          "cv_reach_km",
+          "span_ratio"
+        ],
+        "design_sha256": "14cd61290903b9026bc8f43035e8f21dd4d04e9e35a61bf87d3520782198a1f6",
+        "detection": "heterodyne",
+        "floor_bps": 256,
+        "max_samples": 4,
+        "packages": {
+          "numpy": "1.26.4",
+          "qosst-skr": "0.10.0",
+          "scipy": "1.17.1",
+          "tno.quantum.communication.qkd_key_rate": "2.0.4"
+        },
+        "platform": "macOS-14.7.8-x86_64-i386-64bit",
+        "priors": {
+          "alpha": [
+            0.19,
+            0.23,
+            "lin",
+            "both"
+          ],
+          "cv_beta": [
+            0.9,
+            0.96,
+            "lin",
+            "CV"
+          ],
+          "cv_eta": [
+            0.56,
+            0.68,
+            "lin",
+            "CV"
+          ],
+          "cv_vel": [
+            0.01,
+            0.27,
+            "lin",
+            "CV"
+          ],
+          "cv_xib": [
+            0.0001,
+            0.002,
+            "lin",
+            "CV"
+          ],
+          "dv_dark": [
+            1.0,
+            70.0,
+            "log",
+            "DV"
+          ],
+          "dv_eta": [
+            0.411,
+            0.731,
+            "lin",
+            "DV"
+          ],
+          "dv_f_ec": [
+            1.036,
+            1.2,
+            "lin",
+            "DV"
+          ],
+          "dv_qber": [
+            0.005,
+            0.018,
+            "lin",
+            "DV"
+          ]
+        },
+        "python": "3.12.12",
+        "schema_version": 1,
+        "seed": 10,
+        "source_sha256": {
+          "sens_common.py": "45d2bc3ec3bf5213cd552bd1eb66a0ab98fb9295ff252c405af518120c3cfebf",
+          "uncertainty_analysis.py": "4a7bb7e56738834d7f51def31e5db5052a7bbe99f08701718a04b40c44e4f94c",
+          "uncertainty_provenance.py": "37c0500db9580ef12120b7abe63b1327ee8b847e399555fbe969341a41c85410"
+        }
+      }
+    },
+    {
+      "seed": 10,
+      "floor_bps": 1000,
+      "equal": true,
+      "manifest": {
+        "clock_hz": 1000000000.0,
+        "columns": [
+          "dv_eta",
+          "dv_dark",
+          "dv_qber",
+          "dv_f_ec",
+          "cv_eta",
+          "cv_vel",
+          "cv_xib",
+          "cv_beta",
+          "alpha",
+          "crossover_km",
+          "dv_reach_km",
+          "cv_reach_km",
+          "span_ratio"
+        ],
+        "design_sha256": "14cd61290903b9026bc8f43035e8f21dd4d04e9e35a61bf87d3520782198a1f6",
+        "detection": "heterodyne",
+        "floor_bps": 1000,
+        "max_samples": 4,
+        "packages": {
+          "numpy": "1.26.4",
+          "qosst-skr": "0.10.0",
+          "scipy": "1.17.1",
+          "tno.quantum.communication.qkd_key_rate": "2.0.4"
+        },
+        "platform": "macOS-14.7.8-x86_64-i386-64bit",
+        "priors": {
+          "alpha": [
+            0.19,
+            0.23,
+            "lin",
+            "both"
+          ],
+          "cv_beta": [
+            0.9,
+            0.96,
+            "lin",
+            "CV"
+          ],
+          "cv_eta": [
+            0.56,
+            0.68,
+            "lin",
+            "CV"
+          ],
+          "cv_vel": [
+            0.01,
+            0.27,
+            "lin",
+            "CV"
+          ],
+          "cv_xib": [
+            0.0001,
+            0.002,
+            "lin",
+            "CV"
+          ],
+          "dv_dark": [
+            1.0,
+            70.0,
+            "log",
+            "DV"
+          ],
+          "dv_eta": [
+            0.411,
+            0.731,
+            "lin",
+            "DV"
+          ],
+          "dv_f_ec": [
+            1.036,
+            1.2,
+            "lin",
+            "DV"
+          ],
+          "dv_qber": [
+            0.005,
+            0.018,
+            "lin",
+            "DV"
+          ]
+        },
+        "python": "3.12.12",
+        "schema_version": 1,
+        "seed": 10,
+        "source_sha256": {
+          "sens_common.py": "45d2bc3ec3bf5213cd552bd1eb66a0ab98fb9295ff252c405af518120c3cfebf",
+          "uncertainty_analysis.py": "4a7bb7e56738834d7f51def31e5db5052a7bbe99f08701718a04b40c44e4f94c",
+          "uncertainty_provenance.py": "37c0500db9580ef12120b7abe63b1327ee8b847e399555fbe969341a41c85410"
+        }
+      }
+    },
+    {
+      "seed": 11,
+      "floor_bps": 256,
+      "equal": true,
+      "manifest": {
+        "clock_hz": 1000000000.0,
+        "columns": [
+          "dv_eta",
+          "dv_dark",
+          "dv_qber",
+          "dv_f_ec",
+          "cv_eta",
+          "cv_vel",
+          "cv_xib",
+          "cv_beta",
+          "alpha",
+          "crossover_km",
+          "dv_reach_km",
+          "cv_reach_km",
+          "span_ratio"
+        ],
+        "design_sha256": "69616ad21c6fe22b367d4893cdcd944c93c3dfddd2a2a79adbc5296d17915b70",
+        "detection": "heterodyne",
+        "floor_bps": 256,
+        "max_samples": 4,
+        "packages": {
+          "numpy": "1.26.4",
+          "qosst-skr": "0.10.0",
+          "scipy": "1.17.1",
+          "tno.quantum.communication.qkd_key_rate": "2.0.4"
+        },
+        "platform": "macOS-14.7.8-x86_64-i386-64bit",
+        "priors": {
+          "alpha": [
+            0.19,
+            0.23,
+            "lin",
+            "both"
+          ],
+          "cv_beta": [
+            0.9,
+            0.96,
+            "lin",
+            "CV"
+          ],
+          "cv_eta": [
+            0.56,
+            0.68,
+            "lin",
+            "CV"
+          ],
+          "cv_vel": [
+            0.01,
+            0.27,
+            "lin",
+            "CV"
+          ],
+          "cv_xib": [
+            0.0001,
+            0.002,
+            "lin",
+            "CV"
+          ],
+          "dv_dark": [
+            1.0,
+            70.0,
+            "log",
+            "DV"
+          ],
+          "dv_eta": [
+            0.411,
+            0.731,
+            "lin",
+            "DV"
+          ],
+          "dv_f_ec": [
+            1.036,
+            1.2,
+            "lin",
+            "DV"
+          ],
+          "dv_qber": [
+            0.005,
+            0.018,
+            "lin",
+            "DV"
+          ]
+        },
+        "python": "3.12.12",
+        "schema_version": 1,
+        "seed": 11,
+        "source_sha256": {
+          "sens_common.py": "45d2bc3ec3bf5213cd552bd1eb66a0ab98fb9295ff252c405af518120c3cfebf",
+          "uncertainty_analysis.py": "4a7bb7e56738834d7f51def31e5db5052a7bbe99f08701718a04b40c44e4f94c",
+          "uncertainty_provenance.py": "37c0500db9580ef12120b7abe63b1327ee8b847e399555fbe969341a41c85410"
+        }
+      }
+    },
+    {
+      "seed": 11,
+      "floor_bps": 1000,
+      "equal": true,
+      "manifest": {
+        "clock_hz": 1000000000.0,
+        "columns": [
+          "dv_eta",
+          "dv_dark",
+          "dv_qber",
+          "dv_f_ec",
+          "cv_eta",
+          "cv_vel",
+          "cv_xib",
+          "cv_beta",
+          "alpha",
+          "crossover_km",
+          "dv_reach_km",
+          "cv_reach_km",
+          "span_ratio"
+        ],
+        "design_sha256": "69616ad21c6fe22b367d4893cdcd944c93c3dfddd2a2a79adbc5296d17915b70",
+        "detection": "heterodyne",
+        "floor_bps": 1000,
+        "max_samples": 4,
+        "packages": {
+          "numpy": "1.26.4",
+          "qosst-skr": "0.10.0",
+          "scipy": "1.17.1",
+          "tno.quantum.communication.qkd_key_rate": "2.0.4"
+        },
+        "platform": "macOS-14.7.8-x86_64-i386-64bit",
+        "priors": {
+          "alpha": [
+            0.19,
+            0.23,
+            "lin",
+            "both"
+          ],
+          "cv_beta": [
+            0.9,
+            0.96,
+            "lin",
+            "CV"
+          ],
+          "cv_eta": [
+            0.56,
+            0.68,
+            "lin",
+            "CV"
+          ],
+          "cv_vel": [
+            0.01,
+            0.27,
+            "lin",
+            "CV"
+          ],
+          "cv_xib": [
+            0.0001,
+            0.002,
+            "lin",
+            "CV"
+          ],
+          "dv_dark": [
+            1.0,
+            70.0,
+            "log",
+            "DV"
+          ],
+          "dv_eta": [
+            0.411,
+            0.731,
+            "lin",
+            "DV"
+          ],
+          "dv_f_ec": [
+            1.036,
+            1.2,
+            "lin",
+            "DV"
+          ],
+          "dv_qber": [
+            0.005,
+            0.018,
+            "lin",
+            "DV"
+          ]
+        },
+        "python": "3.12.12",
+        "schema_version": 1,
+        "seed": 11,
+        "source_sha256": {
+          "sens_common.py": "45d2bc3ec3bf5213cd552bd1eb66a0ab98fb9295ff252c405af518120c3cfebf",
+          "uncertainty_analysis.py": "4a7bb7e56738834d7f51def31e5db5052a7bbe99f08701718a04b40c44e4f94c",
+          "uncertainty_provenance.py": "37c0500db9580ef12120b7abe63b1327ee8b847e399555fbe969341a41c85410"
+        }
+      }
+    }
+  ],
+  "comparison": "byte-identical CSV, baseline/full/resumed",
+  "command": "python research/uncertainty-resume/run.py research/uncertainty-resume/config.json NEW_OUTPUT_DIRECTORY"
+}

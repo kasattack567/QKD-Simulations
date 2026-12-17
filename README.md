@@ -173,18 +173,21 @@ python uncertainty_analysis.py --floor-bps 1000                  # different usa
 ```
 
 Output goes to `uncertainty/` by default (change with `--output-dir`). The dissertation
-results use 1024 samples, and those samples are included as `uncertainty_samples.csv`.
-To re-analyse them without re-sampling:
+results use 1024 samples; the historical samples are included under
+`Parameter_sensitivity/uncertainty/uncertainty_samples.csv`.
 
-```bash
-mkdir -p uncertainty
-cp uncertainty_samples.csv uncertainty/
-python uncertainty_analysis.py --analyse-only
-```
+**Provenance:** new runs write `uncertainty_samples.csv.manifest.json` alongside
+the CSV. Keep both files together. Resume and analysis reject changed seeds, fixed
+design sizes, priors, usability floors, source files or numerical environments, and
+check saved parameter rows against the recorded design. Increasing `--samples`
+within the same `--max-samples` design is supported. Only one process may write a
+run. Use a new output directory when changing settings; preserve previous results.
 
-**Important:** delete `uncertainty/uncertainty_samples.csv` after any change to the
-parameter baseline. The resume logic counts rows only, so it will otherwise extend a
-file generated under the old baseline.
+Legacy CSVs, including the dissertation samples,
+have no manifest and cannot be verified by this version. They remain readable as
+historical data; reproduce their original analysis using the original source and
+environment, or generate a fresh run in a new directory. Do not invent a manifest
+for old samples. See [the provenance experiment](research/uncertainty-resume/README.md).
 
 ## Configuration
 

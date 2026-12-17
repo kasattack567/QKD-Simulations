@@ -30,11 +30,11 @@ BASELINE. DV: Clason et al. 2026 (ID281 SNSPD, 300 km trusted-node trial) with
 Mueller et al. 2024 error correction. CV: Wang et al. 2019 (only source for the
 eps_a/eps_b Eq. 12 decomposition). DV f_EC and CV beta are NOT matched.
 
-RESUMABILITY. ~1.9 s/sample (DV intensity opt dominates). Design is generated
-up front and evaluated incrementally, appending each row to the CSV; runs can
-be stopped and resumed. Resume keys off row count only — a header schema check
-guards column names but not band changes. Delete uncertainty_samples.csv after
-any baseline change.
+RESUMABILITY. Design is generated up front and evaluated incrementally. A JSON
+sidecar binds each CSV to its design, floor, source and numerical environment.
+Resume and analysis verify that provenance and every input row. Preserve old
+runs and use a new output directory for changed settings or legacy CSVs.
+Only one process may write a given run. A partial final row fails closed.
 
 USAGE
     python uncertainty_analysis.py --samples 128
@@ -43,11 +43,13 @@ USAGE
 """
 
 import argparse
+import json
 import os
 import sys
 import time
 
 import numpy as np
+
 
 # --------------------------------------------------------------------------
 # path shim: this file lives beside sens_common.py, but topo_loader.py lives
@@ -127,7 +129,7 @@ def _bisect(f, thr, lo, hi, iters):
 
 def _engines(p):
     """Return (DV, CV) rate functions of distance for one parameter draw."""
-    from sens_common import dv_rate, cv_rate, DARK_CPS_TO_PERGATE
+    from sens_common import DARK_CPS_TO_PERGATE, cv_rate, dv_rate
     DV = lambda L: dv_rate(L_km=L, eta=p["dv_eta"], alpha=p["alpha"],
                            dark_pergate=p["dv_dark"] * DARK_CPS_TO_PERGATE,
                            qber=p["dv_qber"], f_ec=p["dv_f_ec"])
@@ -229,26 +231,25 @@ def build_design(n, seed):
 
 
 def sample(csv_path, n_target, max_n, seed, floor_bps):
+    from uncertainty_provenance import make_manifest, manifest_path, validate_rows
+
+    if not 1 <= n_target <= max_n:
+        raise ValueError("Require 1 <= samples <= max_samples; keep max_samples fixed.")
+    if not np.isfinite(floor_bps) or floor_bps <= 0:
+        raise ValueError("floor_bps must be finite and positive.")
     names, cols = build_design(max_n, seed)
     header = names + OUTPUTS
+    manifest = make_manifest(seed, max_n, floor_bps, PRIORS, names, cols, OUTPUTS)
     done = 0
     if os.path.exists(csv_path):
-        with open(csv_path) as fh:
-            first = fh.readline().strip()
-            done = max(sum(1 for _ in fh), 0)
-        # Guard against resuming onto a file written under different columns.
-        # This catches a renamed parameter (dv_beta -> dv_f_ec) but NOT a changed
-        # band, so delete the CSV after any baseline change regardless.
-        if first.split(",") != header:
-            sys.exit(
-                f"{os.path.basename(csv_path)} has a different column set:\n"
-                f"   file:     {first}\n"
-                f"   expected: {','.join(header)}\n"
-                "Delete it and resample. (Note a changed BAND cannot be detected "
-                "this way, so delete after any baseline change.)")
+        done = validate_rows(csv_path, manifest, names, cols, OUTPUTS)
         print(f"resuming: {done} samples already in {os.path.basename(csv_path)}")
     else:
-        with open(csv_path, "w") as fh:
+        # Exclusive creation preserves orphaned metadata after an interrupted start.
+        with manifest_path(csv_path).open("x") as fh:
+            json.dump(manifest, fh, indent=2, sort_keys=True)
+            fh.write("\n")
+        with open(csv_path, "x") as fh:
             fh.write(",".join(header) + "\n")
     if done >= n_target:
         print(f"already have {done} >= {n_target}; nothing to do")
@@ -337,7 +338,24 @@ def relay_budget(dv_span, cv_span):
 # --------------------------------------------------------------------------
 # reporting
 # --------------------------------------------------------------------------
+def validate_run(csv_path: str, floor_bps: float) -> int:
+    """Validate a saved run independently of the bootstrap analysis seed."""
+    from uncertainty_provenance import make_manifest, read_manifest, validate_rows
+
+    saved = read_manifest(csv_path)
+    try:
+        design_seed, max_n = saved["seed"], saved["max_samples"]
+        if not isinstance(design_seed, int) or not isinstance(max_n, int) or max_n < 1:
+            raise ValueError("Invalid design seed or size in provenance.")
+    except KeyError as exc:
+        raise ValueError("Incomplete uncertainty provenance.") from exc
+    names, cols = build_design(max_n, design_seed)
+    expected = make_manifest(design_seed, max_n, floor_bps, PRIORS, names, cols, OUTPUTS)
+    return validate_rows(csv_path, expected, names, cols, OUTPUTS)
+
+
 def analyse(csv_path, out_dir, seed=0, floor_bps=256.0):
+    validate_run(csv_path, floor_bps)
     import csv as _csv
     with open(csv_path) as fh:
         rows = list(_csv.DictReader(fh))
