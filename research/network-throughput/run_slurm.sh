@@ -38,6 +38,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 export MPLBACKEND=Agg QKD_REACHABLE_BPS=256
 export QKD_DV_CLOCK_HZ=1e9 QKD_CV_CLOCK_HZ=1e9
 export QKD_DV_OPTIMIZER="${QKD_DV_OPTIMIZER:-upstream}"
+export QKD_ENGINE_DIR="${PWD}/Parameter_sensitivity"
 export PYTHONPATH="${PWD}/Networks${PYTHONPATH:+:$PYTHONPATH}"
 output="$QKD_OUTPUT_DIR/${SLURM_ARRAY_JOB_ID:-${SLURM_JOB_ID:-local}}-${index}.jsonl"
 "$QKD_PYTHON" - "$output.manifest.json" "$shard" <<'PY'
@@ -57,7 +58,7 @@ manifest = {
     'python': sys.version,
     'platform': platform.platform(),
     'environment': {k: v for k, v in os.environ.items()
-                    if k in ('QKD_DV_OPTIMIZER', 'QKD_REACHABLE_BPS',
+                    if k in ('QKD_DV_OPTIMIZER', 'QKD_ENGINE_DIR', 'QKD_REACHABLE_BPS',
                              'QKD_DV_CLOCK_HZ', 'QKD_CV_CLOCK_HZ',
                              'SLURM_CPUS_PER_TASK', 'SLURM_ARRAY_TASK_ID',
                              'OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS')},

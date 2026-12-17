@@ -20,6 +20,15 @@ class DenseOptimizerTests(unittest.TestCase):
                 np.testing.assert_allclose(actual, reference, rtol=1e-4, atol=1e-12)
                 self.assertEqual(actual >= 256e-9, reference >= 256e-9)
 
+    def test_default_does_not_use_experimental_backend(self):
+        with (
+            patch.dict(os.environ, {"QKD_DV_OPTIMIZER": "upstream"}),
+            patch.object(engine, "optimize_dense") as dense,
+        ):
+            expected = engine.dv_rate(59, optimizer_backend="upstream")
+            self.assertEqual(engine.dv_rate(59), expected)
+            dense.assert_not_called()
+
     def test_invalid_backend_is_not_silently_zero(self):
         with self.assertRaisesRegex(ValueError, "dense.*upstream"):
             engine.dv_rate(59, optimizer_backend="typo")
