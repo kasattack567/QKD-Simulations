@@ -10,6 +10,8 @@
   PR #3 (`research/topology-performance-baseline`) and PR #4
   (`fix/uncertainty-resume-provenance`) remain pending, not accepted into main.
 - Active branch: `research/network-throughput`; implementation commit `44bd6c6`.
+  [PR #6](https://github.com/kasattack567/QKD-Simulations/pull/6) is open as a
+  draft to main; nothing merged or set to auto-merge.
   Dense trust-constr backend is experimental and opt-in; upstream stays default.
   Slurm launcher reuses PR #3's runner instead of duplicating it.
 - Memory tools are unavailable; these repository notes are the durable fallback.
