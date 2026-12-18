@@ -6,7 +6,8 @@
   use 256 bit/s only and retain protocol-specific physical assumptions.
 - PRs #3, #4, #6 and #7 remain pending, not main. #5 reproduction PR is closed.
   #7 provides all-105 asymptotic baseline/cost/legacy-uncertainty results.
-  Independent branch `research/cost-resolution` is testing interpolation effects.
+  Independent branch `research/cost-resolution` has draft PR #9: zero equal-price winner flips on tested finer grids,
+  but break-even tails are not converged (maximum shift 19.794%).
 - [Finite-key investigation](finite-key/README.md): QOSST 0.10.0 has no finite-key
   calculator. TNO 2.0.4 has one but installed source has a negative security-budget
   residual, exponent/scientific-notation discrepancy against its paper, and an
@@ -14,7 +15,10 @@
   positive numbers; they are not validated secure-rate results.
 - Proposed CV layer: trusted heterodyne, collective Gaussian attack scope, explicit
   PE/entropy/privacy terms and convention mapping; general-attack claim deferred.
-- Next: audited BB84 budget/phase-error reference case, then CV finite-key layer;
+- Completed: [budget/sampling primitives](finite-key/REFERENCE.md), seven tests,
+  188 exact small-population cases; no rate certification. Population mapping
+  between single-photon errors and total sifted detections remains unresolved.
+- Next: audit finite-decoy LP directions, truncation and count mapping; then CV;
   validate links before extending to all 105. Equal states and equal time are
   separate comparisons. Allocate network failure budgets across used hop blocks.
 - No library patched, no finite-key protocol ranking, no user results overwritten.

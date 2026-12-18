@@ -1,0 +1,22 @@
+{
+  "purpose": "Arithmetic and sampling audit only; no secure-key rates",
+  "security": {
+    "secrecy": 8.881784197001252e-16,
+    "correctness": 8.881784197001252e-16,
+    "epsilon_1": 2.7755575615628914e-17,
+    "epsilon_2": 2.7755575615628914e-17,
+    "epsilon_3": 2.7755575615628914e-17,
+    "epsilon_e": 5.551115123125783e-17,
+    "epsilon_x": 2.7755575615628914e-17,
+    "truncation_x": 8.673617379884035e-19,
+    "truncation_z": 8.673617379884035e-19
+  },
+  "sampling_cases": [
+    {"label": "small_single_photon_population", "retained": 10000, "sampled": 1000},
+    {"label": "reference_population", "retained": 1000000, "sampled": 100000},
+    {"label": "large_population", "retained": 100000000, "sampled": 10000000}
+  ],
+  "error_rate_upper": 0.01,
+  "exact_splits": [[5, 5], [10, 5], [5, 10], [30, 20]],
+  "exact_failures": [0.1, 0.01]
+}

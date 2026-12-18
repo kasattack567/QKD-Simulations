@@ -2,8 +2,8 @@
 
 Branch: **finite-key**, created separately from main `940607f` at the user's
 request. No asymptotic experiment, installed dependency, pending PR or historical
-result is overwritten. This is a findings/proposal increment, **not a completed
-finite-key rate implementation**. The initial comparison unit is one link and one
+result is overwritten. This includes a feasibility report and [checked reference primitives](REFERENCE.md),
+**not a completed finite-key rate implementation**. The initial comparison unit is one link and one
 acquisition block; all 105 topologies follow only after the link models validate.
 
 ## Answer
@@ -167,8 +167,12 @@ explicit and the final lint check passes. A guessed entropy-module path did not
 exist; source inspection used the actual BB84 implementation instead. These are
 not successful finite-key validation claims. No dependency code was patched.
 
-**Next finite-key increment:** reproduce the BB84 paper's valid security-budget
-and phase-error calculation in an isolated audited adapter, with an independent
-reference case. Then implement the CV finite-key layer under the documented
-collective-attack/trusted-receiver scope. No 105-topology finite-key conclusions
-are available yet. Memory tools are unavailable; repository notes preserve state.
+**Completed follow-up:** [budget and sampling reference audit](REFERENCE.md),
+with independent Decimal/rational checks and exact small-population enumeration.
+These primitives reject invalid inputs; no finite-decoy estimator is certified.
+
+**Next finite-key increment:** audit finite-decoy LP bound directions, photon
+truncation and the single-photon sample-count mapping before connecting the
+reference primitives to rate calculations. Then implement the CV layer and its
+benchmarks. No 105-topology finite-key conclusions are available yet. Memory tools
+are unavailable; repository notes preserve state.

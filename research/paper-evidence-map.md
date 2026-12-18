@@ -9,3 +9,8 @@
 
 Use the asymptotic evidence from PR #7 separately. No finite-key numbers from the
 diagnostic probe may be presented as secure-key rates or protocol-ranking evidence.
+
+Reference follow-up: [budget/sampling audit](finite-key/REFERENCE.md) validates
+arithmetic on controlled cases and rejects invalid allocations. This is an
+engineering finding, not secure-rate evidence. The sample-population mapping and
+finite-decoy LP remain unresolved; no finite-key comparison claim is supported.
