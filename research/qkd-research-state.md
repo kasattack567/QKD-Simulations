@@ -20,7 +20,10 @@
   between single-photon errors and total sifted detections remains unresolved.
 - Completed: [finite-LP audit](finite-key/LP_AUDIT.md), five source/constraint
   discrepancies reproduced; all 13 tests pass. Installed solver remains unchanged.
-- Next: isolated corrected count-bound LP, multi-intensity fixture validation; then CV;
+- Completed: [independent count-bound solver](finite-key/COUNT_BOUNDS.md): 18
+  known-count cases enclosed, 23 tests passed, CSV rerun identical. Exact rational
+  dual bounds cover floating-point LP coefficients, not the full physical model.
+- Next: single-photon sampling/security mapping and BB84 block key length; then CV;
   validate links before extending to all 105. Equal states and equal time are
   separate comparisons. Allocate network failure budgets across used hop blocks.
 - No library patched, no finite-key protocol ranking, no user results overwritten.

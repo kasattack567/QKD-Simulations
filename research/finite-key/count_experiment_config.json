@@ -1,0 +1,13 @@
+{
+  "purpose": "Synthetic count-bound validation; no QKD key-rate claims",
+  "emitted_basis_pulses": [1000000, 100000000, 10000000000],
+  "intensities": [0.6, 0.2, 0.0],
+  "probabilities": [0.7, 0.2, 0.1],
+  "cutoffs": [5, 10, 20],
+  "synthetic_yield_transmission": 0.1,
+  "synthetic_vacuum_yield": 0.000001,
+  "event_factors": {"detections": 1.0, "errors": 0.01},
+  "intensity_failure": 1e-12,
+  "photon_failure": 1e-12,
+  "tail_failure": 1e-12
+}

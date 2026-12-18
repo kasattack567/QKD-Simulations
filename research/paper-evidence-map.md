@@ -18,3 +18,8 @@ finite-decoy LP remain unresolved; no finite-key comparison claim is supported.
 [Finite-LP audit](finite-key/LP_AUDIT.md): confirmed objective, tail, interval and
 count-unit discrepancies in pinned TNO 2.0.4. Engineering evidence only; no
 protocol-effect or corrected-rate claim. Sampling proof mapping still unresolved.
+
+[Corrected count bounds](finite-key/COUNT_BOUNDS.md) enclose all 18 known synthetic
+counts and tighten with block size in the tested fixed-cutoff scenarios. This is
+validated engineering evidence, not protocol advantage or full security evidence.
+Floating-point coefficient uncertainty and phase-error mapping remain open.

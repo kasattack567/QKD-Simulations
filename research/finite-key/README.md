@@ -174,8 +174,11 @@ These primitives reject invalid inputs; no finite-decoy estimator is certified.
 **Completed LP follow-up:** [five reproducible implementation discrepancies](LP_AUDIT.md),
 including objective direction, omitted mass and count units. No dependency patched.
 
-**Next finite-key increment:** implement an isolated corrected count-bound LP and
-validate multi-intensity fixtures. Resolve single-photon sampling before connecting
-the reference primitives to rate calculations. Then implement the CV layer and its
+**Completed solver increment:** [independent count-bound LP](COUNT_BOUNDS.md),
+18 controlled cases and 23 total passing tests. Outward optimisation bounds cover
+the assembled floating-point LP; no full security certification is claimed.
+
+**Next finite-key increment:** resolve single-photon sampling/security mapping
+and validate a complete BB84 block key-length calculation. Then implement the CV layer and its
 benchmarks. No 105-topology finite-key conclusions are available yet. Memory tools
 are unavailable; repository notes preserve state.
