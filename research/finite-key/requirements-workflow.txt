@@ -1,0 +1,12 @@
+# Tested with Python 3.12.12. Production models do not call TNO/QOSST rate solvers;
+# benchmarks and original network-module imports require their packages.
+numpy==1.26.4
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.11.2
+networkx==3.7
+openpyxl==3.1.5
+qosst-skr==0.10.0
+qosst-core==0.10.1
+tno.quantum.communication.qkd_key_rate==2.0.4
+ruff==0.17.7

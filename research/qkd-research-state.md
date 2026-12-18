@@ -1,30 +1,37 @@
 # Research continuity — finite-key
 
-- Branch `finite-key`, separate worktree, from main `940607f` on 2026-12-17.
-- User requested investigation of finite-key BB84/GG02 and a separate branch.
-- Original 55-page thesis was read in prior work. Preserve its asymptotic results;
-  use 256 bit/s only and retain protocol-specific physical assumptions.
-- PRs #3, #4, #6 and #7 remain pending, not main. #5 reproduction PR is closed.
-  #7 provides all-105 asymptotic baseline/cost/legacy-uncertainty results.
-  Independent branch `research/cost-resolution` has draft PR #9: zero equal-price winner flips on tested finer grids,
-  but break-even tails are not converged (maximum shift 19.794%).
-- [Finite-key investigation](finite-key/README.md): QOSST 0.10.0 has no finite-key
-  calculator. TNO 2.0.4 has one but installed source has a negative security-budget
-  residual, exponent/scientific-notation discrepancy against its paper, and an
-  error-count/entropy issue requiring audit. Nine diagnostic calls returned finite
-  positive numbers; they are not validated secure-rate results.
-- Proposed CV layer: trusted heterodyne, collective Gaussian attack scope, explicit
-  PE/entropy/privacy terms and convention mapping; general-attack claim deferred.
-- Completed: [budget/sampling primitives](finite-key/REFERENCE.md), seven tests,
-  188 exact small-population cases; no rate certification. Population mapping
-  between single-photon errors and total sifted detections remains unresolved.
-- Completed: [finite-LP audit](finite-key/LP_AUDIT.md), five source/constraint
-  discrepancies reproduced; all 13 tests pass. Installed solver remains unchanged.
-- Completed: [independent count-bound solver](finite-key/COUNT_BOUNDS.md): 18
-  known-count cases enclosed, 23 tests passed, CSV rerun identical. Exact rational
-  dual bounds cover floating-point LP coefficients, not the full physical model.
-- Next: single-photon sampling/security mapping and BB84 block key length; then CV;
-  validate links before extending to all 105. Equal states and equal time are
-  separate comparisons. Allocate network failure budgets across used hop blocks.
-- No library patched, no finite-key protocol ranking, no user results overwritten.
-- Memory unavailable; this repository is the durable record. [Draft PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8) is open to main; nothing merged.
+- Branch `finite-key`, separate worktree, from main `940607f`; draft
+  [PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8). Nothing merged.
+- Latest user instruction expands beyond small increments: complete the finite-key
+  workflow. Both expected-data block models, link studies, all-105 predictions,
+  numerical validation, sensitivity, tables and SVG figures are now implemented.
+- Entire 55-page thesis read in preceding work. Historical code/results preserved;
+  floor stays 256 bit/s. No thesis reproduction PR reopened (#5 remains closed).
+- Verified branch name `research/topology-performance-baseline`; #3/#4/#6/#7 are
+  pending, not main. #7 is the asymptotic all-105/cost baseline. Separate #9 cost
+  resolution found no tested winner flips but nonconverged break-even tails.
+- [Workflow](finite-key/WORKFLOW.md), [results](finite-key/RESULTS.md): 54 link cases,
+  840 topology cases (105 × 2 clocks × 2 protocols × 2 modes), 8,501 exact hop
+  evaluations, 36 assumption sensitivities. No simultaneous traffic or latency.
+- BB84 uses Lim v1 analytic three-intensity bounds plus conservative Serfling
+  sampling; the separately corrected LP is retained as audit evidence, not the
+  rate backend. GG02 uses independent trusted-heterodyne covariance, Gaussian
+  regression PE and Pirandola finite-size terms. No dependency patched.
+- 30 tests pass; 36 QOSST noisy-point comparisons, 12 pure-loss analytic points,
+  12 controlled decoy cases, 16 PE rectangles. 100,000 seeded regression repeats
+  support 1%/1% confidence-bound coverage, not rare security-tail validation.
+- Optimisation remains a material limitation: 24 nested/wider-grid cases raise
+  positive rates up to 20.94% BB84 / 40.60% GG02; one BB84 zero becomes positive.
+  All-105 ranking stability under refinement is not established.
+- Model reaches at 10 seconds: BB84 174.852 km; GG02 70.791 km matched / 52.628 km
+  deployed, under conservative network budget and 256 bit/s floor. Relay results
+  use different resources; no equal-cost protocol advantage is supported.
+- Security caveats: expected counts, fixed-N BB84 sampling adaptation, CV
+  collective Gaussian scope, known receiver calibration, effective ADC alphabet;
+  authentication absent. Complete proof validation and identical-convention
+  published finite-key benchmark are still open. PR stays draft.
+- Recommended next task: independent theorem-to-code review and full published
+  block benchmark, then convergence before paper ranking claims.
+- Memory tool unavailable; this repository is the durable record. Full raw results
+  are outside Git; compact tables, figures, configs and source/output hashes are
+  committed under `research/finite-key/workflow_results`.

@@ -2,9 +2,10 @@
 
 Branch: **finite-key**, created separately from main `940607f` at the user's
 request. No asymptotic experiment, installed dependency, pending PR or historical
-result is overwritten. This includes a feasibility report and [checked reference primitives](REFERENCE.md),
-**not a completed finite-key rate implementation**. The initial comparison unit is one link and one
-acquisition block; all 105 topologies follow only after the link models validate.
+result is overwritten. This now includes an [end-to-end expected-data finite-key workflow](WORKFLOW.md),
+[result summary](RESULTS.md), both block models and all 105 topologies.
+Numerical components are tested; complete security-proof validation remains open.
+The historical feasibility/audit record below explains why independent models were needed.
 
 ## Answer
 
@@ -53,7 +54,7 @@ or message was sent to the maintainers. A correction requires checking LP bounds
 phase-error normalisation, photon truncation, failure allocation and leakage
 against the paper, followed by benchmarks. Simply changing `2e-50` is insufficient.
 
-## Proposed implementation
+## Initial implementation proposal (historical; implemented scope in WORKFLOW.md)
 
 **BB84:** start with an audited finite-decoy, finite-block path. Expose a validated
 security-budget object, emitted-state count, joint basis/intensity probabilities,
@@ -178,7 +179,7 @@ including objective direction, omitted mass and count units. No dependency patch
 18 controlled cases and 23 total passing tests. Outward optimisation bounds cover
 the assembled floating-point LP; no full security certification is claimed.
 
-**Next finite-key increment:** resolve single-photon sampling/security mapping
-and validate a complete BB84 block key-length calculation. Then implement the CV layer and its
-benchmarks. No 105-topology finite-key conclusions are available yet. Memory tools
-are unavailable; repository notes preserve state.
+**Completed end-to-end follow-up:** [workflow](WORKFLOW.md), [results](RESULTS.md),
+54 link cases, 840 all-105 network cases, 36 sensitivities and 30 tests.
+Independent proof review and optimisation convergence remain open; the network
+results are conditional research predictions. Repository notes preserve state.

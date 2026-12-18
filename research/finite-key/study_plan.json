@@ -1,18 +1,73 @@
 {
-  "status": "proposal_not_executed",
+  "status": "historical_broader_proposal_partially_executed_see_workflow_config",
   "comparison_unit_initial": "link_block",
-  "protocols": ["decoy_BB84", "GG02_trusted_heterodyne"],
+  "protocols": [
+    "decoy_BB84",
+    "GG02_trusted_heterodyne"
+  ],
   "attack_scope_initial": "collective_Gaussian_CV; document BB84 theorem scope separately",
-  "shared": {"alpha_db_per_km": 0.2, "floor_bps": 256, "target_total_failure_per_link_block": 1e-10},
-  "distances_km": [0, 10, 25, 50, 75, 100],
-  "equal_emitted_states_N": [100000000, 1000000000, 10000000000, 100000000000, 1000000000000],
-  "equal_acquisition_seconds": [0.1, 1, 10, 100, 1000],
-  "clock_regimes_hz": {"matched": {"DV": 1000000000, "CV": 1000000000}, "deployed": {"DV": 1000000000, "CV": 100000000}},
-  "parameter_estimation_fraction_candidates": [0.05, 0.1, 0.2, 0.5],
-  "cv_digitisation_bits_sensitivity": [4, 5, 6],
-  "cv_reconciliation_success_sensitivity": [0.5, 0.9, 0.99],
+  "shared": {
+    "alpha_db_per_km": 0.2,
+    "floor_bps": 256,
+    "target_total_failure_per_link_block": 1e-10
+  },
+  "distances_km": [
+    0,
+    10,
+    25,
+    50,
+    75,
+    100
+  ],
+  "equal_emitted_states_N": [
+    100000000,
+    1000000000,
+    10000000000,
+    100000000000,
+    1000000000000
+  ],
+  "equal_acquisition_seconds": [
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "clock_regimes_hz": {
+    "matched": {
+      "DV": 1000000000,
+      "CV": 1000000000
+    },
+    "deployed": {
+      "DV": 1000000000,
+      "CV": 100000000
+    }
+  },
+  "parameter_estimation_fraction_candidates": [
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "cv_digitisation_bits_sensitivity": [
+    4,
+    5,
+    6
+  ],
+  "cv_reconciliation_success_sensitivity": [
+    0.5,
+    0.9,
+    0.99
+  ],
   "optimisation_policy": "same documented budget; protocol-specific physical variables; held-out verification points",
   "security_allocation": "must be derived from each selected theorem; scalar epsilon labels alone are insufficient",
   "network_extension": "all 105 after link validation; allocate total failure across used hop blocks and authentication",
-  "excluded_claims": ["validated_secure_rates", "coherent_attack_security_for_CV", "wall_time_as_service_latency", "finite_key_from_fixed_percentage_penalty"]
+  "excluded_claims": [
+    "validated_secure_rates",
+    "coherent_attack_security_for_CV",
+    "wall_time_as_service_latency",
+    "finite_key_from_fixed_percentage_penalty"
+  ],
+  "executed_configuration": "workflow_config.json",
+  "scope_note": "Actual link N grid is 1e8/1e10/1e12; network duration is 10 seconds. Full proposed duration sweep is not executed."
 }

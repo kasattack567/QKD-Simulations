@@ -1,25 +1,22 @@
 # Paper evidence map
 
-| Statement | Evidence | Classification |
+| Statement | Evidence | Classification / boundary |
 |---|---|---|
-| Installed QOSST lacks finite-key calculators | Module inventory and official calculator documentation linked in finite-key README | Established version-specific capability |
-| TNO's finite-key implementation needs audit before comparison | probe_results.json, source constants and cited paper | Engineering finding; positive return is not proof of security |
-| Trusted-heterodyne finite-key extension is feasible | Pirandola 2021 candidate construction and implementation plan | Research proposal, not validated implementation |
-| Finite blocks change topology rankings or protocol advantage | None yet | Hypothesis; no paper claim permitted |
+| Installed QOSST has no finite-key calculator | Inventory and official docs in [audit](finite-key/README.md) | Version-specific engineering finding |
+| Pinned TNO finite-key path has implementation discrepancies | [LP audit](finite-key/LP_AUDIT.md), probe and exact source hashes | Engineering finding; not indictment of the theorem |
+| Independent count bounds enclose controlled counts | [18 cases](finite-key/COUNT_BOUNDS.md) | Numerical LP evidence, not security proof |
+| Both finite-block research models and all-105 workflow execute | [workflow](finite-key/WORKFLOW.md), manifests, 840 rows | Established execution and conditional model predictions |
+| Trusted-heterodyne information calculation matches independent references | [tests](finite-key/test_block_models.py): 36 QOSST and 12 analytic pure-loss points | Numerical component validation |
+| Gaussian PE intervals show expected ordinary-tail coverage | [100,000 repeats](finite-key/workflow_results/regression_coverage.csv) | Statistical evidence at epsilon 0.01 only |
+| At specified grids, matched-clock direct mean pair rates favour BB84 in 43 / GG02 in 37 topologies, with 25 zero ties | [summary](finite-key/workflow_results/summary.json), [all rows](finite-key/workflow_results/networks.csv) | Conditional expected-data result; not global optimum or universal advantage |
+| Relay comparisons depend on trust/resources as well as protocol | [network summary](finite-key/workflow_results/network_summary.csv): median systems 95 BB84 / 213 matched GG02 / 284 deployed GG02 | Conditional resource result; no equal-cost advantage |
+| Parameter grids are not converged | [24 checks](finite-key/workflow_results/grid_sensitivity.csv): up to 20.94% / 40.60% increases | Established numerical sensitivity; blocks claims of global optimality |
+| Finite blocks change rankings relative to the thesis | No controlled paired asymptotic comparison in this branch | Hypothesis only |
+| Implementations provide complete composable secure rates | Full proof mapping and identical-convention published benchmark incomplete | Unsupported; PR remains draft |
 
-Use the asymptotic evidence from PR #7 separately. No finite-key numbers from the
-diagnostic probe may be presented as secure-key rates or protocol-ranking evidence.
-
-Reference follow-up: [budget/sampling audit](finite-key/REFERENCE.md) validates
-arithmetic on controlled cases and rejects invalid allocations. This is an
-engineering finding, not secure-rate evidence. The sample-population mapping and
-finite-decoy LP remain unresolved; no finite-key comparison claim is supported.
-
-[Finite-LP audit](finite-key/LP_AUDIT.md): confirmed objective, tail, interval and
-count-unit discrepancies in pinned TNO 2.0.4. Engineering evidence only; no
-protocol-effect or corrected-rate claim. Sampling proof mapping still unresolved.
-
-[Corrected count bounds](finite-key/COUNT_BOUNDS.md) enclose all 18 known synthetic
-counts and tighten with block size in the tested fixed-cutoff scenarios. This is
-validated engineering evidence, not protocol advantage or full security evidence.
-Floating-point coefficient uncertainty and phase-error mapping remain open.
+Underlying constructions: [Lim v1](https://arxiv.org/pdf/1311.7129v1) and
+[Pirandola 2021](https://eprints.whiterose.ac.uk/id/eprint/184046/1/PhysRevResearch.3.043014.pdf).
+Read [assumption/implementation differences](finite-key/WORKFLOW.md). Do not cite
+the initial TNO probe outputs as validated secure rates. Keep separate PR #7's
+asymptotic/cost evidence separate from finite-key predictions. Recommended next
+research task is independent proof/benchmark review, then optimisation convergence.
