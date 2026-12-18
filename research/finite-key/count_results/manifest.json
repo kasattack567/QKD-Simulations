@@ -1,0 +1,58 @@
+{
+  "purpose": "Synthetic count-bound validation; no QKD key-rate claims",
+  "config": {
+    "purpose": "Synthetic count-bound validation; no QKD key-rate claims",
+    "emitted_basis_pulses": [
+      1000000,
+      100000000,
+      10000000000
+    ],
+    "intensities": [
+      0.6,
+      0.2,
+      0.0
+    ],
+    "probabilities": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "cutoffs": [
+      5,
+      10,
+      20
+    ],
+    "synthetic_yield_transmission": 0.1,
+    "synthetic_vacuum_yield": 1e-06,
+    "event_factors": {
+      "detections": 1.0,
+      "errors": 0.01
+    },
+    "intensity_failure": 1e-12,
+    "photon_failure": 1e-12,
+    "tail_failure": 1e-12
+  },
+  "cases": 18,
+  "known_counts_contained": 18,
+  "python": "3.12.12",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1"
+  },
+  "parent_commit": "8e598105fca33f61e2c878f1e03353ff6f36039b",
+  "last_bound_diagnostics": {
+    "direction": "max",
+    "bound_events": 3232776.756414921,
+    "primal_events": 3232776.75641514,
+    "gap_events": 2.1886080503463745e-07,
+    "max_normalised_violation": 6.050715484207103e-15,
+    "failure_union": 2.4999999999999998e-11
+  },
+  "sha256": {
+    "count_bounds.py": "5ff8db9ff190a0d4d52cec1c61b0c1730af11f1f0ceea259a0acf4abb3e4cf11",
+    "test_count_bounds.py": "441890692503843a2233ab0ae95b5be53b385ee80b102a62a8eed09621514a46",
+    "run_count_experiment.py": "c4d3d963373c465e5a1dbde320f94d53d579677125ee71b78ec94e0d02408db3",
+    "count_experiment_config.json": "e6a4a09f464b5d5893b280b6c0eeca359285168dbd005bd7ae13c0fffd4d51ca"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "purpose": "Controlled finite-LP diagnostics, not key rates",
+  "mu": [1.0],
+  "intensity_probabilities": [1.0],
+  "cutoffs": [1, 5, 10, 20],
+  "emitted_basis_pulses": 1000000,
+  "error_events_for_direction_check": 1000,
+  "elementary_failure": 1e-8,
+  "required_tno_version": "2.0.4",
+  "required_source_sha256": "7534037e93475f52d150c76184a5151d0d3efd52892a6f47a640bc2bb78f488a"
+}

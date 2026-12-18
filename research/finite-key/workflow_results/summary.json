@@ -1,0 +1,48 @@
+{
+  "scope": "expected-data, specified grids, independent-pair trusted networks",
+  "network_cases": 840,
+  "topologies": 105,
+  "rate_comparison_counts_not_universal_protocol_rankings": [
+    {
+      "clock_regime": "deployed",
+      "mode": "direct",
+      "BB84_higher": 80,
+      "GG02_higher": 0,
+      "ties": 25
+    },
+    {
+      "clock_regime": "deployed",
+      "mode": "reach_relays",
+      "BB84_higher": 20,
+      "GG02_higher": 85,
+      "ties": 0
+    },
+    {
+      "clock_regime": "matched",
+      "mode": "direct",
+      "BB84_higher": 43,
+      "GG02_higher": 37,
+      "ties": 25
+    },
+    {
+      "clock_regime": "matched",
+      "mode": "reach_relays",
+      "BB84_higher": 0,
+      "GG02_higher": 105,
+      "ties": 0
+    }
+  ],
+  "grid_refinement": [
+    {
+      "protocol": "BB84",
+      "max_relative_gain_percent": 20.937847067744066,
+      "zero_to_positive_cases": 1
+    },
+    {
+      "protocol": "GG02",
+      "max_relative_gain_percent": 40.60207910266859,
+      "zero_to_positive_cases": 0
+    }
+  ],
+  "maximum_model_failure_union_excluding_authentication": 9.68252911813644e-11
+}

@@ -1,0 +1,124 @@
+{
+  "purpose": "Controlled finite-LP diagnostics, not key rates",
+  "tno_version": "2.0.4",
+  "solver_config": {
+    "method": "highs",
+    "options": {
+      "maxiter": 1000,
+      "disp": false,
+      "presolve": true
+    }
+  },
+  "tno_source_sha256": "7534037e93475f52d150c76184a5151d0d3efd52892a6f47a640bc2bb78f488a",
+  "cutoff_cases": [
+    {
+      "cutoff": 1,
+      "true_omitted_probability": 0.2642411176571153,
+      "installed_omitted_probability": 0.08030139707139418,
+      "missing_probability_mass": 0.18393972058572114,
+      "installed_intensity_interval_counts": [
+        1000000.0,
+        1082039.9201092583
+      ],
+      "reference_intensity_interval_counts": [
+        732620.3107271614,
+        1000000
+      ],
+      "unit_yield_truncated_count": 735758.8823428847,
+      "installed_witness_max_violation_counts": 264241.11765711533,
+      "reference_intensity_witness_feasible": true,
+      "installed_zero_photon_cap": 1000000.0,
+      "reference_zero_photon_cap": 371579.37224842916
+    },
+    {
+      "cutoff": 5,
+      "true_omitted_probability": 0.000594184817581693,
+      "installed_omitted_probability": 8.32411492880231e-05,
+      "missing_probability_mass": 0.0005109436682936698,
+      "installed_intensity_interval_counts": [
+        1000000.0,
+        1000160.023107868
+      ],
+      "reference_intensity_interval_counts": [
+        999238.2975562522,
+        1000000
+      ],
+      "unit_yield_truncated_count": 999405.8151824183,
+      "installed_witness_max_violation_counts": 594.1848175817777,
+      "reference_intensity_witness_feasible": true,
+      "installed_zero_photon_cap": 1000000.0,
+      "reference_zero_photon_cap": 371579.37224842916
+    },
+    {
+      "cutoff": 10,
+      "true_omitted_probability": 1.004776637569095e-08,
+      "installed_omitted_probability": 8.316107426882326e-10,
+      "missing_probability_mass": 9.216155633002698e-09,
+      "installed_intensity_interval_counts": [
+        1000000.0,
+        1000036.8430246906
+      ],
+      "reference_intensity_interval_counts": [
+        999963.1385457182,
+        1000000
+      ],
+      "unit_yield_truncated_count": 999999.9899522336,
+      "installed_witness_max_violation_counts": 0.010047766396681368,
+      "reference_intensity_witness_feasible": true,
+      "installed_zero_photon_cap": 1000000.0,
+      "reference_zero_photon_cap": 371579.37224842916
+    },
+    {
+      "cutoff": 20,
+      "true_omitted_probability": 7.542625077205275e-21,
+      "installed_omitted_probability": 3.4214245672332544e-22,
+      "missing_probability_mass": 7.200482620481956e-21,
+      "installed_intensity_interval_counts": [
+        1000000.0,
+        1000036.841361488
+      ],
+      "reference_intensity_interval_counts": [
+        999963.1586385121,
+        1000000
+      ],
+      "unit_yield_truncated_count": 1000000.0,
+      "installed_witness_max_violation_counts": 0.0,
+      "reference_intensity_witness_feasible": true,
+      "installed_zero_photon_cap": 1000000.0,
+      "reference_zero_photon_cap": 371579.37224842916
+    }
+  ],
+  "same_constraints_single_error_extrema": {
+    "minimum": -0.0,
+    "maximum": 1000.0
+  },
+  "compute_rate_lp_call_sites": [
+    {
+      "target_single": "1",
+      "number_of_pulses": "n_Z_observed",
+      "observed_count": "n_Z_observed_per_intensity"
+    },
+    {
+      "target_single": "1",
+      "number_of_pulses": "n_Z_observed",
+      "observed_count": "number_of_errors_per_intensity_basis_Z"
+    },
+    {
+      "target_single": "1 - h(error_rate_single_photon_basis_Z + delta(n_X_observed, n_Z_observed, epsilon_single_photon))",
+      "number_of_pulses": "n_X_observed",
+      "observed_count": "n_X_observed_per_intensity"
+    }
+  ],
+  "python": "3.12.12",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1"
+  },
+  "parent_commit": "76f63d41106b5cdbc5e9f96ddb675b0beb89f3b0",
+  "sha256": {
+    "audit_lp.py": "3474d3626d530454ff15fa34c21165efa9f31b1ce28e08adabd134b454d26648",
+    "lp_audit_config.json": "1c019d6b42274c14fea01993fb9c5d02b18184199de948f1a34509d984ef0aef",
+    "test_lp_audit.py": "572bdb077719b41028a8f7143e8a962d58e75a1a6e5dc391391b094a4da85466"
+  }
+}

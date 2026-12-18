@@ -1,0 +1,12 @@
+# Experiment index
+
+| Record | Unit | Status |
+|---|---|---|
+| [Finite-key feasibility](finite-key/README.md) | Link block; installed-model audit | Historical nine diagnostic calls; not secure-rate evidence |
+| [All-105 asymptotic comparison](https://github.com/kasattack567/QKD-Simulations/pull/7) | Topology | Pending separate PR; no finite-key evidence |
+| [BB84 budget/sampling audit](finite-key/REFERENCE.md) | Abstract population | Seven tests; 188 exact cases; reference arithmetic |
+| [Finite-decoy LP audit](finite-key/LP_AUDIT.md) | Count-estimation LP | Five discrepancies reproduced in pinned TNO |
+| [Corrected count-bound solver](finite-key/COUNT_BOUNDS.md) | One-basis count block | 18 deterministic cases; rational dual bounds; not full key proof |
+| [Finite-key workflow](finite-key/WORKFLOW.md) | Expected link block and trusted topology | Draft PR #8; 54 links, 840 topology cases, 36 sensitivities; 30 tests pass |
+| [Finite-key validation](finite-key/workflow_results/validation_manifest.json) | Numerical/statistical components | 12 decoy cases; 100,000 seeded Gaussian repeats; 16 PE rectangles; 24 grid checks reveal non-convergence |
+| [Finite-key results](finite-key/RESULTS.md) | All 105 topologies | Conditional model predictions; unequal relay resources; proof review and benchmark open |

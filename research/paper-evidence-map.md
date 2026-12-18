@@ -1,0 +1,22 @@
+# Paper evidence map
+
+| Statement | Evidence | Classification / boundary |
+|---|---|---|
+| Installed QOSST has no finite-key calculator | Inventory and official docs in [audit](finite-key/README.md) | Version-specific engineering finding |
+| Pinned TNO finite-key path has implementation discrepancies | [LP audit](finite-key/LP_AUDIT.md), probe and exact source hashes | Engineering finding; not indictment of the theorem |
+| Independent count bounds enclose controlled counts | [18 cases](finite-key/COUNT_BOUNDS.md) | Numerical LP evidence, not security proof |
+| Both finite-block research models and all-105 workflow execute | [workflow](finite-key/WORKFLOW.md), manifests, 840 rows | Established execution and conditional model predictions |
+| Trusted-heterodyne information calculation matches independent references | [tests](finite-key/test_block_models.py): 36 QOSST and 12 analytic pure-loss points | Numerical component validation |
+| Gaussian PE intervals show expected ordinary-tail coverage | [100,000 repeats](finite-key/workflow_results/regression_coverage.csv) | Statistical evidence at epsilon 0.01 only |
+| At specified grids, matched-clock direct mean pair rates favour BB84 in 43 / GG02 in 37 topologies, with 25 zero ties | [summary](finite-key/workflow_results/summary.json), [all rows](finite-key/workflow_results/networks.csv) | Conditional expected-data result; not global optimum or universal advantage |
+| Relay comparisons depend on trust/resources as well as protocol | [network summary](finite-key/workflow_results/network_summary.csv): median systems 95 BB84 / 213 matched GG02 / 284 deployed GG02 | Conditional resource result; no equal-cost advantage |
+| Parameter grids are not converged | [24 checks](finite-key/workflow_results/grid_sensitivity.csv): up to 20.94% / 40.60% increases | Established numerical sensitivity; blocks claims of global optimality |
+| Finite blocks change rankings relative to the thesis | No controlled paired asymptotic comparison in this branch | Hypothesis only |
+| Implementations provide complete composable secure rates | Full proof mapping and identical-convention published benchmark incomplete | Unsupported; PR remains draft |
+
+Underlying constructions: [Lim v1](https://arxiv.org/pdf/1311.7129v1) and
+[Pirandola 2021](https://eprints.whiterose.ac.uk/id/eprint/184046/1/PhysRevResearch.3.043014.pdf).
+Read [assumption/implementation differences](finite-key/WORKFLOW.md). Do not cite
+the initial TNO probe outputs as validated secure rates. Keep separate PR #7's
+asymptotic/cost evidence separate from finite-key predictions. Recommended next
+research task is independent proof/benchmark review, then optimisation convergence.

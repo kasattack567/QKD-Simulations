@@ -1,0 +1,24 @@
+category,parameter,value,unit,provenance,fairness_rationale
+shared,attenuation,0.2,dB/km,cv_hetro.py ALPHA_DB_KM,same fibre
+shared,link_failure_target,1e-10,probability,research choice,total conditional budget not identical internal epsilons
+shared,network_failure_target_excluding_authentication,1e-8,probability,research choice,common topology block-collection target
+shared,operational_floor,256,bit/s,Networks/net_common.py REACHABLE_BPS,user and repository baseline
+shared,network_acquisition,10,s,research choice,equal time distinct from equal states
+protocol_BB84,receiver_efficiency,0.5804807569217778,dimensionless,cv_hetro.py 0.92*10**(-2/10),retain receiver insertion loss
+protocol_BB84,dark_count,3e-8,per gate per detector,cv_hetro.py DV_DARK_COUNT,not equated to CV noise
+protocol_BB84,misalignment,0.005,error fraction,cv_hetro.py DV_QBER,optical rotation mapping
+protocol_BB84,fEC,1.036,dimensionless,cv_hetro.py DV_F_EC,charge leakage once
+protocol_GG02,detector_efficiency,0.6,dimensionless,cv_hetro.py CV_ETA,trusted exactly calibrated
+protocol_GG02,electronic_noise,0.1,SNU,cv_hetro.py CV_VEL,trusted exactly calibrated
+protocol_GG02,beta,0.95,dimensionless,cv_hetro.py CV_BETA,not numerically matched to fEC
+protocol_GG02,xi_constant,0.005,input SNU,cv_hetro.py CV_XI_AL,untrusted
+protocol_GG02,xi_distance_numerator,0.0005,SNU,cv_hetro.py CV_XI_B,divide by eta*T and retain as untrusted
+protocol_GG02,pair_alphabet,1024,symbols,research choice,conservative two five-bit quadrature alphabet
+shared_assumption,block_success,0.9,probability,research choice,controlled baseline with sensitivity
+implementation,workers,2,processes,local hardware,one BLAS thread per worker
+implementation,distance_grid,0.5,km,research choice,only bracketing exact final hops recomputed
+optimisation_BB84,grid_size,36,candidates,workflow_config.json,protocol-specific variables
+optimisation_GG02,grid_size,48,candidates,workflow_config.json,protocol-specific variables
+sensitivity,success_probability,0.5|0.9|0.99,probability,research choice,both protocols
+sensitivity,failure_target,1e-8|1e-10|1e-12,probability,research choice,both protocols
+sensitivity,CV_pair_alphabet,256|1024|4096,symbols,research choice,two quadratures four to six bits each

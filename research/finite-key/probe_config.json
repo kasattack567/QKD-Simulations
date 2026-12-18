@@ -1,0 +1,1 @@
+{"pulse_counts": [100000000, 10000000000, 1000000000000], "distances_km": [0, 20, 50], "mu": [0.6, 0.2, 0.000001], "probability_basis_X": [0.7, 0.1, 0.05], "probability_basis_Z": [0.1, 0.03, 0.02], "purpose": "unoptimised implementation diagnostic, not secure-rate evidence"}
