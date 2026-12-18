@@ -18,7 +18,9 @@
 - Completed: [budget/sampling primitives](finite-key/REFERENCE.md), seven tests,
   188 exact small-population cases; no rate certification. Population mapping
   between single-photon errors and total sifted detections remains unresolved.
-- Next: audit finite-decoy LP directions, truncation and count mapping; then CV;
+- Completed: [finite-LP audit](finite-key/LP_AUDIT.md), five source/constraint
+  discrepancies reproduced; all 13 tests pass. Installed solver remains unchanged.
+- Next: isolated corrected count-bound LP, multi-intensity fixture validation; then CV;
   validate links before extending to all 105. Equal states and equal time are
   separate comparisons. Allocate network failure budgets across used hop blocks.
 - No library patched, no finite-key protocol ranking, no user results overwritten.

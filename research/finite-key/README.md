@@ -171,8 +171,11 @@ not successful finite-key validation claims. No dependency code was patched.
 with independent Decimal/rational checks and exact small-population enumeration.
 These primitives reject invalid inputs; no finite-decoy estimator is certified.
 
-**Next finite-key increment:** audit finite-decoy LP bound directions, photon
-truncation and the single-photon sample-count mapping before connecting the
-reference primitives to rate calculations. Then implement the CV layer and its
+**Completed LP follow-up:** [five reproducible implementation discrepancies](LP_AUDIT.md),
+including objective direction, omitted mass and count units. No dependency patched.
+
+**Next finite-key increment:** implement an isolated corrected count-bound LP and
+validate multi-intensity fixtures. Resolve single-photon sampling before connecting
+the reference primitives to rate calculations. Then implement the CV layer and its
 benchmarks. No 105-topology finite-key conclusions are available yet. Memory tools
 are unavailable; repository notes preserve state.

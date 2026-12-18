@@ -14,3 +14,7 @@ Reference follow-up: [budget/sampling audit](finite-key/REFERENCE.md) validates
 arithmetic on controlled cases and rejects invalid allocations. This is an
 engineering finding, not secure-rate evidence. The sample-population mapping and
 finite-decoy LP remain unresolved; no finite-key comparison claim is supported.
+
+[Finite-LP audit](finite-key/LP_AUDIT.md): confirmed objective, tail, interval and
+count-unit discrepancies in pinned TNO 2.0.4. Engineering evidence only; no
+protocol-effect or corrected-rate claim. Sampling proof mapping still unresolved.
