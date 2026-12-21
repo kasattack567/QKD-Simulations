@@ -8,5 +8,9 @@
 | [Finite-decoy LP audit](finite-key/LP_AUDIT.md) | Count-estimation LP | Five discrepancies reproduced in pinned TNO |
 | [Corrected count-bound solver](finite-key/COUNT_BOUNDS.md) | One-basis count block | 18 deterministic cases; rational dual bounds; not full key proof |
 | [Finite-key workflow](finite-key/WORKFLOW.md) | Expected link block and trusted topology | Draft PR #8; 54 links, 840 topology cases, 36 sensitivities; 30 tests pass |
-| [Finite-key validation](finite-key/workflow_results/validation_manifest.json) | Numerical/statistical components | 12 decoy cases; 100,000 seeded Gaussian repeats; 16 PE rectangles; 24 grid checks reveal non-convergence |
+| [Finite-key validation](finite-key/workflow_results/validation_manifest.json) | Numerical/statistical components | 12 decoy cases; 100,000 seeded Gaussian repeats; 16 PE rectangles; 24 grid checks show combined resolution/domain sensitivity |
 | [Finite-key results](finite-key/RESULTS.md) | All 105 topologies | Conditional model predictions; unequal relay resources; proof review and benchmark open |
+
+Study-design record: [publication scope](publication-scope.md) completes Task 1
+of the [eight-task tracker](publication-checklist.md). No new experiment or
+validated scientific claim is attached to that documentation change.

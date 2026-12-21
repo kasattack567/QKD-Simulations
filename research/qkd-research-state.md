@@ -2,9 +2,12 @@
 
 - Branch `finite-key`, separate worktree, from main `940607f`; draft
   [PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8). Nothing merged.
-- Latest user instruction expands beyond small increments: complete the finite-key
-  workflow. Both expected-data block models, link studies, all-105 predictions,
-  numerical validation, sensitivity, tables and SVG figures are now implemented.
+- Latest instruction supersedes the broad completion loop: work on one of the
+  eight publication tasks, then report back. **Task 1 is complete**; see
+  [scope](publication-scope.md) and [tracker](publication-checklist.md).
+- User's fairness standard: justify realistic protocol-specific parameters and
+  modelling; technological equivalence/maturity parity is not required.
+- Both block models and all-105 exploratory runs exist; Tasks 2–8 remain open.
 - Entire 55-page thesis read in preceding work. Historical code/results preserved;
   floor stays 256 bit/s. No thesis reproduction PR reopened (#5 remains closed).
 - Verified branch name `research/topology-performance-baseline`; #3/#4/#6/#7 are
@@ -30,8 +33,11 @@
   collective Gaussian scope, known receiver calibration, effective ADC alphabet;
   authentication absent. Complete proof validation and identical-convention
   published finite-key benchmark are still open. PR stays draft.
-- Recommended next task: independent theorem-to-code review and full published
-  block benchmark, then convergence before paper ranking claims.
+- Recommended next task: Task 2, finite-key implementation/formula validation.
+  A subsequent scratch comparison found a trusted-GG02 published-figure mismatch;
+  it is unresolved, not a confirmed implementation bug. No model fix in Task 1.
+- The prior wider-grid study changed domains as well as resolution; Task 4 must
+  separate those effects before attributing differences to grid convergence.
 - Memory tool unavailable; this repository is the durable record. Full raw results
   are outside Git; compact tables, figures, configs and source/output hashes are
   committed under `research/finite-key/workflow_results`.

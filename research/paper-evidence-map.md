@@ -10,7 +10,7 @@
 | Gaussian PE intervals show expected ordinary-tail coverage | [100,000 repeats](finite-key/workflow_results/regression_coverage.csv) | Statistical evidence at epsilon 0.01 only |
 | At specified grids, matched-clock direct mean pair rates favour BB84 in 43 / GG02 in 37 topologies, with 25 zero ties | [summary](finite-key/workflow_results/summary.json), [all rows](finite-key/workflow_results/networks.csv) | Conditional expected-data result; not global optimum or universal advantage |
 | Relay comparisons depend on trust/resources as well as protocol | [network summary](finite-key/workflow_results/network_summary.csv): median systems 95 BB84 / 213 matched GG02 / 284 deployed GG02 | Conditional resource result; no equal-cost advantage |
-| Parameter grids are not converged | [24 checks](finite-key/workflow_results/grid_sensitivity.csv): up to 20.94% / 40.60% increases | Established numerical sensitivity; blocks claims of global optimality |
+| Tested rates depend on parameter-search choices | [24 checks](finite-key/workflow_results/grid_sensitivity.csv): up to 20.94% / 40.60% increases | Established combined resolution/domain sensitivity; does not isolate fixed-bound convergence |
 | Finite blocks change rankings relative to the thesis | No controlled paired asymptotic comparison in this branch | Hypothesis only |
 | Implementations provide complete composable secure rates | Full proof mapping and identical-convention published benchmark incomplete | Unsupported; PR remains draft |
 
@@ -20,3 +20,7 @@ Read [assumption/implementation differences](finite-key/WORKFLOW.md). Do not cit
 the initial TNO probe outputs as validated secure rates. Keep separate PR #7's
 asymptotic/cost evidence separate from finite-key predictions. Recommended next
 research task is independent proof/benchmark review, then optimisation convergence.
+
+Interpret claims under the [publication comparison rules](publication-scope.md).
+Task 1 establishes scope only; it does not resolve the numerical or proof-review
+items in the [completion tracker](publication-checklist.md).
