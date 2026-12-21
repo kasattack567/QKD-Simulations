@@ -15,6 +15,8 @@
 
 | [Task 2 validation closure](finite-key/TASK2_VALIDATION.md) | Fixed BB84 design and trusted GG02 finite-rate functions | 43 tests; 27 mapped BB84 plans; 12 author-code cases; no nominal rate changes; older figure mismatch retained as limitation |
 
+| [Task 3 parameter review](finite-key/PARAMETER_REVIEW.md) | Source provenance and controlled link scenarios | 14 source records; 43 parameter rows; 74 link cases; unchanged baseline; coupled dependencies and limitations documented |
+
 Study-design record: [publication scope](publication-scope.md) completes Task 1
 of the [eight-task tracker](publication-checklist.md). No new experiment or
 validated scientific claim is attached to that documentation change.

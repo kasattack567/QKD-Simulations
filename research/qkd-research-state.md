@@ -3,9 +3,9 @@
 - Branch `finite-key`, separate worktree, from main `940607f`; draft
   [PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8). Nothing merged.
 - Latest instruction: finish one publication task at a time and report back.
-  **Tasks 1 and 2 are complete** for the documented conditional simulation scope;
+  **Tasks 1, 2 and 3 are complete** for the documented conditional simulation scope;
   see [scope](publication-scope.md), [tracker](publication-checklist.md) and
-  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 3 automatically.
+  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 4 automatically.
 - Fairness means justified protocol-specific choices, not equal technology maturity.
 - Entire 55-page thesis read in preceding work. Historical code/results preserved;
   floor stays 256 bit/s. No thesis reproduction PR reopened (#5 remains closed).
@@ -49,9 +49,30 @@
   choose acceptance plans before a run; actual acceptance/decoding yield is not
   measured. Legacy expected-rate fields are nominal planning predictions, not
   unconditional realised throughput or device certificates.
-- Tasks 3–8 remain open. Next recommended task is parameter provenance/fairness.
+- Tasks 4–8 remain open. Next recommended task is optimisation/numerical accuracy.
   The earlier wider-grid study changed domains and resolution simultaneously.
   Finite-key costs, optimisation convergence and publication conclusions are not
   established by Task 2. PR #8 stays draft; nothing merged.
 - Memory tool unavailable; repository notes are authoritative. Historical outputs
   and manifests are preserved, with new records under finite-key/task2_validation_results.
+
+- Task 3: [parameter review](finite-key/PARAMETER_REVIEW.md), 43 provenance rows
+  cover 39 config leaves and four derivation inputs; 14 source records with
+  inspected PDF fingerprints. Thesis source trail confirmed more precise than
+  old param.md. Numerical baseline preserved; cv_hetro.py comments only (AST same).
+- Corrected Wang title and classification of noise coefficients as model values;
+  2 dB optics tied to Duplinskiy, not unspecified Kelsey; CV electronics 0.1 tied
+  to Wang, not Zhang 2020. 1 ns dark-count window is an assumption. Clason system
+  clock is 50 MHz, not the composite 1 GHz reference. No equal-maturity or joint
+  device demonstration claim. Historical 'deployed' label means asymmetric
+  engineering clock scenario, not a measured pair.
+- 74 targeted link cases (62 equal-N, 12 clock cases) and five-point noise-envelope
+  cross-check completed. Tables/summary repeat identically; 43 tests pass. Coupled
+  efficiency/dark-count and beta/FER cases preserve reported pairs. Ranges are
+  stress scenarios, not empirical priors or confidence intervals.
+- At 25 km nominal rate ordering changes with clock scenario; at 75 km three
+  separate changes make GG02 positive from a zero baseline. No universal ranking,
+  all-105 robustness or cost conclusion is established. Do not retune a baseline
+  to favour either protocol. Literature-anchored composite modelling is the
+  fairness standard; saturation, duty cycle and true processing yield remain
+  outside the nominal-rate prediction.

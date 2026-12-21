@@ -39,3 +39,11 @@ after the known AEP-convention difference. All prior mismatched Figure 4 points
 remain in the record and are not validating evidence. No root cause is claimed.
 The rates are nominal planning predictions; do not promote them to unconditional
 operational throughput or a device-security guarantee.
+
+Task 3 [parameter review](finite-key/PARAMETER_REVIEW.md) supports describing the
+baseline as a literature-anchored composite engineering scenario. It does not
+support equal technology maturity or a jointly demonstrated hardware pair. Noise
+coefficients are source modelling choices, and timing-window/transfer assumptions
+are explicit. The [74 cases](finite-key/parameter_review_results/links.csv) show
+clock-dependent nominal ordering and parameter-sensitive zero-key boundaries;
+they are not evidence of all-105 robustness. The numerical baseline was not changed.

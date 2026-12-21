@@ -190,3 +190,8 @@ results are conditional research predictions. Repository notes preserve state.
 The earlier figure mismatch is retained as a limitation, not a passing benchmark.
 Reported rates remain nominal predictions under stated assumptions; the remaining
 publication tasks and independent human review are still open.
+
+**Task 3 completed:** [parameter provenance and fairness](PARAMETER_REVIEW.md),
+with complete config coverage, corrected source attributions, 74 deterministic
+link cases and documented coupled sensitivities. The original numeric baseline
+is retained as a composite engineering scenario. Tasks 4–8 remain open.

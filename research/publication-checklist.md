@@ -18,10 +18,12 @@ different technologies, not guaranteed technological equivalence.
   disclosed external reference limitation and is not presented as a match;
   independent author-code evidence supplies the validation instead. Rates retain
   their nominal, assumption-conditional meaning; no device certification.
-- [ ] **3. Parameter provenance and fairness.** Source consequential values and
-  compatible hardware combinations; justify protocol-specific receivers, clocks,
-  reconciliation and trust choices; identify defensible sensitivity ranges.
-  Perfect equality is not a completion condition.
+- [x] **3. Parameter provenance and fairness.** The [review](finite-key/PARAMETER_REVIEW.md)
+  covers all 39 configuration leaves plus four derivation inputs, with 14 source
+  records. Misattributions and joint-hardware claims are corrected; component,
+  model and assumption values are distinguished. Sensitivity includes coupled
+  detector/decoder choices and 74 deterministic link cases. The numeric baseline
+  is unchanged; perfect maturity matching is neither claimed nor required.
 - [ ] **4. Optimisation and numerical accuracy.** Separate fixed-bound resolution
   from wider operating ranges; set practical tolerances and assess boundary
   solutions and conclusion/ranking stability. No global-optimality proof required.
@@ -48,10 +50,10 @@ GG02 author-code comparisons; benchmark tables repeat byte-identically. Existing
 link key lengths/rates are unchanged. See the [experiment index](experiment-index.md),
 [evidence map](paper-evidence-map.md) and [completion record](finite-key/TASK2_VALIDATION.md).
 
-Recommended next task: **3**, parameter provenance and fairness. Tasks 3–8
-remain open. Task 2 did not retune parameters, run topology/cost studies or
-validate operational acceptance/decoding yield. The earlier wider-grid study
-changed bounds as well as resolution; Task 4 must separate those effects.
+Recommended next task: **4**, optimisation and numerical accuracy. Tasks 4–8
+remain open. Task 3 provides parameter provenance and targeted link sensitivity,
+not all-topology robustness, operational-yield validation or cost conclusions.
+Its provenance table and source receipts supplement Task 2's formula checks.
 
 Finish criteria for the project: correct and reproducible calculations, justified
 assumptions, numerically adequate headline results, and conclusions that remain
@@ -69,4 +71,10 @@ while preserving its negative figure-comparison results. The new evidence uses
 Wiesemann et al. (2026) for fixed-round acceptance mapping and pinned
 Mountogiannakis et al. (2022) author code for an independent trusted finite-rate
 benchmark. Tests and code references do not substitute for later independent
-human review. Exactly Tasks 1 and 2 are complete.
+human review. Task 2 evidence is retained.
+
+Task 3 completion: the baseline configuration is byte-identical and the original
+wrapper AST unchanged after comment corrections. All 43 tests pass; source/output
+hashes, provenance coverage, source IDs, derivations, clock/block accounting and
+74 unique scenarios verify. Repeated CSV tables/summary are byte-identical. Exactly
+Tasks 1, 2 and 3 are complete; five tasks remain.
