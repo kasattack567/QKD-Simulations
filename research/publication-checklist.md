@@ -10,14 +10,14 @@ different technologies, not guaranteed technological equivalence.
   are defined in [publication-scope.md](publication-scope.md). Documentation checked
   against the recorded configuration; no simulation or scientific validation
   claimed by this completion.
-- [ ] **2. Implementation and finite-key validation — in progress.** See the
-  [block audit](finite-key/BLOCK_AUDIT.md): an alphabet guard is fixed, 37 tests
-  pass and all 54 existing link results are unchanged. The trusted-figure gap and
-  complete fixed-N BB84 proof mapping remain open. Resolve or accurately explain
-  the trusted-GG02 benchmark discrepancy; check complete BB84/GG02 formula,
-  sampling, leakage, discretisation and failure-budget mapping; retain meaningful
-  limits/error tests. Use established constructions with justified adaptations;
-  state any remaining conditional scope. Tests alone are insufficient.
+- [x] **2. Implementation and finite-key validation.** See the
+  [completion record](finite-key/TASK2_VALIDATION.md): fixed-round BB84
+  acceptance/proof mapping, conservative key-cap checks for all 27 designs,
+  independent published-author GG02 finite-rate checks for all 12 positive link
+  cases, and 43 passing tests. The older trusted-figure mismatch remains a
+  disclosed external reference limitation and is not presented as a match;
+  independent author-code evidence supplies the validation instead. Rates retain
+  their nominal, assumption-conditional meaning; no device certification.
 - [ ] **3. Parameter provenance and fairness.** Source consequential values and
   compatible hardware combinations; justify protocol-specific receivers, clocks,
   reconciliation and trust choices; identify defensible sensitivity ranges.
@@ -42,17 +42,16 @@ different technologies, not guaranteed technological equivalence.
 
 ## Current evidence and next task
 
-Existing finite-key runs comprise 54 link cases, 840 network cases and 36
-sensitivities; 30 tests passed at commit `2ff1bc6`. This tracker does not claim
-those checks were rerun for the scope-only change. See the
-[experiment index](experiment-index.md) and [evidence map](paper-evidence-map.md).
+Existing runs comprise 54 link cases, 840 topology cases and 36 sensitivities.
+Task 2 now has 43 passing tests, 27 fixed BB84 acceptance designs and 12 positive
+GG02 author-code comparisons; benchmark tables repeat byte-identically. Existing
+link key lengths/rates are unchanged. See the [experiment index](experiment-index.md),
+[evidence map](paper-evidence-map.md) and [completion record](finite-key/TASK2_VALIDATION.md).
 
-Recommended next task: **2**, beginning with a reproducible record of the
-published-figure comparison. The exploratory trusted-receiver discrepancy was
-observed after `2ff1bc6` in scratch calculations; it remains unresolved and is not
-a confirmed production-code defect. The earlier wider-grid study also changed
-parameter bounds, so it does not isolate resolution convergence. Neither issue
-was fixed during Task 1.
+Recommended next task: **3**, parameter provenance and fairness. Tasks 3–8
+remain open. Task 2 did not retune parameters, run topology/cost studies or
+validate operational acceptance/decoding yield. The earlier wider-grid study
+changed bounds as well as resolution; Task 4 must separate those effects.
 
 Finish criteria for the project: correct and reproducible calculations, justified
 assumptions, numerically adequate headline results, and conclusions that remain
@@ -65,7 +64,9 @@ JSON configuration; 30 local Markdown links resolved; tracker checked for exactl
 one completed task and seven open tasks; Git whitespace check passed. This was a
 documentation-only change, so simulation tests were not rerun.
 
-Task 2 evidence added without marking it complete: 27 Decimal BB84 checks, 27
-whole-GG02 reference checks, and six source-fingerprinted published-figure points.
-Two untrusted-receiver points agree within plotted strokes; four trusted points
-do not. Exact blocker, assumptions and attempted commands are in the audit.
+Task 2 completion evidence supersedes the earlier partial audit's open status,
+while preserving its negative figure-comparison results. The new evidence uses
+Wiesemann et al. (2026) for fixed-round acceptance mapping and pinned
+Mountogiannakis et al. (2022) author code for an independent trusted finite-rate
+benchmark. Tests and code references do not substitute for later independent
+human review. Exactly Tasks 1 and 2 are complete.

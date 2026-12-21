@@ -1,5 +1,9 @@
 # Finite-key BB84 / GG02 workflow
 
+Latest validation: [Task 2 completion record](TASK2_VALIDATION.md). It supersedes
+the open fixed-block mapping status in this historical workflow description.
+Read its nominal-rate interpretation and the retained figure limitation.
+
 ## Question and scope
 
 How do finite block length, acquisition clock and trusted relay insertion change

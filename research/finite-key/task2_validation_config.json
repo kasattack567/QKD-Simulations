@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "reference_repository": "https://github.com/softquanta/hetCVQKD",
+  "reference_commit": "4e79f1865e6442f7f3bd22652b20b55d3c73ed26",
+  "reference_source_sha256": {
+    "gg02.py": "c71b66e933935f5e9e5e7c514d918d2c863a111c330ba52a5dde10c57ddfda24",
+    "generic.py": "a520b45de2fb144d5579ef469f7f8b1cc6b33c7aa06e76140b5bb814cedef842",
+    "maths.py": "9233041c30b593fc4bb6b839a8695d23c3aac3816481aa9033396cbcd8b85085"
+  },
+  "paper_url": "https://arxiv.org/pdf/2205.10142v2",
+  "paper_sha256": "f915845d2a67104e018f9e0aa35db5c4ab5d265ceb0ce6e617d5f3bc304f3521",
+  "bb84_reference_url": "https://arxiv.org/pdf/2405.16578v3",
+  "bb84_reference_sha256": "e1e657f50a0078ef560c975417a6c9ec829c5bd2071bd244321c3ab55488fe7a",
+  "absolute_rate_tolerance_bits_per_use": 1e-05,
+  "benchmark_scope": "all 12 positive GG02 points in the stored link table; author information and theoretical finite-rate functions at the same PE corner; original larger AEP term accounted analytically; no full decoder or measured-data simulation",
+  "total_failure_target": 1e-10,
+  "zero_key_control": true,
+  "bb84_download_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/0480331a-86c0-4841-96f9-97a3f6d4097e/content"
+}

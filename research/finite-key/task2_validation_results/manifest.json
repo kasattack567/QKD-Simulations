@@ -1,0 +1,43 @@
+{
+  "parent_commit": "d2b146763214c48188666459c4980b6b65703d2b",
+  "config": {
+    "schema": 1,
+    "reference_repository": "https://github.com/softquanta/hetCVQKD",
+    "reference_commit": "4e79f1865e6442f7f3bd22652b20b55d3c73ed26",
+    "reference_source_sha256": {
+      "gg02.py": "c71b66e933935f5e9e5e7c514d918d2c863a111c330ba52a5dde10c57ddfda24",
+      "generic.py": "a520b45de2fb144d5579ef469f7f8b1cc6b33c7aa06e76140b5bb814cedef842",
+      "maths.py": "9233041c30b593fc4bb6b839a8695d23c3aac3816481aa9033396cbcd8b85085"
+    },
+    "paper_url": "https://arxiv.org/pdf/2205.10142v2",
+    "paper_sha256": "f915845d2a67104e018f9e0aa35db5c4ab5d265ceb0ce6e617d5f3bc304f3521",
+    "bb84_reference_url": "https://arxiv.org/pdf/2405.16578v3",
+    "bb84_reference_sha256": "e1e657f50a0078ef560c975417a6c9ec829c5bd2071bd244321c3ab55488fe7a",
+    "absolute_rate_tolerance_bits_per_use": 1e-05,
+    "benchmark_scope": "all 12 positive GG02 points in the stored link table; author information and theoretical finite-rate functions at the same PE corner; original larger AEP term accounted analytically; no full decoder or measured-data simulation",
+    "total_failure_target": 1e-10,
+    "zero_key_control": true,
+    "bb84_download_url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/0480331a-86c0-4841-96f9-97a3f6d4097e/content"
+  },
+  "python": "3.12.12",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1"
+  },
+  "elapsed_seconds": 0.2085075179929845,
+  "source_sha256": {
+    "fixed_block_plan.py": "47297dbb5e515e7136dfabf6f2bc897accc7a2118a87450a3a95e3a21e1ca217",
+    "author_reference.py": "9ddf388a17f00264745c2549ecf4eaad1a555f4fa5ef0d1659be1085c1715935",
+    "run_task2_validation.py": "7fae64331f0e756cfd1d7bec6055f30703a3eef9e95037eb49b5891fef08e9e3",
+    "block_models.py": "02d67307344fa02f4660a42283c083c3801cca20d0548237c4d36e662f6ba289",
+    "task2_validation_config.json": "3ec9c9c758ac2d67385311786bdcd8ed841029f8e8f817c8d7043ca3daf16eef",
+    "workflow_config.json": "74ccad22caa8b416f1d9db615763dfe2f54041dd250ec387fd61980e7fcdc9e3",
+    "workflow_results/links.csv": "43179970712f98bd3e364414470c89d9384ed6b91acac7b0b33a07dcd41f6331"
+  },
+  "output_sha256": {
+    "summary.json": "7934da6512b49edb50f940283bfc30081badea7f5da9b6c181b3e400097095f9",
+    "gg02_author_benchmark.csv": "33111b2de9eb5ea30ca61c875a09aa97a4a360cf48262a4dff0b158490cd20f2",
+    "bb84_fixed_plans.csv": "743f43b35be307300fe137d3a5bcb083aa16f91759b87325ec11a1515b341047"
+  }
+}

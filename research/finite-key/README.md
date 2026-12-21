@@ -4,7 +4,8 @@ Branch: **finite-key**, created separately from main `940607f` at the user's
 request. No asymptotic experiment, installed dependency, pending PR or historical
 result is overwritten. This now includes an [end-to-end expected-data finite-key workflow](WORKFLOW.md),
 [result summary](RESULTS.md), both block models and all 105 topologies.
-Numerical components are tested; complete security-proof validation remains open.
+Conditional formula and fixed-plan mappings are checked in the Task 2 completion
+record; operational/device certification is outside this simulation scope.
 The historical feasibility/audit record below explains why independent models were needed.
 
 ## Answer
@@ -184,6 +185,8 @@ the assembled floating-point LP; no full security certification is claimed.
 Independent proof review and optimisation convergence remain open; the network
 results are conditional research predictions. Repository notes preserve state.
 
-**Task 2 follow-up:** [block audit and input correction](BLOCK_AUDIT.md), 37
-passing tests and preserved link outputs. Trusted-receiver figure agreement and
-complete fixed-N proof mapping remain open; see the publication tracker.
+**Task 2 completed:** [fixed-block mapping and independent author-code validation](TASK2_VALIDATION.md),
+43 passing tests, 27 BB84 acceptance plans and 12 positive GG02 benchmark cases.
+The earlier figure mismatch is retained as a limitation, not a passing benchmark.
+Reported rates remain nominal predictions under stated assumptions; the remaining
+publication tasks and independent human review are still open.

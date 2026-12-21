@@ -1,6 +1,8 @@
 # Task 2: block implementation audit and published benchmark
 
-**Status: partial; Task 2 remains open.** The implementation checks below pass and
+**Historical partial audit at `d2b1467`; superseded by the
+[Task 2 completion record](TASK2_VALIDATION.md).** The negative figure results
+below remain unchanged. At the time of this audit Task 2 remained open. The implementation checks below pass and
 one input-consistency bug is fixed. The trusted-receiver published-figure mismatch
 is reproduced and narrowed down, but its origin is not established. This record
 must not be cited as complete published-figure reproduction or independent

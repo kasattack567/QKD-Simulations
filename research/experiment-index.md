@@ -11,7 +11,9 @@
 | [Finite-key validation](finite-key/workflow_results/validation_manifest.json) | Numerical/statistical components | 12 decoy cases; 100,000 seeded Gaussian repeats; 16 PE rectangles; 24 grid checks show combined resolution/domain sensitivity |
 | [Finite-key results](finite-key/RESULTS.md) | All 105 topologies | Conditional model predictions; unequal relay resources; proof review and benchmark open |
 
-| [Task 2 block audit](finite-key/BLOCK_AUDIT.md) | Expected-data link block / published-figure benchmark | 37 tests; 54 unchanged link results; alphabet guard fixed; trusted benchmark mismatch unresolved; Task 2 open |
+| [Task 2 block audit](finite-key/BLOCK_AUDIT.md) | Expected-data link block / published-figure benchmark | 37 tests; 54 unchanged link results; alphabet guard fixed; trusted benchmark mismatch unresolved in this historical audit; superseded by closure record |
+
+| [Task 2 validation closure](finite-key/TASK2_VALIDATION.md) | Fixed BB84 design and trusted GG02 finite-rate functions | 43 tests; 27 mapped BB84 plans; 12 author-code cases; no nominal rate changes; older figure mismatch retained as limitation |
 
 Study-design record: [publication scope](publication-scope.md) completes Task 1
 of the [eight-task tracker](publication-checklist.md). No new experiment or

@@ -2,12 +2,11 @@
 
 - Branch `finite-key`, separate worktree, from main `940607f`; draft
   [PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8). Nothing merged.
-- Latest instruction supersedes the broad completion loop: work on one of the
-  eight publication tasks, then report back. **Task 1 is complete**; see
-  [scope](publication-scope.md) and [tracker](publication-checklist.md).
-- User's fairness standard: justify realistic protocol-specific parameters and
-  modelling; technological equivalence/maturity parity is not required.
-- Both block models and all-105 exploratory runs exist; Tasks 2–8 remain open.
+- Latest instruction: finish one publication task at a time and report back.
+  **Tasks 1 and 2 are complete** for the documented conditional simulation scope;
+  see [scope](publication-scope.md), [tracker](publication-checklist.md) and
+  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 3 automatically.
+- Fairness means justified protocol-specific choices, not equal technology maturity.
 - Entire 55-page thesis read in preceding work. Historical code/results preserved;
   floor stays 256 bit/s. No thesis reproduction PR reopened (#5 remains closed).
 - Verified branch name `research/topology-performance-baseline`; #3/#4/#6/#7 are
@@ -29,27 +28,30 @@
 - Model reaches at 10 seconds: BB84 174.852 km; GG02 70.791 km matched / 52.628 km
   deployed, under conservative network budget and 256 bit/s floor. Relay results
   use different resources; no equal-cost protocol advantage is supported.
-- Security caveats: expected counts, fixed-N BB84 sampling adaptation, CV
-  collective Gaussian scope, known receiver calibration, effective ADC alphabet;
-  authentication absent. Complete proof validation and identical-convention
-  published finite-key benchmark are still open. PR stays draft.
-- Recommended next task: Task 2, finite-key implementation/formula validation.
-  A subsequent scratch comparison found a trusted-GG02 published-figure mismatch;
-  it is unresolved, not a confirmed implementation bug. No model fix in Task 1.
-- The prior wider-grid study changed domains as well as resolution; Task 4 must
-  separate those effects before attributing differences to grid convergence.
-- Memory tool unavailable; this repository is the durable record. Full raw results
-  are outside Git; compact tables, figures, configs and source/output hashes are
-  committed under `research/finite-key/workflow_results`.
-
-- Task 2 partial update: [block audit](finite-key/BLOCK_AUDIT.md). Fixed rejection
-  of alphabet/reconciliation information exceeding log2(D); reproduced failing
-  case first. 37 tests pass; 54 stored link key lengths/rates remain identical.
-- Independent full-block arithmetic: BB84 maximum raw-bit difference 0.001059;
-  GG02 0.539551 with high-precision covariance; integer outputs agree.
-- Published Fig. 4 benchmark now reproducible: untrusted points at 2/4 dB within
-  plot strokes; trusted points 9–12% above midpoint and outside strokes. Separate
-  covariance formulas agree to 3.56e-15; origin of figure discrepancy unresolved.
-  Source archive contains no numerical generation program. No author contacted.
-- Task 2 remains unchecked: full fixed-N BB84 proof mapping and trusted-finite
-  benchmark closure are still required. Do not advance to Task 3 automatically.
+- Task 2 closure: fixed-round/fixed-output BB84 acceptance mapping to Wiesemann
+  et al., arXiv:2405.16578v3, Theorem 2 / Appendix A.2. New immutable planner
+  accepts a predeclared key or aborts; no adaptive key extension. All 27 designs
+  respect mapped caps; 21 positive designs retain at least 78 bits of slack.
+- Independent GG02 benchmark: pinned softquanta/hetCVQKD author functions,
+  commit 4e79f1865e6442f7f3bd22652b20b55d3c73ed26. All 12 positive stored cases
+  agree after the documented conservative AEP difference; maximum 4.510e-7
+  bits/use, tolerance 1e-5 reflecting reference float32 eigenvalues. PE bounds
+  are held common; no full author decoder/data-pipeline run is claimed.
+- 43 tests pass. The earlier alphabet consistency fix and 54 unchanged link
+  results are retained. New benchmark tables and summary repeat byte-identically.
+- Original Figure 4 mismatch remains an external reproducibility limitation:
+  four trusted points outside plotted strokes. No root cause, publication error
+  or successful reproduction is claimed. It is excluded as validating evidence,
+  replaced by the independent published-author benchmark, not parameter fitting.
+- Security scope: authenticated classical channel assumed; authentication costs
+  not simulated; ideal source and basis-independent BB84 detector assumptions;
+  trusted calibrated GG02 receiver and collective Gaussian scope. Nominal counts
+  choose acceptance plans before a run; actual acceptance/decoding yield is not
+  measured. Legacy expected-rate fields are nominal planning predictions, not
+  unconditional realised throughput or device certificates.
+- Tasks 3–8 remain open. Next recommended task is parameter provenance/fairness.
+  The earlier wider-grid study changed domains and resolution simultaneously.
+  Finite-key costs, optimisation convergence and publication conclusions are not
+  established by Task 2. PR #8 stays draft; nothing merged.
+- Memory tool unavailable; repository notes are authoritative. Historical outputs
+  and manifests are preserved, with new records under finite-key/task2_validation_results.

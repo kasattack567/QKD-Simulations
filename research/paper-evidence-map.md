@@ -12,7 +12,7 @@
 | Relay comparisons depend on trust/resources as well as protocol | [network summary](finite-key/workflow_results/network_summary.csv): median systems 95 BB84 / 213 matched GG02 / 284 deployed GG02 | Conditional resource result; no equal-cost advantage |
 | Tested rates depend on parameter-search choices | [24 checks](finite-key/workflow_results/grid_sensitivity.csv): up to 20.94% / 40.60% increases | Established combined resolution/domain sensitivity; does not isolate fixed-bound convergence |
 | Finite blocks change rankings relative to the thesis | No controlled paired asymptotic comparison in this branch | Hypothesis only |
-| Implementations provide complete composable secure rates | Full proof mapping and identical-convention published benchmark incomplete | Unsupported; PR remains draft |
+| Expected-data models have documented formula/proof mapping and independent numerical checks | [Task 2 validation](finite-key/TASK2_VALIDATION.md) | Conditional model validation; not operational key certification; actual acceptance/decoding yield and broader paper tasks remain open |
 
 Underlying constructions: [Lim v1](https://arxiv.org/pdf/1311.7129v1) and
 [Pirandola 2021](https://eprints.whiterose.ac.uk/id/eprint/184046/1/PhysRevResearch.3.043014.pdf).
@@ -31,3 +31,11 @@ input case. This is functional correctness evidence. The six-point published
 figure comparison matches only the two untrusted-receiver points; the four
 trusted-receiver points differ outside the plot strokes. No claim of complete
 published benchmark reproduction or complete proof validation is supported.
+
+Task 2 is now closed for the conditional simulation scope: a fixed-round BB84
+acceptance contract maps to the consolidated theorem with conservative overhead,
+and independent published-author GG02 functions agree within 4.510e-7 bits/use
+after the known AEP-convention difference. All prior mismatched Figure 4 points
+remain in the record and are not validating evidence. No root cause is claimed.
+The rates are nominal planning predictions; do not promote them to unconditional
+operational throughput or a device-security guarantee.
