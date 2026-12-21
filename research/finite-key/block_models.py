@@ -298,6 +298,14 @@ def gg02_block(
     )
     tau = eta * transmission
     noise = 2 + 2 * vel + tau * xi  # Rescaled heterodyne quadrature units.
+    # A D-symbol raw variable cannot carry more than log2(D) reconciled bits.
+    # This necessary consistency check does not model an actual ADC or establish
+    # that the assumed beta is achievable after quantisation.
+    reconciled_information = physical["cv_beta"] * log2(1 + tau * va / noise)
+    if reconciled_information > log2(alphabet):
+        raise ValueError(
+            "CV alphabet is too small for the assumed reconciliation information"
+        )
     samples = 2 * m
     tq, cq = gaussian_quantiles(samples, eps)
     # Expected-data residual SSE=(samples-1)*noise; no random transcript claimed.

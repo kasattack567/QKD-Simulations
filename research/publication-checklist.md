@@ -10,7 +10,10 @@ different technologies, not guaranteed technological equivalence.
   are defined in [publication-scope.md](publication-scope.md). Documentation checked
   against the recorded configuration; no simulation or scientific validation
   claimed by this completion.
-- [ ] **2. Implementation and finite-key validation.** Resolve or accurately explain
+- [ ] **2. Implementation and finite-key validation — in progress.** See the
+  [block audit](finite-key/BLOCK_AUDIT.md): an alphabet guard is fixed, 37 tests
+  pass and all 54 existing link results are unchanged. The trusted-figure gap and
+  complete fixed-N BB84 proof mapping remain open. Resolve or accurately explain
   the trusted-GG02 benchmark discrepancy; check complete BB84/GG02 formula,
   sampling, leakage, discretisation and failure-budget mapping; retain meaningful
   limits/error tests. Use established constructions with justified adaptations;
@@ -61,3 +64,8 @@ Task 1 verification: documented scenario constants checked against the executed
 JSON configuration; 30 local Markdown links resolved; tracker checked for exactly
 one completed task and seven open tasks; Git whitespace check passed. This was a
 documentation-only change, so simulation tests were not rerun.
+
+Task 2 evidence added without marking it complete: 27 Decimal BB84 checks, 27
+whole-GG02 reference checks, and six source-fingerprinted published-figure points.
+Two untrusted-receiver points agree within plotted strokes; four trusted points
+do not. Exact blocker, assumptions and attempted commands are in the audit.

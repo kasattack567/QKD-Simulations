@@ -183,3 +183,7 @@ the assembled floating-point LP; no full security certification is claimed.
 54 link cases, 840 all-105 network cases, 36 sensitivities and 30 tests.
 Independent proof review and optimisation convergence remain open; the network
 results are conditional research predictions. Repository notes preserve state.
+
+**Task 2 follow-up:** [block audit and input correction](BLOCK_AUDIT.md), 37
+passing tests and preserved link outputs. Trusted-receiver figure agreement and
+complete fixed-N proof mapping remain open; see the publication tracker.

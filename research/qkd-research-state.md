@@ -41,3 +41,15 @@
 - Memory tool unavailable; this repository is the durable record. Full raw results
   are outside Git; compact tables, figures, configs and source/output hashes are
   committed under `research/finite-key/workflow_results`.
+
+- Task 2 partial update: [block audit](finite-key/BLOCK_AUDIT.md). Fixed rejection
+  of alphabet/reconciliation information exceeding log2(D); reproduced failing
+  case first. 37 tests pass; 54 stored link key lengths/rates remain identical.
+- Independent full-block arithmetic: BB84 maximum raw-bit difference 0.001059;
+  GG02 0.539551 with high-precision covariance; integer outputs agree.
+- Published Fig. 4 benchmark now reproducible: untrusted points at 2/4 dB within
+  plot strokes; trusted points 9–12% above midpoint and outside strokes. Separate
+  covariance formulas agree to 3.56e-15; origin of figure discrepancy unresolved.
+  Source archive contains no numerical generation program. No author contacted.
+- Task 2 remains unchecked: full fixed-N BB84 proof mapping and trusted-finite
+  benchmark closure are still required. Do not advance to Task 3 automatically.

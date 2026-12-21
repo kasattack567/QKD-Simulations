@@ -24,3 +24,10 @@ research task is independent proof/benchmark review, then optimisation convergen
 Interpret claims under the [publication comparison rules](publication-scope.md).
 Task 1 establishes scope only; it does not resolve the numerical or proof-review
 items in the [completion tracker](publication-checklist.md).
+
+Task 2 [independent block audit](finite-key/BLOCK_AUDIT.md) confirms arithmetic
+agreement for all 54 recorded link configurations and fixes an invalid-alphabet
+input case. This is functional correctness evidence. The six-point published
+figure comparison matches only the two untrusted-receiver points; the four
+trusted-receiver points differ outside the plot strokes. No claim of complete
+published benchmark reproduction or complete proof validation is supported.
