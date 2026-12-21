@@ -24,9 +24,12 @@ different technologies, not guaranteed technological equivalence.
   model and assumption values are distinguished. Sensitivity includes coupled
   detector/decoder choices and 74 deterministic link cases. The numeric baseline
   is unchanged; perfect maturity matching is neither claimed nor required.
-- [ ] **4. Optimisation and numerical accuracy.** Separate fixed-bound resolution
-  from wider operating ranges; set practical tolerances and assess boundary
-  solutions and conclusion/ranking stability. No global-optimality proof required.
+- [x] **4. Optimisation and numerical accuracy.** See the
+  [review](finite-key/OPTIMISATION_REVIEW.md): 54 link cases separate fixed-domain
+  refinement from wider ranges; 8,501 exact hop distances and 1,680 network rows
+  cover all 105 topologies at two numerical settings. Declared tolerances pass,
+  one old protocol winner changes, one comparison is close, and discrete relay
+  effects are explicit. 51 tests pass; no global-optimality claim.
 - [ ] **5. Network and cost interpretation.** Verify all 105 inputs and exceptions,
   paths/relays/denominators/budgets; finish finite-key cost scenarios with equal
   declared service targets, resource bills and price sensitivity. Address existing
@@ -44,14 +47,14 @@ different technologies, not guaranteed technological equivalence.
 
 ## Current evidence and next task
 
-Existing runs comprise 54 link cases, 840 topology cases and 36 sensitivities.
+Historical workflow runs comprise 54 link cases, 840 topology cases and 36 sensitivities.
 Task 2 now has 43 passing tests, 27 fixed BB84 acceptance designs and 12 positive
 GG02 author-code comparisons; benchmark tables repeat byte-identically. Existing
-link key lengths/rates are unchanged. See the [experiment index](experiment-index.md),
+snapshot key lengths/rates are unchanged; Task 4 adds separate refined results. See the [experiment index](experiment-index.md),
 [evidence map](paper-evidence-map.md) and [completion record](finite-key/TASK2_VALIDATION.md).
 
-Recommended next task: **4**, optimisation and numerical accuracy. Tasks 4–8
-remain open. Task 3 provides parameter provenance and targeted link sensitivity,
+Recommended next task: **5**, network and finite-key cost interpretation. Tasks
+5–8 remain open. Task 3 provides parameter provenance and targeted link sensitivity,
 not all-topology robustness, operational-yield validation or cost conclusions.
 Its provenance table and source receipts supplement Task 2's formula checks.
 
@@ -76,5 +79,15 @@ human review. Task 2 evidence is retained.
 Task 3 completion: the baseline configuration is byte-identical and the original
 wrapper AST unchanged after comment corrections. All 43 tests pass; source/output
 hashes, provenance coverage, source IDs, derivations, clock/block accounting and
-74 unique scenarios verify. Repeated CSV tables/summary are byte-identical. Exactly
-Tasks 1, 2 and 3 are complete; five tasks remain.
+74 unique scenarios verify. Repeated CSV tables/summary are byte-identical. At
+that stage Tasks 1–3 were complete and five tasks remained.
+
+Task 4 completion: original physical parameters, budgets and availability floor
+are unchanged. Fixed-domain rates improve by up to 6.944% BB84 / 1.412% GG02.
+The refined asymmetric relay counts are BB84/GG02 21/84; the SPIRALIGHT matched
+direct margin is numerically close. Standard/tight refinement changes no winner,
+coverage, system count or topology ordering. The original grid did change resource
+counts and ordering, including a placement-driven throughput decrease; these are
+retained findings. Wider-domain topology robustness and equal-cost conclusions
+are not established. Final source/output checks pass and the link table repeats
+byte-identically across worker counts. Exactly Tasks 1–4 are complete; four remain.

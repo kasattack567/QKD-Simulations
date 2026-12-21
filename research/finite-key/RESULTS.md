@@ -1,5 +1,11 @@
 # Expected-data finite-key results — 18 December 2026
 
+Latest numerical assessment: [Task 4 review](OPTIMISATION_REVIEW.md). It separates
+fixed-domain resolution from wider ranges and provides refined all-105 results.
+Use its `tight` selections for subsequent paper/cost work. The coarse-grid
+workflow/results below are preserved historical snapshots; one asymmetric-relay
+protocol winner changes after refinement and a matched-direct case is close.
+
 Read [model assumptions and reproducibility](WORKFLOW.md) before interpreting
 these predictions. [Machine-readable summary](workflow_results/summary.json),
 [all 840 network cases](workflow_results/networks.csv),

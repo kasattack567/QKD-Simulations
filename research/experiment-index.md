@@ -7,16 +7,20 @@
 | [BB84 budget/sampling audit](finite-key/REFERENCE.md) | Abstract population | Seven tests; 188 exact cases; reference arithmetic |
 | [Finite-decoy LP audit](finite-key/LP_AUDIT.md) | Count-estimation LP | Five discrepancies reproduced in pinned TNO |
 | [Corrected count-bound solver](finite-key/COUNT_BOUNDS.md) | One-basis count block | 18 deterministic cases; rational dual bounds; not full key proof |
-| [Finite-key workflow](finite-key/WORKFLOW.md) | Expected link block and trusted topology | Draft PR #8; 54 links, 840 topology cases, 36 sensitivities; 30 tests pass |
+| [Finite-key workflow](finite-key/WORKFLOW.md) | Expected link block and trusted topology | Draft PR #8; 54 links, 840 topology cases, 36 sensitivities; 30 tests in the initial workflow |
 | [Finite-key validation](finite-key/workflow_results/validation_manifest.json) | Numerical/statistical components | 12 decoy cases; 100,000 seeded Gaussian repeats; 16 PE rectangles; 24 grid checks show combined resolution/domain sensitivity |
-| [Finite-key results](finite-key/RESULTS.md) | All 105 topologies | Conditional model predictions; unequal relay resources; proof review and benchmark open |
-
+| [Finite-key results](finite-key/RESULTS.md) | All 105 topologies | Historical grid snapshot; conditional predictions and unequal resources; later validation/numerics in Tasks 2–4 |
 | [Task 2 block audit](finite-key/BLOCK_AUDIT.md) | Expected-data link block / published-figure benchmark | 37 tests; 54 unchanged link results; alphabet guard fixed; trusted benchmark mismatch unresolved in this historical audit; superseded by closure record |
-
 | [Task 2 validation closure](finite-key/TASK2_VALIDATION.md) | Fixed BB84 design and trusted GG02 finite-rate functions | 43 tests; 27 mapped BB84 plans; 12 author-code cases; no nominal rate changes; older figure mismatch retained as limitation |
-
 | [Task 3 parameter review](finite-key/PARAMETER_REVIEW.md) | Source provenance and controlled link scenarios | 14 source records; 43 parameter rows; 74 link cases; unchanged baseline; coupled dependencies and limitations documented |
+| [Task 4 numerical review](finite-key/OPTIMISATION_REVIEW.md) | Link blocks and all 105 trusted topologies | 54 × seven link variants, 8,501 unique exact hops, 1,680 network rows; 51 tests; declared numerical tolerances pass; one original-grid winner flips, one comparison close; wider domains separate |
+
+
 
 Study-design record: [publication scope](publication-scope.md) completes Task 1
 of the [eight-task tracker](publication-checklist.md). No new experiment or
 validated scientific claim is attached to that documentation change.
+
+Task 4's refined fixed-domain outputs are the numerical baseline for subsequent
+paper/cost work. Earlier workflow snapshots remain historical evidence and are
+not overwritten. See the retained hashes and complete run commands in the report.

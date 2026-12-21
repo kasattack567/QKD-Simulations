@@ -1,0 +1,345 @@
+{
+  "scope": "Deterministic expected-data optimisation only; physical parameters, trust, security and clocks unchanged. Wider domains are separate sensitivity scenarios, not adopted defaults.",
+  "tolerances": {
+    "relative_rate": 0.005,
+    "absolute_bits_per_use": 1e-09,
+    "absolute_bps": 1.0,
+    "reach_km": 0.01,
+    "boundary_normalised": 0.002
+  },
+  "links": {
+    "BB84": {
+      "fixed_domain_max_positive_gain": 0.06943978553133195,
+      "fixed_domain_zero_to_positive": 0,
+      "wider_domain_max_positive_gain_over_independent_fixed": 0.9288018085908066,
+      "wider_domain_zero_to_positive": 2,
+      "standard_vs_tight": {
+        "cases": 27,
+        "outside_tolerance": 0,
+        "max_absolute_difference": 9.035999999990052e-06,
+        "max_relative_difference_positive_reference": 0.0005942525923077048,
+        "zero_status_changes": 0
+      },
+      "independent_start_vs_tight": {
+        "cases": 27,
+        "outside_tolerance": 0,
+        "max_absolute_difference": 2.699999980537715e-10,
+        "max_relative_difference_positive_reference": 1.6436792648109913e-07,
+        "zero_status_changes": 0
+      },
+      "dense_grid_exceeds_tight_outside_tolerance": 0,
+      "dense_grid_max_advantage": 0.0
+    },
+    "GG02": {
+      "fixed_domain_max_positive_gain": 0.014124839097234162,
+      "fixed_domain_zero_to_positive": 0,
+      "wider_domain_max_positive_gain_over_independent_fixed": 0.4060207910266859,
+      "wider_domain_zero_to_positive": 0,
+      "standard_vs_tight": {
+        "cases": 27,
+        "outside_tolerance": 0,
+        "max_absolute_difference": 0.0028706939999998404,
+        "max_relative_difference_positive_reference": 0.0024783914646846488,
+        "zero_status_changes": 0
+      },
+      "independent_start_vs_tight": {
+        "cases": 27,
+        "outside_tolerance": 0,
+        "max_absolute_difference": 3.510899999992212e-05,
+        "max_relative_difference_positive_reference": 3.0311083638111602e-05,
+        "zero_status_changes": 0
+      },
+      "dense_grid_exceeds_tight_outside_tolerance": 0,
+      "dense_grid_max_advantage": 2.8795917960229383e-05
+    }
+  },
+  "boundaries": {
+    "BB84": {
+      "positive_cases": 21,
+      "hits": {
+        "signal_intensities": {
+          "lower": 0,
+          "upper": 4
+        },
+        "decoy_intensities": {
+          "lower": 0,
+          "upper": 15
+        },
+        "basis_x": {
+          "lower": 2,
+          "upper": 6
+        },
+        "signal_probabilities": {
+          "lower": 6,
+          "upper": 8
+        }
+      }
+    },
+    "GG02": {
+      "positive_cases": 12,
+      "hits": {
+        "modulation_snu": {
+          "lower": 0,
+          "upper": 6
+        },
+        "pe_fractions": {
+          "lower": 8,
+          "upper": 0
+        }
+      }
+    }
+  },
+  "networks": {
+    "deployed/direct": {
+      "topologies": 105,
+      "winners": {
+        "original_grid": {
+          "BB84": 80,
+          "tie": 25
+        },
+        "standard": {
+          "BB84": 80,
+          "tie": 25
+        },
+        "tight": {
+          "BB84": 80,
+          "tie": 25
+        }
+      },
+      "original_to_tight_changes": 0,
+      "standard_to_tight_changes": 0,
+      "tight_nonzero_margins_within_accuracy_budget": 0
+    },
+    "deployed/reach_relays": {
+      "topologies": 105,
+      "winners": {
+        "original_grid": {
+          "GG02": 85,
+          "BB84": 20
+        },
+        "standard": {
+          "GG02": 84,
+          "BB84": 21
+        },
+        "tight": {
+          "GG02": 84,
+          "BB84": 21
+        }
+      },
+      "original_to_tight_changes": 1,
+      "standard_to_tight_changes": 0,
+      "tight_nonzero_margins_within_accuracy_budget": 0
+    },
+    "matched/direct": {
+      "topologies": 105,
+      "winners": {
+        "original_grid": {
+          "BB84": 43,
+          "GG02": 37,
+          "tie": 25
+        },
+        "standard": {
+          "BB84": 43,
+          "GG02": 37,
+          "tie": 25
+        },
+        "tight": {
+          "BB84": 43,
+          "GG02": 37,
+          "tie": 25
+        }
+      },
+      "original_to_tight_changes": 0,
+      "standard_to_tight_changes": 0,
+      "tight_nonzero_margins_within_accuracy_budget": 1
+    },
+    "matched/reach_relays": {
+      "topologies": 105,
+      "winners": {
+        "original_grid": {
+          "GG02": 105
+        },
+        "standard": {
+          "GG02": 105
+        },
+        "tight": {
+          "GG02": 105
+        }
+      },
+      "original_to_tight_changes": 0,
+      "standard_to_tight_changes": 0,
+      "tight_nonzero_margins_within_accuracy_budget": 0
+    }
+  },
+  "hop_accuracy": {
+    "BB84": {
+      "cases": 2837,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 5.205869999982959e-06,
+      "max_relative_difference_positive_reference": 0.0008232146532209133,
+      "zero_status_changes": 0
+    },
+    "GG02": {
+      "cases": 5664,
+      "outside_tolerance": 0,
+      "max_absolute_difference": 7.083000000407402e-08,
+      "max_relative_difference_positive_reference": 0.0012101653892698154,
+      "zero_status_changes": 0
+    }
+  },
+  "reach_accuracy": {
+    "max_standard_tight_km": 0.0002288818359375,
+    "outside_tolerance": 0,
+    "max_bisection_width_km": 7.62939453125e-05
+  },
+  "network_accuracy": {
+    "cases": 840,
+    "outside_tolerance": 0,
+    "max_absolute_difference": 759.8522727228701,
+    "max_relative_difference_positive_reference": 0.0005452551652285649,
+    "zero_status_changes": 0,
+    "physical_hop_systems_changes": 0,
+    "pair_coverage_changes": 0,
+    "edge_coverage_changes": 0
+  },
+  "original_to_refined_geometry_effects": [
+    {
+      "clock_regime": "deployed",
+      "protocol": "BB84",
+      "mode": "direct",
+      "system_count_changes": 0,
+      "pair_coverage_changes": 1,
+      "minimum_positive_reference_rate_change": 0.0072037043405595025,
+      "maximum_positive_reference_rate_change": 0.1278596847991864
+    },
+    {
+      "clock_regime": "deployed",
+      "protocol": "BB84",
+      "mode": "reach_relays",
+      "system_count_changes": 19,
+      "pair_coverage_changes": 0,
+      "minimum_positive_reference_rate_change": -0.6028681397491963,
+      "maximum_positive_reference_rate_change": 0.06959456856218682
+    },
+    {
+      "clock_regime": "deployed",
+      "protocol": "GG02",
+      "mode": "direct",
+      "system_count_changes": 0,
+      "pair_coverage_changes": 0,
+      "minimum_positive_reference_rate_change": 0.0,
+      "maximum_positive_reference_rate_change": 0.03162305591935444
+    },
+    {
+      "clock_regime": "deployed",
+      "protocol": "GG02",
+      "mode": "reach_relays",
+      "system_count_changes": 11,
+      "pair_coverage_changes": 0,
+      "minimum_positive_reference_rate_change": -0.09517510317459088,
+      "maximum_positive_reference_rate_change": 0.038163652082063404
+    },
+    {
+      "clock_regime": "matched",
+      "protocol": "BB84",
+      "mode": "direct",
+      "system_count_changes": 0,
+      "pair_coverage_changes": 1,
+      "minimum_positive_reference_rate_change": 0.0072037043405595025,
+      "maximum_positive_reference_rate_change": 0.1278596847991864
+    },
+    {
+      "clock_regime": "matched",
+      "protocol": "BB84",
+      "mode": "reach_relays",
+      "system_count_changes": 19,
+      "pair_coverage_changes": 0,
+      "minimum_positive_reference_rate_change": -0.6028681397491963,
+      "maximum_positive_reference_rate_change": 0.06959456856218682
+    },
+    {
+      "clock_regime": "matched",
+      "protocol": "GG02",
+      "mode": "direct",
+      "system_count_changes": 0,
+      "pair_coverage_changes": 0,
+      "minimum_positive_reference_rate_change": 8.854796204027515e-05,
+      "maximum_positive_reference_rate_change": 0.02530379370160496
+    },
+    {
+      "clock_regime": "matched",
+      "protocol": "GG02",
+      "mode": "reach_relays",
+      "system_count_changes": 1,
+      "pair_coverage_changes": 0,
+      "minimum_positive_reference_rate_change": 0.0008423139326481088,
+      "maximum_positive_reference_rate_change": 0.013464791024143885
+    }
+  ],
+  "unique_exact_hops": 8501,
+  "reach_geometry": [
+    {
+      "method": "standard",
+      "protocol": "BB84",
+      "N": 10000000000,
+      "topologies": 105,
+      "bisection_ambiguous_edges": 0,
+      "budget_direct_sensitive_edges": 0,
+      "budget_relay_sensitive_edges": 2,
+      "budget_sensitive_topologies": 2
+    },
+    {
+      "method": "standard",
+      "protocol": "GG02",
+      "N": 1000000000,
+      "topologies": 105,
+      "bisection_ambiguous_edges": 0,
+      "budget_direct_sensitive_edges": 1,
+      "budget_relay_sensitive_edges": 14,
+      "budget_sensitive_topologies": 12
+    },
+    {
+      "method": "standard",
+      "protocol": "GG02",
+      "N": 10000000000,
+      "topologies": 105,
+      "bisection_ambiguous_edges": 0,
+      "budget_direct_sensitive_edges": 3,
+      "budget_relay_sensitive_edges": 16,
+      "budget_sensitive_topologies": 15
+    },
+    {
+      "method": "tight",
+      "protocol": "BB84",
+      "N": 10000000000,
+      "topologies": 105,
+      "bisection_ambiguous_edges": 0,
+      "budget_direct_sensitive_edges": 0,
+      "budget_relay_sensitive_edges": 2,
+      "budget_sensitive_topologies": 2
+    },
+    {
+      "method": "tight",
+      "protocol": "GG02",
+      "N": 1000000000,
+      "topologies": 105,
+      "bisection_ambiguous_edges": 0,
+      "budget_direct_sensitive_edges": 1,
+      "budget_relay_sensitive_edges": 14,
+      "budget_sensitive_topologies": 12
+    },
+    {
+      "method": "tight",
+      "protocol": "GG02",
+      "N": 10000000000,
+      "topologies": 105,
+      "bisection_ambiguous_edges": 0,
+      "budget_direct_sensitive_edges": 3,
+      "budget_relay_sensitive_edges": 16,
+      "budget_sensitive_topologies": 15
+    }
+  ],
+  "solver_status_records": 17896,
+  "solver_failures": 0,
+  "interpretation": "Empirical numerical agreement, not global optimality, statistical confidence, or equal-cost advantage. Wider-domain settings are not adopted. Zero ties retained."
+}

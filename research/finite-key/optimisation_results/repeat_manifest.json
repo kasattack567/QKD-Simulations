@@ -1,0 +1,230 @@
+{
+  "parent_commit": "511de2abaea2aca080cc5314957e40d1f6174458",
+  "command": [
+    "research/finite-key/run_optimisation_review.py",
+    "/tmp/qkd-topologybench",
+    "/tmp/qkd-task4-repeat",
+    "--workers",
+    "1",
+    "--links-only"
+  ],
+  "configuration": {
+    "schema": 1,
+    "baseline_config": "workflow_config.json",
+    "grid_levels": [
+      0,
+      1,
+      2
+    ],
+    "solver": {
+      "method": "Powell",
+      "standard": {
+        "xtol": 0.002,
+        "ftol": 1e-05,
+        "maxfev": 1200
+      },
+      "tight": {
+        "xtol": 2e-05,
+        "ftol": 1e-08,
+        "maxfev": 2400
+      }
+    },
+    "tolerances": {
+      "relative_rate": 0.005,
+      "absolute_bits_per_use": 1e-09,
+      "absolute_bps": 1.0,
+      "reach_km": 0.01,
+      "boundary_normalised": 0.002
+    },
+    "reach_bisection_km": 0.0001,
+    "curve_step_km": 5.0,
+    "wider_domain": {
+      "BB84": [
+        [
+          0.3,
+          0.9
+        ],
+        [
+          0.05,
+          0.25
+        ],
+        [
+          0.6,
+          0.975
+        ],
+        [
+          0.5,
+          0.9
+        ]
+      ],
+      "GG02": [
+        [
+          0.005,
+          20.0
+        ],
+        [
+          0.025,
+          0.3
+        ]
+      ]
+    },
+    "scope": "Deterministic expected-data optimisation only; physical parameters, trust, security and clocks unchanged. Wider domains are separate sensitivity scenarios, not adopted defaults."
+  },
+  "baseline": {
+    "schema": 1,
+    "status": "expected_data_research_model_not_device_certification",
+    "physical": {
+      "alpha_db_per_km": 0.2,
+      "dv_efficiency": 0.5804807569217778,
+      "dv_dark_per_gate": 3e-08,
+      "dv_misalignment": 0.005,
+      "dv_f_ec": 1.036,
+      "cv_efficiency": 0.6,
+      "cv_electronic_noise_snu": 0.1,
+      "cv_beta": 0.95,
+      "cv_xi_constant": 0.005,
+      "cv_xi_distance_term": 0.0005
+    },
+    "security": {
+      "link_block_total_failure": 1e-10,
+      "authentication": "not_modelled"
+    },
+    "bb84_search": {
+      "signal_intensities": [
+        0.4,
+        0.6,
+        0.8
+      ],
+      "decoy_intensities": [
+        0.1,
+        0.2
+      ],
+      "basis_x": [
+        0.7,
+        0.85,
+        0.95
+      ],
+      "signal_probabilities": [
+        0.6,
+        0.8
+      ],
+      "vacuum_share_of_non_signal": 0.25,
+      "success_probability": 0.9
+    },
+    "cv_search": {
+      "modulation_snu": [
+        0.01,
+        0.015848931924611134,
+        0.025118864315095794,
+        0.039810717055349734,
+        0.06309573444801933,
+        0.1,
+        0.1584893192461114,
+        0.25118864315095807,
+        0.3981071705534973,
+        0.6309573444801932,
+        1.0,
+        1.584893192461114,
+        2.5118864315095824,
+        3.981071705534973,
+        6.309573444801936,
+        10.0
+      ],
+      "pe_fractions": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "success_probability": 0.9,
+      "alphabet_size": 1024
+    },
+    "link_study": {
+      "distances_km": [
+        0,
+        10,
+        25,
+        50,
+        75,
+        100,
+        150,
+        200,
+        250
+      ],
+      "emitted_blocks": [
+        100000000,
+        10000000000,
+        1000000000000
+      ]
+    },
+    "network_study": {
+      "failure_target_excluding_authentication": 1e-08,
+      "duration_seconds": 10,
+      "floor_bps": 256,
+      "distance_step_km": 0.5,
+      "max_distance_km": 400,
+      "topology_count": 105,
+      "clock_regimes": {
+        "matched": {
+          "BB84": 1000000000,
+          "GG02": 1000000000
+        },
+        "deployed": {
+          "BB84": 1000000000,
+          "GG02": 100000000
+        }
+      }
+    },
+    "sensitivity": {
+      "success_probabilities": [
+        0.5,
+        0.9,
+        0.99
+      ],
+      "cv_alphabet_sizes": [
+        256,
+        1024,
+        4096
+      ],
+      "failure_targets": [
+        1e-08,
+        1e-10,
+        1e-12
+      ]
+    }
+  },
+  "input_topologies": [],
+  "python": "3.12.12",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "openpyxl": "3.1.5",
+    "pandas": "2.3.3",
+    "qosst-skr": "0.10.0"
+  },
+  "workers": 1,
+  "started_utc": "2026-12-21T23:43:15.349473+00:00",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "hop_cap": null,
+  "network_link_block_epsilon": null,
+  "elapsed_seconds": 43.946391214005416,
+  "seeds": [],
+  "statistical_method": "deterministic paired numerical comparisons; no sampling or confidence intervals",
+  "source_sha256": {
+    "research/finite-key/block_models.py": "02d67307344fa02f4660a42283c083c3801cca20d0548237c4d36e662f6ba289",
+    "research/finite-key/run_workflow.py": "e06594c2fb1d66128758b4e4e7db54046d3966cb7394da745a60e8268615c35f",
+    "research/finite-key/optimisation.py": "b2b633e441c2348e4da333be0012431efc3dd006c82e17192a9711b44e5adf3d",
+    "research/finite-key/run_optimisation_review.py": "e631183eb2e55d3e0d9f1086f89cdfc8024e00abea75072ed11a9f506a9d55c2",
+    "research/finite-key/optimisation_config.json": "ca1b0cfb50122d872a035124eaa57b3b5448a9affa17d2be706236a29641aa06",
+    "research/finite-key/workflow_config.json": "74ccad22caa8b416f1d9db615763dfe2f54041dd250ec387fd61980e7fcdc9e3",
+    "Networks/topo_loader.py": "4a3d6c22d2a8b899eb62b6e843e493cf335f90bd392de57f95661d0e86ca99c1",
+    "Networks/topo_direct.py": "cae5f47586905e9e857b5f8c357f74f984ca8e338503e2491a3742e396a7e7ca"
+  },
+  "output_sha256": {
+    "links.csv": "c7c0428e2322265e5b5ab894cae5d5f813a7a691be80c06102d6fb6394f64fbd"
+  }
+}

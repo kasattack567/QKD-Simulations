@@ -1,0 +1,17 @@
+clock_regime,protocol,mode,comparison,topology_pairs,reversed_order,tie_status_changes
+deployed,BB84,direct,original_grid_to_tight,5460,1,0
+deployed,BB84,direct,standard_to_tight,5460,0,0
+deployed,BB84,reach_relays,original_grid_to_tight,5460,40,0
+deployed,BB84,reach_relays,standard_to_tight,5460,0,0
+deployed,GG02,direct,original_grid_to_tight,5460,2,0
+deployed,GG02,direct,standard_to_tight,5460,0,0
+deployed,GG02,reach_relays,original_grid_to_tight,5460,25,0
+deployed,GG02,reach_relays,standard_to_tight,5460,0,0
+matched,BB84,direct,original_grid_to_tight,5460,1,0
+matched,BB84,direct,standard_to_tight,5460,0,0
+matched,BB84,reach_relays,original_grid_to_tight,5460,40,0
+matched,BB84,reach_relays,standard_to_tight,5460,0,0
+matched,GG02,direct,original_grid_to_tight,5460,1,0
+matched,GG02,direct,standard_to_tight,5460,0,0
+matched,GG02,reach_relays,original_grid_to_tight,5460,4,0
+matched,GG02,reach_relays,standard_to_tight,5460,0,0

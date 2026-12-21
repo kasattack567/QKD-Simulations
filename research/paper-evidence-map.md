@@ -18,8 +18,9 @@ Underlying constructions: [Lim v1](https://arxiv.org/pdf/1311.7129v1) and
 [Pirandola 2021](https://eprints.whiterose.ac.uk/id/eprint/184046/1/PhysRevResearch.3.043014.pdf).
 Read [assumption/implementation differences](finite-key/WORKFLOW.md). Do not cite
 the initial TNO probe outputs as validated secure rates. Keep separate PR #7's
-asymptotic/cost evidence separate from finite-key predictions. Recommended next
-research task is independent proof/benchmark review, then optimisation convergence.
+asymptotic/cost evidence separate from finite-key predictions. Tasks 2–4 now supply conditional validation, parameter provenance and fixed-domain
+numerical assessment. Next is Task 5 network/cost interpretation; independent
+human review remains part of the final publication review.
 
 Interpret claims under the [publication comparison rules](publication-scope.md).
 Task 1 establishes scope only; it does not resolve the numerical or proof-review
@@ -47,3 +48,18 @@ coefficients are source modelling choices, and timing-window/transfer assumption
 are explicit. The [74 cases](finite-key/parameter_review_results/links.csv) show
 clock-dependent nominal ordering and parameter-sensitive zero-key boundaries;
 they are not evidence of all-105 robustness. The numerical baseline was not changed.
+
+Task 4 [numerical review](finite-key/OPTIMISATION_REVIEW.md) supports these
+conditional findings using the unchanged physical baseline:
+
+| Statement | Validated evidence | Boundary |
+|---|---|---|
+| Original grid resolution affects link rates and some network conclusions | [Link comparisons](finite-key/optimisation_results/link_comparisons.csv), [rankings](finite-key/optimisation_results/rankings.csv) | Up to 6.944% BB84 / 1.412% GG02 fixed-domain link gains; ANS asymmetric relay winner flips to BB84 |
+| Refined fixed-domain results meet declared practical numerical tolerances | [Summary](finite-key/optimisation_results/summary.json), 8,501 paired exact hops, 840 paired network cases, dense grids and centre starts | Empirical accuracy, not global optimality or statistical confidence; SPIRALIGHT matched/direct is numerically close |
+| Minimum-relay geometry can reduce throughput when supported reach increases | [Before/after table](finite-key/optimisation_results/network_comparisons.csv) | HIBERNIACANADA BB84: 98→97 systems, about 60.29% mean-rate decrease; placement effect, not fixed-link deterioration |
+| Standard/tight refinement leaves tested rankings and resource counts stable | [Topology ordering](finite-key/optimisation_results/topology_ordering.csv), [geometry sensitivity](finite-key/optimisation_results/reach_geometry.csv) | Fixed bounds and tested settings only; ±10 m sensitivity can change discrete counts |
+| Wider operating domains can change rates much more than resolution | [Link comparisons](finite-key/optimisation_results/link_comparisons.csv) | Separate domain sensitivity; two BB84 zeros become positive; no all-topology robustness or adopted new baseline |
+
+For subsequent claims use the refined `tight` results, not historical coarse-grid
+values as if already numerically adequate. These findings do not establish an
+equal-cost advantage, unconditional operational yield or device security.

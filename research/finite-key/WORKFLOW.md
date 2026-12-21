@@ -1,5 +1,11 @@
 # Finite-key BB84 / GG02 workflow
 
+Latest numerical assessment: [Task 4 review](OPTIMISATION_REVIEW.md). It separates
+fixed-domain resolution from wider ranges and provides refined all-105 results.
+Use its `tight` selections for subsequent paper/cost work. The coarse-grid
+workflow/results below are preserved historical snapshots; one asymmetric-relay
+protocol winner changes after refinement and a matched-direct case is close.
+
 Latest validation: [Task 2 completion record](TASK2_VALIDATION.md). It supersedes
 the open fixed-block mapping status in this historical workflow description.
 Read its nominal-rate interpretation and the retained figure limitation.

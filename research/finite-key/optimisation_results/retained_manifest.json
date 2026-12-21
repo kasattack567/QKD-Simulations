@@ -1,0 +1,23 @@
+{
+  "raw_output_directory": "/tmp/qkd-task4-final",
+  "omitted_raw_files": [
+    "hops.csv",
+    "curves.csv"
+  ],
+  "reason": "Full exact-hop settings and sampled-curve records remain outside Git; hashes retained in run and analysis receipts. Recreate with the recorded command.",
+  "retained_sha256": {
+    "analysis_manifest.json": "9959664f7ba352ccf1509622b6ebec5ba26fd87ef4d4742aec1934f173d5e7ec",
+    "link_comparisons.csv": "c367e8e7e872b775da7674fa7aa7d8ead8e1ad0bc29668e4c9933ad68e10c999",
+    "links.csv": "c7c0428e2322265e5b5ab894cae5d5f813a7a691be80c06102d6fb6394f64fbd",
+    "network_comparisons.csv": "14782b7460e2a87e9aa44c79fdc374ae98e614a0bbb01f77e2d4124afcd01e58",
+    "networks.csv": "1290add0a297f4a95f87dfb44003dc928545978fa2b8bfe56c487267adb0652b",
+    "rankings.csv": "2996126d1dd048addbd4f0a37e6166fc8bf65b01ae66b9001265b64650903425",
+    "reach_geometry.csv": "69f3a940341d4f9ddea92a898c97e0f0afb268972079144bfd75784e233a3dd2",
+    "reaches.csv": "a59d65067aa90a4b4c0de517c2649b33d9857923353760f1c88b2c698922534e",
+    "run_manifest.json": "bfcf4638fbd40fcd787c10a5e5171428a7133ffe90fa28ab45af428f4f4d3bac",
+    "summary.json": "5c271dc6d2c27fcf5d8e7b76413b43c398f7f2c0bf7674464718746d3f1273d4",
+    "topology_ordering.csv": "982d8c4cedbcdf7fc8dfc68a473f2e3492aa1653b0d110ccd52899a4a4704ebc",
+    "repeat_manifest.json": "a3bb363609a4b72f7146fd45c5d97d9176cee24c143e56032ec394c940ce9c33"
+  },
+  "link_repeat_byte_identical": true
+}
