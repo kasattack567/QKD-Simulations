@@ -79,6 +79,19 @@ following additional conditional findings:
 Asymptotic PR #9's precise break-even tails are **not** eligible quantitative
 paper evidence. This finite-key study does not fix that separate branch, and a
 finite/asymptotic contrast is not a causal finite-size result without compatible
-controls. Next is Task 6: freeze and reproduce the final experiment configuration
-and assemble compatible reference evidence. Market pricing, simultaneous service,
+controls. Task 6 now freezes and reproduces the final finite-key experiments;
+it does not supply a compatible paired asymptotic control. Market pricing, simultaneous service,
 lifetime costs and geographic relay siting remain outside the declared model.
+
+Task 6 [final reproduction](finite-key/REPRODUCIBILITY.md) adds engineering evidence:
+
+| Statement | Validated evidence | Boundary |
+|---|---|---|
+| Final conditional experiments reproduce in a fresh environment from frozen source | [49 comparisons](finite-key/reproduction_results/comparisons.csv), [execution](finite-key/reproduction_results/execution.json), full dependency lock | Same platform, source `0dc17fc`; exact bytes or gzip payloads; not independent human scientific review |
+| Zero, tie and numerical-failure outcomes remain in the final evidence | [Summary](finite-key/reproduction_results/summary.json), [guard checks](finite-key/reproduction_results/negative-checks.json) | 324 zero-mean network rows, 58 cost ties across the full scenario cube; zero solver failures; a removed zero-key row is detected |
+| Ordinary-tail component coverage is reproducible with declared uncertainty | [Fresh validation receipt](finite-key/reproduction_results/validation_manifest.json), retained seed/95% intervals in summary | 100,000 repeats, seed 20261218, epsilon 0.01; no empirical validation of rare security tails |
+
+These repetitions do not strengthen the underlying model assumptions into a
+device guarantee or operational service promise. There is no controlled evidence
+that finite size alone explains changes from the thesis. Task 7 must keep that
+claim excluded and use the recorded within-model comparisons. Tasks 7–8 remain.

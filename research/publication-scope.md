@@ -139,3 +139,11 @@ Task 1 is finished when its five design decisions are recorded:
 
 These are design decisions, not newly executed experiments. The remaining task
 statuses and completion conditions are in [publication-checklist.md](publication-checklist.md).
+
+Task 6 evidence boundary: the final finite-key experiments are now
+[frozen and reproduced](finite-key/REPRODUCIBILITY.md). The intended paired
+asymptotic comparison above has not been established under compatible controls.
+It must not support a causal finite-size claim in the manuscript. Historical
+thesis/pending-branch results can supply explicitly qualified context; the
+validated within-model block-length, clock, topology and cost comparisons remain
+the quantitative evidence. This records a limitation, not a new asymptotic model.

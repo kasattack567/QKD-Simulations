@@ -3,9 +3,9 @@
 - Branch `finite-key`, separate worktree, from main `940607f`; draft
   [PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8). Nothing merged.
 - Latest instruction: finish one publication task at a time and report back.
-  **Tasks 1–5 are complete** for the documented conditional simulation scope;
+  **Tasks 1–6 are complete** for the documented conditional simulation scope;
   see [scope](publication-scope.md), [tracker](publication-checklist.md) and
-  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 6 automatically.
+  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 7 automatically.
 - Fairness means justified protocol-specific choices, not equal technology maturity.
 - Entire 55-page thesis read in preceding work. Historical code/results preserved;
   floor stays 256 bit/s. No thesis reproduction PR reopened (#5 remains closed).
@@ -50,7 +50,7 @@
   choose acceptance plans before a run; actual acceptance/decoding yield is not
   measured. Legacy expected-rate fields are nominal planning predictions, not
   unconditional realised throughput or device certificates.
-- Tasks 6–8 remain open. Next recommended task is final reproducible experiments.
+- Tasks 7–8 remain open. Next recommended task is conclusions and manuscript.
   The earlier wider-grid study changed domains and resolution simultaneously.
   Finite-key costs, optimisation convergence and publication conclusions are not
   established by Task 2. PR #8 stays draft; nothing merged.
@@ -161,3 +161,39 @@
 - Active branch/PR remain `finite-key` / draft #8; no merge. Memory unavailable;
   these repository notes are authoritative. Next: Task 6 only, final reproducibility
   and compatible reference evidence, then manuscript and final review (Tasks 7–8).
+
+- Task 6: [final reproduction](finite-key/REPRODUCIBILITY.md), scientific commit
+  `0dc17fcf7d83b3c5727ef3511478d3a10a1bc012`; detached clean clone, new Python
+  3.12.12 virtualenv, 32 hash-locked dependencies installed with no package-cache
+  reuse. Fresh official archive and pinned author reference; all 105 workbook
+  fingerprints match. Same Intel/macOS host, not cross-platform or HPC evidence.
+- All 49 frozen output targets match exactly, including three decompressed
+  frontier payloads and both figure forms. No model/configuration/domain change,
+  tolerance widening or scientific correction needed. Original raw tables are
+  only declared historical benchmarks; new Task 5 consumes new Task 4 outputs.
+- 59 scientific tests pass; seven guard checks include changed/missing inputs,
+  dirty source, incomplete execution, gzip metadata handling and rejection of a
+  deliberately removed tight-method zero-key row. Numerical code remains frozen.
+- Fresh evidence: 378 link rows, 8,501 exact hops, 1,680 network rows, 65,520 cost
+  and 196,560 price cases. Retains 324 zero-mean network rows, 798 partial/zero
+  coverage rows, 58 cost ties, and zero failures among 17,896 solver records.
+  Tight link zeros: BB84 six / GG02 fifteen. These are scenario counts, not IID
+  samples or operational reliability estimates.
+- The seeded component experiment repeats exactly: 100,000 draws, seed 20261218,
+  Clopper–Pearson 95% intervals at epsilon 0.01. Rare security tails remain
+  analytic assumptions/proof scope, not validated by this Monte Carlo sample.
+- Eleven-stage pipeline: 1,449.40 s (24 min 9 s), including imports and cold font
+  cache; excludes environment preparation, final hash checks and documentation.
+  Task 4 generation 527.68 s; Task 5 generation/analysis 632.87/125.65 s. No
+  controlled speedup claim. Actual commands and all stage receipts are retained.
+- Raw outputs: `/tmp/qkd-task6-20261222/run`; temp paths may disappear. Rebuild
+  with the report recipe. Compact receipts under `finite-key/reproduction_results`
+  preserve dependency/config/source/input/output hashes without duplicate cubes.
+  Initial archive HTTP 504 retried successfully; host-python manifest helper
+  failed on absent `hashlib.file_digest`, then succeeded under pinned Python.
+- No compatible paired finite/asymptotic control was created. Do not attribute
+  thesis/pending-branch ranking changes to finite size alone; limit manuscript
+  claims accordingly. Earlier external Figure 4 mismatch remains disclosed.
+- Branch `finite-key`, draft PR #8; #7/#9 still separate unmerged drafts. Persistent
+  Memory unavailable; these notes remain authoritative. Task 7 is the next
+  increment, only when requested; Task 8 final review/release remains open.

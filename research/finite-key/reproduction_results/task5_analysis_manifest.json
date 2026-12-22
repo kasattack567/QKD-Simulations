@@ -1,0 +1,21 @@
+{
+  "run_manifest_sha256": "6b59fd010bed24cac9448f4170b104b9f755548774179c06211e3030ab43c837",
+  "analysis_source_sha256": "87c1f88da743aea9ee7ea85301be5527a19722129cf0d0db6839b1e5a106e99c",
+  "elapsed_seconds": 117.36861626400787,
+  "command": [
+    "analyse_network_cost.py",
+    "/private/tmp/qkd-task6-20261222/run/task5",
+    "/private/tmp/qkd-task6-20261222/topologies",
+    "/private/tmp/qkd-task6-20261222/run/task5-analysis"
+  ],
+  "output_sha256": {
+    "cost_tradeoffs.svg": "4b6f80f053dca51520c60bada29f19c493e0a5280ca916dff1735200dfb23f62",
+    "costs.csv": "b37bc543f49325e0a1fa5e4b14a0fdbc361aaad59ca2f09ca9630678fe6ec788",
+    "duplicate_row_sensitivity.csv": "5469300927b6fcf32f6be0d785560a767dcf83583b1402fb0b6e26eba254ca09",
+    "price_sensitivity.csv": "706fcde82ceb5cfde8e9b4612cf50f726724c03dea6c041334649c8fe5599e99",
+    "rate_policy_checks.csv": "f1bcddbae56eb77f18ed3bb8b9af50b91a6a5f6bc0bb551d8b922c777fb5d68f",
+    "resolution_comparison.csv": "94e04010cc738ef79743b7fb163f61dea7c88e15020cb12f0dde02d52aeb68fc",
+    "scenario_summary.csv": "865925dbdbe17464c11ef9d499096a112d9ab83ce9e82a066367b35d111e4314",
+    "summary.json": "ed8112863f1c26c6054f9eb8dcd2a8a1785ae839345de0207f5bd21c77f4273d"
+  }
+}
