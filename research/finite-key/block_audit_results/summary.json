@@ -1,0 +1,18 @@
+{
+  "bb84_cases": 27,
+  "cv_cases": 27,
+  "max_cv_raw_bit_difference": 0.53955078125,
+  "max_bb84_raw_bit_difference": 0.0010585784912109375,
+  "original_link_cases_unchanged": 54,
+  "figure_cases": 6,
+  "figure_cases_inside_stroke": 2,
+  "figure_match_status": "incomplete; trusted curves disagree with literal published-parameter calculation",
+  "parameter_fitting_performed": false,
+  "max_covariance_difference": 3.552713678800501e-15,
+  "paper_electronic_photons": 0.0014498255714523003,
+  "paper_phase_coefficient": 0.009047786842338604,
+  "paper_confidence_w": 6.3379577545537895,
+  "seed": null,
+  "repetitions": 1,
+  "method": "deterministic; 60-digit arithmetic and vector plot-stroke intervals"
+}

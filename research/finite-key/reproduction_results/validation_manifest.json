@@ -1,0 +1,279 @@
+{
+  "validation_config": {
+    "seed": 20261218,
+    "repetitions": 100000,
+    "regression_samples": 1000,
+    "epsilon": 0.01,
+    "slope": 0.5,
+    "variance": 2.2,
+    "modulation_snu": 3.0,
+    "blocks": [
+      100000000,
+      10000000000,
+      1000000000000
+    ],
+    "decoy_transmissions": [
+      0.001,
+      0.01,
+      0.1,
+      0.5
+    ],
+    "grid_distances_km": [
+      0.0,
+      25.0,
+      50.0,
+      100.0
+    ],
+    "bb84_refinement": {
+      "signal_intensities": [
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "decoy_intensities": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25
+      ],
+      "basis_x": [
+        0.6,
+        0.7,
+        0.775,
+        0.85,
+        0.9,
+        0.95,
+        0.975
+      ],
+      "signal_probabilities": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ]
+    },
+    "cv_modulation_geomspace": [
+      0.005,
+      20,
+      33
+    ],
+    "cv_pe_fractions": [
+      0.025,
+      0.05,
+      0.075,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "corner_modulations_snu": [
+      0.1,
+      1.0,
+      3.0,
+      10.0
+    ],
+    "corner_transmissions": [
+      0.01,
+      0.1,
+      0.5,
+      0.9
+    ]
+  },
+  "seed": 20261218,
+  "repetitions": 100000,
+  "regression_samples": 1000,
+  "test_epsilon": 0.01,
+  "statistical_method": "exact Gaussian sufficient statistics; Clopper-Pearson 95% intervals",
+  "does_not_validate_rare_security_tails_by_monte_carlo": true,
+  "refined_search_config": {
+    "schema": 1,
+    "status": "expected_data_research_model_not_device_certification",
+    "physical": {
+      "alpha_db_per_km": 0.2,
+      "dv_efficiency": 0.5804807569217778,
+      "dv_dark_per_gate": 3e-08,
+      "dv_misalignment": 0.005,
+      "dv_f_ec": 1.036,
+      "cv_efficiency": 0.6,
+      "cv_electronic_noise_snu": 0.1,
+      "cv_beta": 0.95,
+      "cv_xi_constant": 0.005,
+      "cv_xi_distance_term": 0.0005
+    },
+    "security": {
+      "link_block_total_failure": 1e-10,
+      "authentication": "not_modelled"
+    },
+    "bb84_search": {
+      "signal_intensities": [
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "decoy_intensities": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25
+      ],
+      "basis_x": [
+        0.6,
+        0.7,
+        0.775,
+        0.85,
+        0.9,
+        0.95,
+        0.975
+      ],
+      "signal_probabilities": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "vacuum_share_of_non_signal": 0.25,
+      "success_probability": 0.9
+    },
+    "cv_search": {
+      "modulation_snu": [
+        0.005,
+        0.006479393845886016,
+        0.008396508922021116,
+        0.01,
+        0.010880857647254131,
+        0.014100272415516042,
+        0.015848931924611134,
+        0.0182722436628822,
+        0.02367861262796174,
+        0.025118864315095794,
+        0.030684611388146845,
+        0.03976353643835253,
+        0.039810717055349734,
+        0.05152872265786515,
+        0.06309573444801933,
+        0.06677497769514776,
+        0.0865322759074233,
+        0.1,
+        0.11213533919701386,
+        0.14531380533989452,
+        0.1584893192461114,
+        0.18830907520831824,
+        0.24402573260585286,
+        0.25118864315095807,
+        0.31622776601683794,
+        0.3981071705534973,
+        0.4097928482055566,
+        0.5310418517502372,
+        0.6309573444801932,
+        0.6881658612276803,
+        0.8917795292374964,
+        1.0,
+        1.1556381587257127,
+        1.497566954743686,
+        1.584893192461114,
+        1.9406652220737004,
+        2.5118864315095824,
+        2.514866859365871,
+        3.258962570359584,
+        3.981071705534973,
+        4.223220404472152,
+        5.472781659711424,
+        6.309573444801936,
+        7.092061561162412,
+        9.190452006808101,
+        10.0,
+        11.90971163476464,
+        15.433542454514221,
+        20.0
+      ],
+      "pe_fractions": [
+        0.025,
+        0.05,
+        0.075,
+        0.1,
+        0.15,
+        0.2,
+        0.3
+      ],
+      "success_probability": 0.9,
+      "alphabet_size": 1024
+    },
+    "link_study": {
+      "distances_km": [
+        0,
+        10,
+        25,
+        50,
+        75,
+        100,
+        150,
+        200,
+        250
+      ],
+      "emitted_blocks": [
+        100000000,
+        10000000000,
+        1000000000000
+      ]
+    },
+    "network_study": {
+      "failure_target_excluding_authentication": 1e-08,
+      "duration_seconds": 10,
+      "floor_bps": 256,
+      "distance_step_km": 0.5,
+      "max_distance_km": 400,
+      "topology_count": 105,
+      "clock_regimes": {
+        "matched": {
+          "BB84": 1000000000,
+          "GG02": 1000000000
+        },
+        "deployed": {
+          "BB84": 1000000000,
+          "GG02": 100000000
+        }
+      }
+    },
+    "sensitivity": {
+      "success_probabilities": [
+        0.5,
+        0.9,
+        0.99
+      ],
+      "cv_alphabet_sizes": [
+        256,
+        1024,
+        4096
+      ],
+      "failure_targets": [
+        1e-08,
+        1e-10,
+        1e-12
+      ]
+    }
+  },
+  "source_sha256": {
+    "validate_workflow.py": "7c68bdd7cf4117ba15c3e4609942222bd3c537ccb8c3572066db9aefa1a50b1d",
+    "validation_config.json": "a56103fa02cb47e521d371cfb427ad34b19addfac51eee30fac05468fa899b32",
+    "block_models.py": "02d67307344fa02f4660a42283c083c3801cca20d0548237c4d36e662f6ba289",
+    "run_workflow.py": "e06594c2fb1d66128758b4e4e7db54046d3966cb7394da745a60e8268615c35f"
+  },
+  "output_sha256": {
+    "analytic_decoy.csv": "469f12f6f49425ec18202c1c4c9604aa1927f1d34e7da0e35546190d91b353aa",
+    "regression_coverage.csv": "4715b54b80546912682c4c3a4343ed0dce47648445165202f3f726a8b4b148c7",
+    "pe_corner.csv": "838978230f5b4ee9fc7d24262d268470bfb3ce9890791b6c027b8a9780871310",
+    "grid_sensitivity.csv": "6905b1b068b300a2bb7a62a63aefcfe2c3437f1b913f320d695f15c64ce04f8d"
+  }
+}

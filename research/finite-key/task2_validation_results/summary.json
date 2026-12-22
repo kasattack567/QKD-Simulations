@@ -1,0 +1,16 @@
+{
+  "bb84_plans": 27,
+  "positive_bb84_plans": 21,
+  "minimum_positive_plan_cap_margin_bits": 78,
+  "bb84_secrecy_allocation_fraction": 0.8095238095238095,
+  "gg02_positive_author_cases": 12,
+  "max_author_rate_absolute_difference": 4.509461363367412e-07,
+  "tolerance_bits_per_use": 1e-05,
+  "author_zero_information_control": true,
+  "prior_figure_mismatch": "retained; no match or cause claimed; not used as validation evidence",
+  "scope": "conditional expected-data simulation, not device or measured-transcript certification",
+  "nominal_acceptance_probability": "not simulated; nominal rates are not unconditional realised throughput",
+  "seed": null,
+  "repetitions": 1,
+  "statistical_method": "deterministic cross-implementation benchmark"
+}

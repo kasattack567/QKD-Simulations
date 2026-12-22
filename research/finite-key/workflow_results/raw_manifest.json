@@ -1,0 +1,890 @@
+{
+  "config": {
+    "schema": 1,
+    "status": "expected_data_research_model_not_device_certification",
+    "physical": {
+      "alpha_db_per_km": 0.2,
+      "dv_efficiency": 0.5804807569217778,
+      "dv_dark_per_gate": 3e-08,
+      "dv_misalignment": 0.005,
+      "dv_f_ec": 1.036,
+      "cv_efficiency": 0.6,
+      "cv_electronic_noise_snu": 0.1,
+      "cv_beta": 0.95,
+      "cv_xi_constant": 0.005,
+      "cv_xi_distance_term": 0.0005
+    },
+    "security": {
+      "link_block_total_failure": 1e-10,
+      "authentication": "not_modelled"
+    },
+    "bb84_search": {
+      "signal_intensities": [
+        0.4,
+        0.6,
+        0.8
+      ],
+      "decoy_intensities": [
+        0.1,
+        0.2
+      ],
+      "basis_x": [
+        0.7,
+        0.85,
+        0.95
+      ],
+      "signal_probabilities": [
+        0.6,
+        0.8
+      ],
+      "vacuum_share_of_non_signal": 0.25,
+      "success_probability": 0.9
+    },
+    "cv_search": {
+      "modulation_snu": [
+        0.01,
+        0.015848931924611134,
+        0.025118864315095794,
+        0.039810717055349734,
+        0.06309573444801933,
+        0.1,
+        0.1584893192461114,
+        0.25118864315095807,
+        0.3981071705534973,
+        0.6309573444801932,
+        1.0,
+        1.584893192461114,
+        2.5118864315095824,
+        3.981071705534973,
+        6.309573444801936,
+        10.0
+      ],
+      "pe_fractions": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "success_probability": 0.9,
+      "alphabet_size": 1024
+    },
+    "link_study": {
+      "distances_km": [
+        0,
+        10,
+        25,
+        50,
+        75,
+        100,
+        150,
+        200,
+        250
+      ],
+      "emitted_blocks": [
+        100000000,
+        10000000000,
+        1000000000000
+      ]
+    },
+    "network_study": {
+      "failure_target_excluding_authentication": 1e-08,
+      "duration_seconds": 10,
+      "floor_bps": 256,
+      "distance_step_km": 0.5,
+      "max_distance_km": 400,
+      "topology_count": 105,
+      "clock_regimes": {
+        "matched": {
+          "BB84": 1000000000,
+          "GG02": 1000000000
+        },
+        "deployed": {
+          "BB84": 1000000000,
+          "GG02": 100000000
+        }
+      }
+    },
+    "sensitivity": {
+      "success_probabilities": [
+        0.5,
+        0.9,
+        0.99
+      ],
+      "cv_alphabet_sizes": [
+        256,
+        1024,
+        4096
+      ],
+      "failure_targets": [
+        1e-08,
+        1e-10,
+        1e-12
+      ]
+    }
+  },
+  "input_topologies": [
+    {
+      "file": "TOP_1_ABILENE.xlsx",
+      "sha256": "edb9f0c19a5366e359e955ac609be22ff48242da564fe7aa9633c6669234e871",
+      "nodes": 11,
+      "edges": 14,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_2_ANS.xlsx",
+      "sha256": "6f76130b4b6360e7638394820befbce005c6cf9b1fdc6e69a1a9ec290a6314c4",
+      "nodes": 18,
+      "edges": 25,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_3_ARNES.xlsx",
+      "sha256": "845067b3a6b7ce9f7da34e280c039d110799ac8035421cc3732fd1adabf95230",
+      "nodes": 17,
+      "edges": 20,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_4_ARPANET.xlsx",
+      "sha256": "1d6c618d20a68b7737360771e9ab09632571b81008a40d1a74299c8c9f3fa864",
+      "nodes": 20,
+      "edges": 32,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_5_ATMNET.xlsx",
+      "sha256": "f93ae1c77a0ae1e6dfa83734d747dd4713d85e92b22d1fbd5311fa34956ac71f",
+      "nodes": 21,
+      "edges": 22,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_6_BBNPLANET.xlsx",
+      "sha256": "ea5a5085fea68bd3fbff97dc7c1481b9f5b5fc2554d60468ba29c6141f8dac60",
+      "nodes": 27,
+      "edges": 28,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_7_BEYONDTHENETWORK.xlsx",
+      "sha256": "c862c8f03dd668055beda07628d494f0f0619c044ea96cfd73183a8046cc412a",
+      "nodes": 29,
+      "edges": 41,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_8_BICS.xlsx",
+      "sha256": "7c9952b1e97cc28c9193d0102f0d0dfa841dc994a432628e30f17bbd32bfeb41",
+      "nodes": 33,
+      "edges": 48,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_9_BIZNET.xlsx",
+      "sha256": "07d89452dd2c4a3c8f7f6c914fa608b4b7e12c21ea85c02f747ca68f15a6124a",
+      "nodes": 28,
+      "edges": 32,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_10_BREN.xlsx",
+      "sha256": "8ea1b97c6d1e5f175d316bb8f16c37747105e0e12e6a118656950e52b9079fb5",
+      "nodes": 10,
+      "edges": 11,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_11_CANARIE.xlsx",
+      "sha256": "2520f60dc53cabb5c2ef305222202c1c3bc670265fcb543831c52a9d3f965a99",
+      "nodes": 24,
+      "edges": 33,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_12_CANARIE.xlsx",
+      "sha256": "684c132cd4129028b9d6d411675c5aa551ddee1f6771d75d0e4664a15398b764",
+      "nodes": 19,
+      "edges": 26,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_13_CERNET.xlsx",
+      "sha256": "5395793dd7ac870912817594a76de5576b7d3caacf1129eec79d1518376dd091",
+      "nodes": 36,
+      "edges": 53,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_14_CESNET.xlsx",
+      "sha256": "3c0a0f7e5c020cd2c44068da80319e4e0e62be423eedaecfff09c1c73589867e",
+      "nodes": 12,
+      "edges": 19,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_15_CLARANET.xlsx",
+      "sha256": "83c12b901b1224a8ffe1ee84d56b411b5441172b37ba4be6d29445635dfda007",
+      "nodes": 15,
+      "edges": 18,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_16_CONUS100.xlsx",
+      "sha256": "932fd3cfea86fc99d2ca9087a10d34fd804758de64123341d30eba869863c475",
+      "nodes": 100,
+      "edges": 136,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_17_CONUS30.xlsx",
+      "sha256": "cbbdc47b7a7eb09b464a904e719bfb60cd677391f2c917beab2b1362a6d2d859",
+      "nodes": 30,
+      "edges": 36,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_18_CONUS6077.xlsx",
+      "sha256": "52c77c1ced0ba45846c7641b6f4a7c42f2f549740c975ce0c0a2175346e3066a",
+      "nodes": 60,
+      "edges": 77,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_19_CONUS6079.xlsx",
+      "sha256": "955bbc4d5e68aaa24b4779c0677ecc3e99137eb2c7367cb314d25263abc0fcdb",
+      "nodes": 60,
+      "edges": 79,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_20_CONUS75.xlsx",
+      "sha256": "09c01ec96a9bc7a27ee6cfefd9a1b1f209ca4054f96d775019cd7c6de3b58bd3",
+      "nodes": 75,
+      "edges": 99,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_21_CORONET.xlsx",
+      "sha256": "dc86370333bdcb9a75823acedf77a83c5d4a057d67f65eec24991619a91bd575",
+      "nodes": 60,
+      "edges": 79,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_22_COST.xlsx",
+      "sha256": "1bfcc478388381633ce030b33fc070ed86c7fe1b8e01d92f6a42dba5e28319c2",
+      "nodes": 37,
+      "edges": 57,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_23_CRLNETWORKSERVICES.xlsx",
+      "sha256": "569cfb668d4fb60eb12a4ebcc3f50977c92f326fc96491d166a3742d208c1aef",
+      "nodes": 33,
+      "edges": 38,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_24_CWIX.xlsx",
+      "sha256": "39ecb032912070de8a69dbf321d02859031a874c24f625924d2cfedb5cc7bbba",
+      "nodes": 23,
+      "edges": 29,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_25_DARKSTRAND.xlsx",
+      "sha256": "bc1049293eaa50395a2747704e9ddce39cb5caea070b5bd9798259fd7c58f3dd",
+      "nodes": 28,
+      "edges": 31,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_26_DIGEX.xlsx",
+      "sha256": "454df1f6485e847e3e09ebf98847f11426660ce13d212ac5f8d83f7af5d0de62",
+      "nodes": 31,
+      "edges": 35,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_27_DT17.xlsx",
+      "sha256": "9cf46750d5d80de7bd0eba6fd9141f005672abb9bee4c2f91bed91f5b6babc38",
+      "nodes": 14,
+      "edges": 23,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_28_ELIBACKBONE.xlsx",
+      "sha256": "9ad334517d75ff0d265f0a7222f2e605091af5b56f67c9ba50933dccdbecb7d4",
+      "nodes": 20,
+      "edges": 30,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_29_EON.xlsx",
+      "sha256": "caf8cfbae3ead9ff2c4680fc48956ce44a0de6ff5ed763cb3a2e69d6b07cf68e",
+      "nodes": 19,
+      "edges": 37,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_30_EPOCH.xlsx",
+      "sha256": "28ba5a70c9076ddc11f05d29ed7ccd3a3ed4eea9027e33c391eaccedafde0570",
+      "nodes": 6,
+      "edges": 7,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_31_ERNET.xlsx",
+      "sha256": "5a0b7ef832eb3863758ffd18b33aa7f01cbeed9eff62e4c33a7c04b81bc00990",
+      "nodes": 16,
+      "edges": 18,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_32_FUNET.xlsx",
+      "sha256": "58ed3b55089ed93aaec5fc1a323f1ed8e1bb63be7ae108ce984e076f6ed251d9",
+      "nodes": 24,
+      "edges": 27,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_33_GAMBIA.xlsx",
+      "sha256": "bd1004be907de29b3a1f94274c301b5c96631a47cac9bfac2c5353cf77246263",
+      "nodes": 12,
+      "edges": 12,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_34_GBLNET.xlsx",
+      "sha256": "4ecc4e86287e83110856e814e20df326fa278327b7bd77cb83c110e3881509bf",
+      "nodes": 8,
+      "edges": 7,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_35_GEANT.xlsx",
+      "sha256": "88ec7ce90923c5c8e3702a95f57971e6a884982d6350c9d5bb9d2498abe59f7a",
+      "nodes": 22,
+      "edges": 36,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_36_GEANT2.xlsx",
+      "sha256": "3c6e66b73b9c3e3fc8231cb82ffc70e9316cf7c9f722ceec158600bb826fed3e",
+      "nodes": 35,
+      "edges": 56,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_37_GERMANY50.xlsx",
+      "sha256": "a06c38d404e4bbb672a5cbf14aee6b89bae44c25a0aec9ce95ba93842b8a9462",
+      "nodes": 50,
+      "edges": 88,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_38_GETNET.xlsx",
+      "sha256": "dce9aa5aacd61c6b5eeb4c4a4a7b142b11164a360ad2f66328c361c2605e8347",
+      "nodes": 7,
+      "edges": 8,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_39_GRNET.xlsx",
+      "sha256": "e071c8b4de2962c72dcc8039f920b810a790600d862a5ad325473e52d0c5103a",
+      "nodes": 34,
+      "edges": 39,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_40_GTSCZECHREPUBLIC.xlsx",
+      "sha256": "8364a5dbecf2a1b81443e8cb47aa4022819a447ee0379628551c429cd1d48575",
+      "nodes": 26,
+      "edges": 25,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_41_GTSPOLAND.xlsx",
+      "sha256": "6b300d26c9761454d75b111c7c5d10037cccde4900af50c9c3c065da42a02beb",
+      "nodes": 26,
+      "edges": 28,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_42_HIBERNIACANADA.xlsx",
+      "sha256": "1093e2e2bee056ce0326bf7d75bb19ae25b201fc846d19adfd0870c07e679da2",
+      "nodes": 10,
+      "edges": 10,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_43_HIBERNIAGLOBAL.xlsx",
+      "sha256": "c692ef4d633d83290269a91937bcff0c210a76e6845e070f1614e2bba7c075ae",
+      "nodes": 53,
+      "edges": 76,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_44_HIBERNIAIRELAND.xlsx",
+      "sha256": "6da97d33ccb836d0eeb6159e7710f8f0f3d2048e88492e77cb4e9ac76dc58cc9",
+      "nodes": 6,
+      "edges": 6,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_45_HIBERNIANIRELAND.xlsx",
+      "sha256": "c8e800bf8c3bd868ab769ef3fe2225e2ea99944aca56395769f5b99d02e9a400",
+      "nodes": 15,
+      "edges": 16,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_46_HIBERNIAUK.xlsx",
+      "sha256": "2973616364b363e7693de74524297735f1ece22b2c4ef4c384d053ac4b5e8b94",
+      "nodes": 13,
+      "edges": 13,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_47_HIBERNIAUS.xlsx",
+      "sha256": "800bd6e33d970c0559dec074807dcca2f9036cc7f9b10b4d7c4077196594be39",
+      "nodes": 20,
+      "edges": 27,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_48_HOSTWAYINTERNATIONAL.xlsx",
+      "sha256": "4b97ae4710848fa93de190ab76c88de3f9521cf1252ab8b6c3d6c8f0c2783599",
+      "nodes": 16,
+      "edges": 21,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_49_IBM.xlsx",
+      "sha256": "74e5a285d339ac399ddbc8a711ee0c0c90b95ef458c654ae8ebfbf9444f2f294",
+      "nodes": 18,
+      "edges": 24,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_50_INTEGRA.xlsx",
+      "sha256": "7d67cab465a84b6311a7654ba187dc6c0748dc4d942c53ba221a482f2bc3e331",
+      "nodes": 27,
+      "edges": 36,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_51_IRIS.xlsx",
+      "sha256": "00135bd72bd48457ee4d677fc97fd5d8033da95d3183e97f33329222f1996533",
+      "nodes": 50,
+      "edges": 64,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_52_ISTAR.xlsx",
+      "sha256": "60fb3bbcd10bc459a089471f9e2cc32caa65e74c9fa3b3d94c2f688247d04b01",
+      "nodes": 19,
+      "edges": 19,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_53_ITALY.xlsx",
+      "sha256": "c62dc2071b4c912a559db4ab281a039089a049ce93854b8089e1c461bfa7a07b",
+      "nodes": 21,
+      "edges": 35,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_54_JANOSUS.xlsx",
+      "sha256": "d4d3894ac2258a19b84c880da5cc9112bab375922a9654d0e23a2f3c99087f00",
+      "nodes": 26,
+      "edges": 42,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_55_JGN2PLUS.xlsx",
+      "sha256": "f3fa2158f3495cb3e48edc00d3a4ae4ab23c8e09df953f2043a693c7e3410203",
+      "nodes": 11,
+      "edges": 10,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_56_JPN12.xlsx",
+      "sha256": "d3b24b01ff40d84e4c645296e0984f6cd89a9f2ab9352a09c2a5023ba0924b7e",
+      "nodes": 12,
+      "edges": 17,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_57_JPN25.xlsx",
+      "sha256": "e36a5c408aaf33def69107b820bf0e4124217005504d9737dedf3a5d70f468b9",
+      "nodes": 25,
+      "edges": 43,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_58_JPN48.xlsx",
+      "sha256": "169f0ccb765ab25875818559ab391be9b42b9f0895e5c45dbc71f62e0071bbe9",
+      "nodes": 48,
+      "edges": 82,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_59_KAREN.xlsx",
+      "sha256": "8f81a68144bd04f0e60fd2b83dc5167dda0c1260700dbb03cc86de99f6715954",
+      "nodes": 22,
+      "edges": 25,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_60_LAMBDARAIL.xlsx",
+      "sha256": "394e9db29b6a22bb9f22300e19bb2cc0b412ab9c5161e9a5e2bfbc5d47faefc5",
+      "nodes": 19,
+      "edges": 23,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_61_LAYER42.xlsx",
+      "sha256": "71c878238a5eb079eb8142145e8e40fe2884b6cd227dc58c7abd36d32a1ba01d",
+      "nodes": 6,
+      "edges": 7,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_62_LONI.xlsx",
+      "sha256": "b3eb4c409c1f19bfb8fd01cd06c368326babb06706667a1e36ef2c97c4887812",
+      "nodes": 32,
+      "edges": 37,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_63_MARWAN.xlsx",
+      "sha256": "3fee2850a9df24ac79b857d6ca4666a4cdbdc9720b73008c614796847e83ced1",
+      "nodes": 6,
+      "edges": 6,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_64_MEMOREX.xlsx",
+      "sha256": "b7b526acc1ceebd9ca2160c0b75b1e5b517d1df50d3fcb356c86c073c373c436",
+      "nodes": 19,
+      "edges": 24,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_65_METRONA.xlsx",
+      "sha256": "f20764b39a57b3853b3e112fb0481e8fe50093ebb03cf027caed469b87fb3f80",
+      "nodes": 33,
+      "edges": 41,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_66_MZIMA.xlsx",
+      "sha256": "264ce9fcf16472e664a309429d0ab9dec6c99f86e0b8835e965788a6ad1ee790",
+      "nodes": 14,
+      "edges": 18,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_67_NETRAIL.xlsx",
+      "sha256": "cd62945f4edf25d7ec68c121526b05469984836ffdbb1643d667ed58b1d7c364",
+      "nodes": 7,
+      "edges": 10,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_68_NETWORKUSA.xlsx",
+      "sha256": "c3f770c29f26729ad657d0e4aa3dc9df94f5f2de95a7c559ef4b76cbba379ad8",
+      "nodes": 35,
+      "edges": 39,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_69_NEWNET.xlsx",
+      "sha256": "1d9becc324a49b7e2b0f5e727ad5dd446d01aa4d70dd2f5ac64bba2051229c7e",
+      "nodes": 26,
+      "edges": 31,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_70_NEXTGEN.xlsx",
+      "sha256": "f238ae59cad52321ea8ccf56e5f1bd6690e9e6341994f2336dc392eab93758da",
+      "nodes": 16,
+      "edges": 16,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_71_NOBELEU.xlsx",
+      "sha256": "58de4be59e095415c723b22c18d2c7d38caaf3401861bd20653daec05ea4b79a",
+      "nodes": 28,
+      "edges": 41,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_72_NOBELGERMANY.xlsx",
+      "sha256": "5f35880996dcfd712b23e234d7b9808228aca42e20732d4f1bec8c1e1fd2e0ff",
+      "nodes": 17,
+      "edges": 26,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_73_NOBELUS.xlsx",
+      "sha256": "5c83ff728a51327931cc125bc3f45a2fe2dfea4f2176d823abc23bf3b6ab2ab7",
+      "nodes": 14,
+      "edges": 21,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_74_NOEL.xlsx",
+      "sha256": "07236362c5fd028af951caac6fa5ba3c2f9e5500455049b0111015b529e906ba",
+      "nodes": 19,
+      "edges": 25,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_75_NSFNET13.xlsx",
+      "sha256": "aad4206f0c20bb6454584a8df3d7da9a4bc9c07ceaf53124fa977793660a1fc3",
+      "nodes": 13,
+      "edges": 15,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_76_OPTUNETSWEDEN.xlsx",
+      "sha256": "fe207dd9fde7b238eb84c69b52a825608cdc9f6b74848547285ec14a8a47193b",
+      "nodes": 25,
+      "edges": 29,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_77_OXFORD.xlsx",
+      "sha256": "52891dc031fa2c9b60eeca4f12fd191c35a74dc03168090c797367b910cdcf73",
+      "nodes": 19,
+      "edges": 24,
+      "removed_zero_self_loops": 1
+    },
+    {
+      "file": "TOP_78_PACKETEXCHANGE.xlsx",
+      "sha256": "7b278859a82572af5097020105c5a4725105d885a46649a9aa1269231e173937",
+      "nodes": 21,
+      "edges": 27,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_79_PALMETTO.xlsx",
+      "sha256": "32cd5358a85bdfc9644cc505f5c1e9c53c85974c97388768b2696e668a194821",
+      "nodes": 45,
+      "edges": 64,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_80_PIONIER.xlsx",
+      "sha256": "26237324489d2d674051fb0db88bf07ea48d93bc6dd1a3305e5bcf1825502eac",
+      "nodes": 21,
+      "edges": 26,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_81_PIONIERL3.xlsx",
+      "sha256": "e146190d503f6488234732855f3ceec76f10c40eb05e60d3d7c2bfd20d1bdc42",
+      "nodes": 27,
+      "edges": 32,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_82_POLSKA.xlsx",
+      "sha256": "f4c21322c55ee15a0fb142dffdb7df427b4ed18e3fe821ecf2321f869fa6867a",
+      "nodes": 12,
+      "edges": 18,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_83_PORTUGAL.xlsx",
+      "sha256": "2c40d6794a40a1d6fb1872f8c61a8a5d1c28d91ae239630c8a7974d185799cab",
+      "nodes": 26,
+      "edges": 36,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_84_PSINET.xlsx",
+      "sha256": "afb68805a997ab4113fa8081085071c485a6376e70bab8c56fafe91382496fd6",
+      "nodes": 24,
+      "edges": 25,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_85_RAILTELINDIA.xlsx",
+      "sha256": "41c175032d578dcab572f87b5e0424791766f987d196ea29d68ec495637c9b5e",
+      "nodes": 19,
+      "edges": 28,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_86_REDCLARA.xlsx",
+      "sha256": "197609416ed9c4662e4dad2c7dd0f1a68cce15b6ccdd32ac375f70b7e05073df",
+      "nodes": 14,
+      "edges": 18,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_87_REDIRIS.xlsx",
+      "sha256": "ef93a71e5d0bc36bb8da35afe9f43b74d5f0b28b68b9a14d5c31f4ed48ece776",
+      "nodes": 18,
+      "edges": 30,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_88_RENATER.xlsx",
+      "sha256": "457795b7e0acd661218dc4ab10435467bd5ab9496b59ee2c64394c473dec2e45",
+      "nodes": 27,
+      "edges": 35,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_89_RENATER1999.xlsx",
+      "sha256": "7f248ba560ecf6da8fb0ebead537797e58fe2d25f322a16d8d8de99bcac9710b",
+      "nodes": 24,
+      "edges": 23,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_90_RENATER2001.xlsx",
+      "sha256": "6bedd1d924316f1835a87cb2557cb40dd6bcdc04ba983c7421e772926d5dc184",
+      "nodes": 24,
+      "edges": 27,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_91_RENATER2004.xlsx",
+      "sha256": "f8e76312a7ab733d7d0377ffcbdb5af42b3e2fa9d77e4aa786375b56131e96db",
+      "nodes": 24,
+      "edges": 29,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_92_RENATER2006.xlsx",
+      "sha256": "53a3c5ee6b855849d285938af3b4c9ea8aed168412a7dddee304af58c862f494",
+      "nodes": 26,
+      "edges": 34,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_93_RENATER2008.xlsx",
+      "sha256": "847dadfc7b953a282cb57f4b2679a1beb0a372af24cd0b4518d4368ac9db3469",
+      "nodes": 26,
+      "edges": 34,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_94_RENATER2010.xlsx",
+      "sha256": "87afcea1f536de38cb3fd9224689f1f8f4a4306843bd7bab78bbe54919c4d963",
+      "nodes": 37,
+      "edges": 48,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_95_RNPBRAZIL.xlsx",
+      "sha256": "2b39514be45d71ba34351e15e19917ff3a08b5e15c0389a3a910a346baa9698d",
+      "nodes": 10,
+      "edges": 12,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_96_SAGO.xlsx",
+      "sha256": "32cf3adf0f0d71fbc21c4830b89121cacfc6bd4c9c1fc8f7e605c37349d9af76",
+      "nodes": 18,
+      "edges": 17,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_97_SANET.xlsx",
+      "sha256": "84048a0c08f5005a5a20bb637ad127f9770de6e0ab49ecc3f2ec54e7381244aa",
+      "nodes": 46,
+      "edges": 55,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_98_SANREN.xlsx",
+      "sha256": "041545bd37dc9e3fb81f0c4723c579cfe1ca54fa9bf912668b9df9c4d3008965",
+      "nodes": 7,
+      "edges": 7,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_99_SAVVIS.xlsx",
+      "sha256": "e4b4c9c103e16a70d4264723ed60362b7637b5a940ae9da5bcc600930feafc09",
+      "nodes": 19,
+      "edges": 20,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_100_SPIRALIGHT.xlsx",
+      "sha256": "5ac66c0f8d0bd350cfbe2a35f9c4f0e7eff2c89fe40f16c501a93502ef3469f9",
+      "nodes": 15,
+      "edges": 16,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_101_TATANID.xlsx",
+      "sha256": "1a9948bb9351811273e6fe1603874dcf2b5914ed60c7c00088c081ad143fa6ca",
+      "nodes": 142,
+      "edges": 180,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_102_TELECOMSERBIA.xlsx",
+      "sha256": "291238edc9620592e2aacc4db31de0cd1f2ad080a58560f88e8b57ef459ccea8",
+      "nodes": 6,
+      "edges": 6,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_103_UNIC.xlsx",
+      "sha256": "999eb99a2abb74c33c83a988d05c5928f225c2683ee529c6e311c80d1fcdf7d2",
+      "nodes": 15,
+      "edges": 17,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_104_USA100.xlsx",
+      "sha256": "b44536271418fe98deeb349eb18d1328ce6d445ebf229748b0ea3635a9dcb71c",
+      "nodes": 100,
+      "edges": 171,
+      "removed_zero_self_loops": 0
+    },
+    {
+      "file": "TOP_105_VIA.xlsx",
+      "sha256": "f51f86b91a36c73c8a85ce8d6ee5b3f5509f096323be0ba2b11533698104d46d",
+      "nodes": 9,
+      "edges": 12,
+      "removed_zero_self_loops": 0
+    }
+  ],
+  "network_rows": 840,
+  "unique_exact_hops": 8501,
+  "network_epsilon_target_excluding_authentication": 1e-08,
+  "hop_cap": 375625,
+  "link_block_epsilon": 2.6622296173044927e-14,
+  "python": "3.12.12",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "workers": 2,
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "qosst-skr": "0.10.0",
+    "openpyxl": "3.1.5"
+  },
+  "parent_commit": "9f680dff2c0ac629d1910383e2b206fd48314525",
+  "source_sha256": {
+    "research/finite-key/block_models.py": "dc6e9738a4fd3113eb38393ef17d413498762822beae8dc62b90dfe75ec06688",
+    "research/finite-key/run_workflow.py": "e06594c2fb1d66128758b4e4e7db54046d3966cb7394da745a60e8268615c35f",
+    "research/finite-key/workflow_config.json": "74ccad22caa8b416f1d9db615763dfe2f54041dd250ec387fd61980e7fcdc9e3",
+    "Networks/topo_loader.py": "4a3d6c22d2a8b899eb62b6e843e493cf335f90bd392de57f95661d0e86ca99c1",
+    "Networks/topo_direct.py": "cae5f47586905e9e857b5f8c357f74f984ca8e338503e2491a3742e396a7e7ca"
+  },
+  "output_sha256": {
+    "links.csv": "43179970712f98bd3e364414470c89d9384ed6b91acac7b0b33a07dcd41f6331",
+    "exact_hop_rates.csv": "0b464799922374e30964ad37a9c6d195895719a9e5c22b15043fc641b309fd03",
+    "network_curves.csv": "615e73bb122f67e8dbdcacaa2d574bdd0c714d6349e4014622479dacbff0094c",
+    "networks.csv": "9acb537af9e49cf2d92b1edd7211d2aa776a7e43adbb0a32897abd769620939e",
+    "sensitivity.csv": "86039da1980b405215a2e63192f3cdef2d4abcc37cb6eb61f13f634582d5f8ef"
+  }
+}

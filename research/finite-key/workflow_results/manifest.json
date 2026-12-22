@@ -1,0 +1,24 @@
+{
+  "raw_outputs_not_committed": [
+    "exact_hop_rates.csv",
+    "network_curves.csv with diagnostics"
+  ],
+  "note": "raw_manifest hashes full run; network_curves.csv here is a compact projection",
+  "analysis_source_sha256": "26f1b844948671bce86c23aa6e549c5a4e72884f4aacd6ec610d305f1e44291a",
+  "output_sha256": {
+    "analytic_decoy.csv": "469f12f6f49425ec18202c1c4c9604aa1927f1d34e7da0e35546190d91b353aa",
+    "finite_key_rates.svg": "2ec1b1e09f28f94699375b402e105890445267bad786175c8047699fd2a760f9",
+    "grid_sensitivity.csv": "6905b1b068b300a2bb7a62a63aefcfe2c3437f1b913f320d695f15c64ce04f8d",
+    "links.csv": "43179970712f98bd3e364414470c89d9384ed6b91acac7b0b33a07dcd41f6331",
+    "network_coverage.svg": "8447527fa9cf1e6ff6c48e926a2379e5c8a03cada0b56ef96160a84dd2d83b65",
+    "network_curves.csv": "4122743ea5f2bc62d2f6b8890e12d3ff12be29dab6e939fc0d40ba4503a5c2f9",
+    "network_summary.csv": "11309895675a37537898a285149389cdee6c0e8aa4aec2022b1ab59357d4cb7e",
+    "networks.csv": "9acb537af9e49cf2d92b1edd7211d2aa776a7e43adbb0a32897abd769620939e",
+    "pe_corner.csv": "838978230f5b4ee9fc7d24262d268470bfb3ce9890791b6c027b8a9780871310",
+    "raw_manifest.json": "361ded95012280553c90b07f48269eaf32013610f33e7cdc300353459788edf6",
+    "regression_coverage.csv": "4715b54b80546912682c4c3a4343ed0dce47648445165202f3f726a8b4b148c7",
+    "sensitivity.csv": "86039da1980b405215a2e63192f3cdef2d4abcc37cb6eb61f13f634582d5f8ef",
+    "summary.json": "21b51b4a96aef17ecc80905a6b88b2c3c46306aa2a67a65462ae157b5015f04d",
+    "validation_manifest.json": "22688ebed51ccef94d1cc07af75f97e2ca255ff577b769a3092b7f1f4f985864"
+  }
+}

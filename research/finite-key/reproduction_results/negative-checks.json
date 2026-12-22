@@ -1,0 +1,104 @@
+[
+  {
+    "case": "nonpositive_workers",
+    "argv": [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "/Users/qasimbedford/Documents/UCL/QKD Project/QKD-Simulations.worktrees/qkd-finite-key/research/finite-key/run_reproduction.py",
+      "/tmp/qkd-task6-20261222/source",
+      "/tmp/qkd-task6-20261222/topologies",
+      "/tmp/qkd-task6-20261222/author-reference",
+      "/tmp/qkd-task6-20261222/must-not-exist-workers",
+      "--workers",
+      "0"
+    ],
+    "exit_code": 2,
+    "expected_error": "workers must be positive",
+    "passed": true
+  },
+  {
+    "case": "missing_inputs",
+    "argv": [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "/Users/qasimbedford/Documents/UCL/QKD Project/QKD-Simulations.worktrees/qkd-finite-key/research/finite-key/run_reproduction.py",
+      "/tmp/qkd-task6-20261222/source",
+      "/tmp/qkd-task6-20261222/absent-topologies",
+      "/tmp/qkd-task6-20261222/author-reference",
+      "/tmp/qkd-task6-20261222/must-not-exist-inputs"
+    ],
+    "exit_code": 2,
+    "expected_error": "input workbook collection differs",
+    "passed": true
+  },
+  {
+    "case": "incomplete_pipeline",
+    "argv": [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "/Users/qasimbedford/Documents/UCL/QKD Project/QKD-Simulations.worktrees/qkd-finite-key/research/finite-key/verify_reproduction.py",
+      "/tmp/qkd-task6-20261222/source",
+      "/tmp/qkd-task6-20261222/run",
+      "/tmp/qkd-task6-20261222/must-not-exist-evidence"
+    ],
+    "exit_code": 1,
+    "expected_error": "pipeline did not complete",
+    "passed": true
+  },
+  {
+    "case": "changed_workbook",
+    "argv": [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "/Users/qasimbedford/Documents/UCL/QKD Project/QKD-Simulations.worktrees/qkd-finite-key/research/finite-key/run_reproduction.py",
+      "/tmp/qkd-task6-20261222/source",
+      "/tmp/qkd-task6-20261222/altered-inputs",
+      "/tmp/qkd-task6-20261222/author-reference",
+      "/tmp/qkd-task6-20261222/must-not-exist-changed"
+    ],
+    "exit_code": 2,
+    "expected_error": "input hash mismatch",
+    "passed": true
+  },
+  {
+    "case": "dirty_scientific_checkout",
+    "argv": [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "/Users/qasimbedford/Documents/UCL/QKD Project/QKD-Simulations.worktrees/qkd-finite-key/research/finite-key/run_reproduction.py",
+      "/Users/qasimbedford/Documents/UCL/QKD Project/QKD-Simulations.worktrees/qkd-finite-key",
+      "/tmp/qkd-task6-20261222/topologies",
+      "/tmp/qkd-task6-20261222/author-reference",
+      "/tmp/qkd-task6-20261222/must-not-exist-dirty"
+    ],
+    "exit_code": 2,
+    "expected_error": "scientific checkout must be clean",
+    "passed": true
+  },
+  {
+    "case": "gzip_metadata_exclusion_preserves_zero_bit_payload_difference",
+    "passed": true,
+    "container_hashes_differ": true,
+    "same_payload_hash": true,
+    "changed_zero_payload_hash_differs": true,
+    "implementation_exercised": "verify_reproduction.file_hash"
+  },
+  {
+    "case": "deleted_tight_zero_key_row_is_rejected",
+    "argv": [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "/Users/qasimbedford/Documents/UCL/QKD Project/QKD-Simulations.worktrees/qkd-finite-key/research/finite-key/verify_reproduction.py",
+      "/tmp/qkd-task6-20261222/source",
+      "/tmp/qkd-task6-20261222/zero-row-deletion-probe",
+      "/tmp/qkd-task6-20261222/zero-row-deletion-evidence"
+    ],
+    "exit_code": 1,
+    "removed_case": {
+      "protocol": "BB84",
+      "N": "100000000",
+      "distance_km": "100.0",
+      "method": "tight",
+      "key_bits": "0"
+    },
+    "mismatches": [
+      "task4/links.csv"
+    ],
+    "passed": true,
+    "method": "Mirror untouched outputs with symlinks; replace only the copied link table with one zero row removed. Original output is unchanged."
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "task": "7: conclusions and manuscript only",
+  "numerical_source_commit": "0dc17fcf7d83b3c5727ef3511478d3a10a1bc012",
+  "evidence_commit": "b647a8dd83e7387d92e3c88ddae18d934f29e2da",
+  "new_scientific_runs": false,
+  "environment": {
+    "assets_python": "/tmp/qkd-task6-20261222/venv/bin/python",
+    "review_python": "/tmp/qkd-resume-venv/bin/python",
+    "tectonic": "/tmp/qkd-task7/tectonic",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "SOURCE_DATE_EPOCH": "1797938516"
+  },
+  "commands": [
+    [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "research/paper/build_assets.py",
+      "research/paper/assets"
+    ],
+    [
+      "/tmp/qkd-task6-20261222/venv/bin/python",
+      "research/paper/build_assets.py",
+      "/tmp/qkd-task7/assets-repeat"
+    ],
+    [
+      "/tmp/qkd-task7/tectonic",
+      "--only-cached",
+      "--keep-logs",
+      "--keep-intermediates",
+      "--outdir",
+      "/tmp/qkd-task7/build-reviewed",
+      "research/paper/manuscript.tex"
+    ],
+    [
+      "/tmp/qkd-task7/tectonic",
+      "--only-cached",
+      "--keep-logs",
+      "--keep-intermediates",
+      "--outdir",
+      "/tmp/qkd-task7/build-reviewed",
+      "research/paper/supplement.tex"
+    ]
+  ],
+  "all_listed_commands_exit_code": 0,
+  "typesetting_seconds": "Not separately instrumented; no build-performance claim. Scientific runtime belongs to Task 6.",
+  "repeated_unchanged_main_pdf_byte_identical": true,
+  "visual_review": {
+    "reviewer": "assistant self-review, not independent human review",
+    "method": "All main/supplement pages checked in rendered contact sheets; full-size checks of title/text, parameter table, network/cost figures, sensitivity plot, references and supplement tables/version identifiers.",
+    "result": "No clipping or unreadable overlaps identified; underfull justification warnings remain reported."
+  },
+  "failed_attempts": [
+    "Missing local LaTeX engine: downloaded checksum-verified official Tectonic 0.17.0 temporary binary.",
+    "Initial parameter inspection used absent historical expected_bits_per_use column; corrected to nominal_bits_per_use.",
+    "Initial asset build failed at Colorbar.set_ticks positional labels; fixed to labels keyword and regenerated in a fresh directory.",
+    "Initial supplement overfull lines / nearly empty last page failed layout gates; wording/commit presentation corrected without changing science.",
+    "Additional related-work reference and full author lists pushed main draft to nine pages; concise prose and standard et-al reference formatting restored eight pages.",
+    "Final Git whitespace check found four trailing-space lines in copied TeX logs; retained copies normalised with raw and retained hashes recorded."
+  ],
+  "pdf_sha256": {
+    "manuscript": "e071636d08834f0cb679ccfe534548e02051acb7021398493d023017a968d4ca",
+    "supplement": "cb582a5719bbbe7dc07032da76391b6ad1048a15bec577bf82dd3060491ffc80"
+  },
+  "retained_log_normalisation": {
+    "rule": "Trailing line whitespace only, for Git hygiene; validation.log_sha256 refers to raw build logs. Token sequence and warnings unchanged.",
+    "files": {
+      "manuscript.log": {
+        "raw_sha256": "531341688beafe7a568e2e982094e14fbbca9b5991085204ede5975a9d8e881e",
+        "retained_sha256": "fdaa865246b11e0931753c5f6de9280676cc8bb4931f2b905145abf842a5d4e3"
+      },
+      "supplement.log": {
+        "raw_sha256": "08ee084cd2f9cb8d1f149836660847d042f0eb6b31358917fab1f186a41a47f1",
+        "retained_sha256": "0b0de7b96e433f80b183c4bd23439702d413373ea02eec5917aca4c547cdee9b"
+      }
+    }
+  },
+  "plot_range_check": {
+    "link_rate": {
+      "minimum": 0.0,
+      "maximum": 1.3871123340776998,
+      "display_range": [
+        -1e-08,
+        3
+      ],
+      "all_points_inside": true
+    },
+    "cost_median": {
+      "minimum": 0.35337509623648367,
+      "maximum": 39.51723403285294,
+      "display_range": [
+        0.1,
+        100
+      ],
+      "all_points_inside": true
+    },
+    "sensitivity_percent": {
+      "minimum": -80.86857068774505,
+      "maximum": 14.58413949074815,
+      "display_range": [
+        -100,
+        25
+      ],
+      "all_points_inside": true
+    }
+  },
+  "reviewed_local_markdown_links": 112
+}

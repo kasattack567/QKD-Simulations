@@ -1,0 +1,485 @@
+{
+  "schema": 1,
+  "purpose": "Task3 source review and targeted assumption sensitivity; no parameter selection or topology ranking",
+  "baseline_config": "workflow_config.json",
+  "fixed_emitted_states": 10000000000,
+  "distances_km": [
+    25.0,
+    75.0
+  ],
+  "total_failure_target": 1e-10,
+  "effective_dv_acceptance_window_ns": 1.0,
+  "cases": [
+    {
+      "id": "baseline",
+      "protocols": [
+        "BB84",
+        "GG02"
+      ],
+      "kind": "reference",
+      "physical": {},
+      "source_ids": [
+        "thesis"
+      ],
+      "rationale": "Unchanged nominal baseline"
+    },
+    {
+      "id": "alpha_0.19",
+      "protocols": [
+        "BB84",
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "alpha_db_per_km": 0.19
+      },
+      "search": {},
+      "source_ids": [
+        "thesis"
+      ],
+      "rationale": "Shared fibre engineering stress; not a confidence interval"
+    },
+    {
+      "id": "alpha_0.23",
+      "protocols": [
+        "BB84",
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "alpha_db_per_km": 0.23
+      },
+      "search": {},
+      "source_ids": [
+        "thesis"
+      ],
+      "rationale": "Shared fibre engineering stress; not a confidence interval"
+    },
+    {
+      "id": "dv_rx_3p5db",
+      "protocols": [
+        "BB84"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "dv_efficiency": 0.4109489047788861
+      },
+      "search": {},
+      "source_ids": [
+        "chen",
+        "clason"
+      ],
+      "rationale": "Higher receiver insertion loss, detector setting held fixed"
+    },
+    {
+      "id": "dv_error_1p8pct",
+      "protocols": [
+        "BB84"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "dv_misalignment": 0.018
+      },
+      "search": {},
+      "source_ids": [
+        "clason"
+      ],
+      "rationale": "Observed-error proxy stress; not isolated misalignment measurement"
+    },
+    {
+      "id": "dv_fec_1p20",
+      "protocols": [
+        "BB84"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "dv_f_ec": 1.2
+      },
+      "search": {},
+      "source_ids": [
+        "dixon",
+        "mueller"
+      ],
+      "rationale": "One-at-a-time model perturbation; not a complete hardware replica"
+    },
+    {
+      "id": "dv_dark_70cps_stress",
+      "protocols": [
+        "BB84"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "dv_dark_per_gate": 7e-08
+      },
+      "search": {},
+      "source_ids": [
+        "thesis"
+      ],
+      "rationale": "Engineering stress only; 70 counts/s is not supported by Clason detector specification"
+    },
+    {
+      "id": "dv_liu_low_dark",
+      "protocols": [
+        "BB84"
+      ],
+      "kind": "coupled",
+      "physical": {
+        "dv_efficiency": 0.5047658755841546,
+        "dv_dark_per_gate": 1e-09
+      },
+      "search": {},
+      "source_ids": [
+        "clason"
+      ],
+      "rationale": "Keep source efficiency/dark-count pairing; common assumed 2 dB receiver and ideal balanced-basis model"
+    },
+    {
+      "id": "dv_kth_high_efficiency",
+      "protocols": [
+        "BB84"
+      ],
+      "kind": "coupled",
+      "physical": {
+        "dv_efficiency": 0.567861610032174,
+        "dv_dark_per_gate": 2e-08
+      },
+      "search": {},
+      "source_ids": [
+        "clason"
+      ],
+      "rationale": "Keep source efficiency/dark-count pairing; common assumed 2 dB receiver and ideal balanced-basis model"
+    },
+    {
+      "id": "dv_kth_low_dark",
+      "protocols": [
+        "BB84"
+      ],
+      "kind": "coupled",
+      "physical": {
+        "dv_efficiency": 0.5110754490289565,
+        "dv_dark_per_gate": 2e-09
+      },
+      "search": {},
+      "source_ids": [
+        "clason"
+      ],
+      "rationale": "Keep source efficiency/dark-count pairing; common assumed 2 dB receiver and ideal balanced-basis model"
+    },
+    {
+      "id": "cv_eta_0.413",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_efficiency": 0.413
+      },
+      "search": {},
+      "source_ids": [
+        "qosst"
+      ],
+      "rationale": "One-at-a-time model perturbation; not a complete hardware replica"
+    },
+    {
+      "id": "cv_eta_0.56",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_efficiency": 0.56
+      },
+      "search": {},
+      "source_ids": [
+        "pi"
+      ],
+      "rationale": "One-at-a-time model perturbation; not a complete hardware replica"
+    },
+    {
+      "id": "cv_eta_0.68",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_efficiency": 0.68
+      },
+      "search": {},
+      "source_ids": [
+        "hajomer"
+      ],
+      "rationale": "One-at-a-time model perturbation; not a complete hardware replica"
+    },
+    {
+      "id": "cv_vel_0.01",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_electronic_noise_snu": 0.01
+      },
+      "search": {},
+      "source_ids": [
+        "fossier"
+      ],
+      "rationale": "One-at-a-time model perturbation; not a complete hardware replica"
+    },
+    {
+      "id": "cv_vel_0.27",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_electronic_noise_snu": 0.27
+      },
+      "search": {},
+      "source_ids": [
+        "zhang2020"
+      ],
+      "rationale": "One-at-a-time model perturbation; not a complete hardware replica"
+    },
+    {
+      "id": "cv_xi_constant_0.002",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_xi_constant": 0.002
+      },
+      "search": {},
+      "source_ids": [
+        "wang",
+        "thesis"
+      ],
+      "rationale": "Engineering envelope around published simulation coefficient; not measured component confidence interval"
+    },
+    {
+      "id": "cv_xi_constant_0.007",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_xi_constant": 0.007
+      },
+      "search": {},
+      "source_ids": [
+        "wang",
+        "thesis"
+      ],
+      "rationale": "Engineering envelope around published simulation coefficient; not measured component confidence interval"
+    },
+    {
+      "id": "cv_xi_receiver_0.0001",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_xi_distance_term": 0.0001
+      },
+      "search": {},
+      "source_ids": [
+        "wang",
+        "thesis"
+      ],
+      "rationale": "Engineering envelope around published simulation coefficient; residual stays untrusted"
+    },
+    {
+      "id": "cv_xi_receiver_0.002",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_xi_distance_term": 0.002
+      },
+      "search": {},
+      "source_ids": [
+        "wang",
+        "thesis"
+      ],
+      "rationale": "Engineering envelope around published simulation coefficient; residual stays untrusted"
+    },
+    {
+      "id": "cv_beta_0.9",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_beta": 0.9
+      },
+      "search": {},
+      "source_ids": [
+        "zhang2019",
+        "zhang2020"
+      ],
+      "rationale": "Controlled information-efficiency change with fixed success; not a joint device operating point"
+    },
+    {
+      "id": "cv_beta_0.96",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {
+        "cv_beta": 0.96
+      },
+      "search": {},
+      "source_ids": [
+        "zhang2019",
+        "zhang2020"
+      ],
+      "rationale": "Controlled information-efficiency change with fixed success; not a joint device operating point"
+    },
+    {
+      "id": "success_0.5",
+      "protocols": [
+        "BB84",
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {},
+      "search": {
+        "success_probability": 0.5
+      },
+      "source_ids": [
+        "task2"
+      ],
+      "rationale": "Assumed nominal processing yield, not measured block acceptance"
+    },
+    {
+      "id": "success_0.99",
+      "protocols": [
+        "BB84",
+        "GG02"
+      ],
+      "kind": "controlled",
+      "physical": {},
+      "search": {
+        "success_probability": 0.99
+      },
+      "source_ids": [
+        "task2"
+      ],
+      "rationale": "Assumed nominal processing yield, not measured block acceptance"
+    },
+    {
+      "id": "cv_decoder_0.9091",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "coupled",
+      "physical": {
+        "cv_beta": 0.9091
+      },
+      "search": {
+        "success_probability": 1.0
+      },
+      "source_ids": [
+        "hajomer"
+      ],
+      "rationale": "Transfer only reported beta/FER pair; remaining receiver/channel baseline held fixed; no source-system reproduction"
+    },
+    {
+      "id": "cv_decoder_0.925",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "coupled",
+      "physical": {
+        "cv_beta": 0.925
+      },
+      "search": {
+        "success_probability": 0.41
+      },
+      "source_ids": [
+        "hajomer"
+      ],
+      "rationale": "Transfer only reported beta/FER pair; remaining receiver/channel baseline held fixed; no source-system reproduction"
+    },
+    {
+      "id": "cv_decoder_0.931",
+      "protocols": [
+        "GG02"
+      ],
+      "kind": "coupled",
+      "physical": {
+        "cv_beta": 0.931
+      },
+      "search": {
+        "success_probability": 0.2
+      },
+      "source_ids": [
+        "hajomer"
+      ],
+      "rationale": "Transfer only reported beta/FER pair; remaining receiver/channel baseline held fixed; no source-system reproduction"
+    }
+  ],
+  "clock_acquisition_seconds": 10,
+  "clock_cases": [
+    {
+      "id": "matched_reference",
+      "clocks_hz": {
+        "BB84": 1000000000,
+        "GG02": 1000000000
+      }
+    },
+    {
+      "id": "asymmetric_reference",
+      "clocks_hz": {
+        "BB84": 1000000000,
+        "GG02": 100000000
+      }
+    },
+    {
+      "id": "source_clock_component_check",
+      "clocks_hz": {
+        "BB84": 50000000,
+        "GG02": 100000000
+      }
+    }
+  ],
+  "optimization_policy": "retain existing deterministic grids; reoptimise within each fixed grid, not across parameter scenarios",
+  "interpretation": "nominal mean-data link predictions; no CI; independent perturbations are controlled scenarios, not joint hardware claims",
+  "noise_envelope_check": {
+    "source_id": "wang",
+    "locator": "PDF p9 Table2; Eq12",
+    "distances_km": [
+      0,
+      20,
+      50,
+      80,
+      100
+    ],
+    "reported_mean_snu": [
+      0.00517,
+      0.01337,
+      0.01582,
+      0.07212,
+      0.09791
+    ],
+    "reported_sd_snu": [
+      0.00233,
+      0.0042,
+      0.00972,
+      0.02419,
+      0.02916
+    ],
+    "source_eta": 0.6,
+    "source_alpha_db_per_km": 0.2,
+    "constant_range_snu": [
+      0.002,
+      0.007
+    ],
+    "receiver_numerator_range_snu": [
+      0.0001,
+      0.002
+    ],
+    "interpretation": "Coverage of five reported means by an engineering rectangle, not inference of a confidence interval or independent component measurement"
+  }
+}

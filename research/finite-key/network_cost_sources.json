@@ -1,0 +1,52 @@
+{
+  "consulted_utc_date": "2026-12-22",
+  "sources": [
+    {
+      "id": "thesis",
+      "title": "Original MSc thesis",
+      "local_source": "Thesis.pdf",
+      "sha256": "1fcb6128fa2fc4a0e6d803198281844cecacd232ad0c6123d203c6f912d0f88d",
+      "pages_consulted_this_increment": [
+        24,
+        36,
+        37,
+        38,
+        39
+      ],
+      "locators": "Equation 14; Sections 3.8, 4.5, 5.3",
+      "use": "Per-edge service, parallel independent Tx/Rx pairs, relative hardware/site prices, equal-hop placement and limits of monetary trust accounting. No thesis reproduction run."
+    },
+    {
+      "id": "karavias2025",
+      "title": "Comparative Cost Analysis of Prepare and Measure and Entanglement-Based QKD Networks",
+      "url": "https://opendl.ifip-tc6.org/db/conf/ondm2025/ondm2025/1571117952.pdf",
+      "locators": "Section II, equations 1-6",
+      "use": "Methodological precedent for comparing hardware costs at explicit equal targets and relative component prices. Different protocols, topology/trust and switching model; no DV/CV prices or numerical results transferred."
+    },
+    {
+      "id": "topologybench",
+      "title": "TopologyBench real core optical network dataset",
+      "url": "https://topologybench.github.io/",
+      "record_api": "https://zenodo.org/api/records/13921775",
+      "archive_url": "https://zenodo.org/api/records/13921775/files/real_topologies.zip/content",
+      "archive_md5": "bcb92010a9116f575851781436528eb0",
+      "use": "105 real topologies; restored archive and checked all workbook SHA-256 values against the prior run. Website graph counts are not substituted for workbook rows.",
+      "license": "CC-BY-4.0",
+      "record_title": "Topology Bench: Systematic Graph Based Benchmarking for Optical Networks"
+    },
+    {
+      "id": "pending_cost_resolution",
+      "title": "Pending asymptotic cost-resolution study, PR 9",
+      "url": "https://github.com/kasattack567/QKD-Simulations/pull/9",
+      "commit": "d4c34ed068b6ba487bca1b1361ea3c0b157fc30c",
+      "use": "No tested equal-price winner flips but quantitative break-even tails are not converged. Motivates direct finite-block capacity evaluation; not evidence of finite-key cost accuracy."
+    },
+    {
+      "id": "pending_all_topologies",
+      "title": "Pending asymptotic all-105 comparison, PR 7",
+      "url": "https://github.com/kasattack567/QKD-Simulations/pull/7",
+      "commit": "aa841bc3212b1ea9353b612eaef7bd35e79aa632",
+      "use": "Retain its 13 demand points and six site-price assumptions as scenario choices. Do not duplicate its asymptotic implementation or call pending work merged."
+    }
+  ]
+}

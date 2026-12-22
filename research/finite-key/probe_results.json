@@ -1,0 +1,143 @@
+{
+  "purpose": "unoptimised implementation diagnostic, not secure-rate evidence",
+  "config": {
+    "pulse_counts": [
+      100000000,
+      10000000000,
+      1000000000000
+    ],
+    "distances_km": [
+      0,
+      20,
+      50
+    ],
+    "mu": [
+      0.6,
+      0.2,
+      1e-06
+    ],
+    "probability_basis_X": [
+      0.7,
+      0.1,
+      0.05
+    ],
+    "probability_basis_Z": [
+      0.1,
+      0.03,
+      0.02
+    ],
+    "purpose": "unoptimised implementation diagnostic, not secure-rate evidence"
+  },
+  "python": "3.12.12 (main, Oct 31 2025, 23:14:57) [Clang 21.1.4 ]",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "tno.quantum.communication.qkd_key_rate": "2.0.4",
+    "qosst-skr": "0.10.0"
+  },
+  "tno_source_sha256": "7534037e93475f52d150c76184a5151d0d3efd52892a6f47a640bc2bb78f488a",
+  "probe_sha256": "3054aba8cb39df30b70826c29f369262ed5ba6281ee48267036b290e09cc255c",
+  "config_sha256": "6b2a76c6223725deb19d4870a3ae2002265c5e7f57265b21465f440dec9557e1",
+  "source_constants": {
+    "probability_abort": 2e-50,
+    "epsilon_security": 2e-50,
+    "epsilon_correct": 2e-50,
+    "epsilon_1": 2e-55,
+    "epsilon_2": 2e-55,
+    "epsilon_3": 2e-55,
+    "epsilon": 1e-07,
+    "epsilon_single_photon": 1e-07
+  },
+  "error_count_passed_to_entropy": true,
+  "security_budget_residual": -1e-07,
+  "paper_security_value_2_power_minus_50": 8.881784197001252e-16,
+  "qosst_calculator_modules": [
+    "gaussian_trusted_heterodyne_asymptotic",
+    "gaussian_trusted_homodyne_asymptotic",
+    "gaussian_untrusted_homodyne_asymptotic"
+  ],
+  "cases": [
+    {
+      "N": 100000000,
+      "length_km": 0,
+      "diagnostic_bits_per_pulse": 0.11917382479296364,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 100000000,
+      "length_km": 20,
+      "diagnostic_bits_per_pulse": 0.04067691296220246,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 100000000,
+      "length_km": 50,
+      "diagnostic_bits_per_pulse": 0.008103428601423386,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 10000000000,
+      "length_km": 0,
+      "diagnostic_bits_per_pulse": 0.1268575216545678,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 10000000000,
+      "length_km": 20,
+      "diagnostic_bits_per_pulse": 0.04871953706763358,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 10000000000,
+      "length_km": 50,
+      "diagnostic_bits_per_pulse": 0.011841212320718584,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 1000000000000,
+      "length_km": 0,
+      "diagnostic_bits_per_pulse": 0.12762429500047423,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 1000000000000,
+      "length_km": 20,
+      "diagnostic_bits_per_pulse": 0.04922752456786205,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    },
+    {
+      "N": 1000000000000,
+      "length_km": 50,
+      "diagnostic_bits_per_pulse": 0.012102285657044009,
+      "status": "finite_return",
+      "warnings": [
+        "Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)"
+      ]
+    }
+  ]
+}

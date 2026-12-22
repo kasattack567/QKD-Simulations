@@ -1,0 +1,38 @@
+{
+  "rows": 74,
+  "noise_means_inside_engineering_envelope": 5,
+  "noise_envelope_is_confidence_interval": false,
+  "fixed_N_rows": 62,
+  "clock_rows": 12,
+  "baseline_changed": false,
+  "topologies_rerun": false,
+  "seed": null,
+  "repetitions": 1,
+  "statistical_method": "deterministic controlled scenarios, not an empirical parameter distribution",
+  "zero_to_positive_cases": [
+    {
+      "case": "alpha_0.19",
+      "protocol": "GG02",
+      "distance_km": 75.0
+    },
+    {
+      "case": "cv_eta_0.68",
+      "protocol": "GG02",
+      "distance_km": 75.0
+    },
+    {
+      "case": "cv_xi_receiver_0.0001",
+      "protocol": "GG02",
+      "distance_km": 75.0
+    }
+  ],
+  "scope": "Fixed grids; same-state sensitivity and separate same-time clock scenarios; no robustness or universal ranking claim",
+  "BB84": {
+    "minimum_relative_change": -0.44444444444444453,
+    "maximum_relative_change": 0.22205712612757145
+  },
+  "GG02": {
+    "minimum_relative_change": -0.8086857068774504,
+    "maximum_relative_change": 0.1458413949074815
+  }
+}

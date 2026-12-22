@@ -1,0 +1,176 @@
+{
+  "consulted_date": "2026-12-22",
+  "sources": [
+    {
+      "citation_key": "bedford2026",
+      "url": null,
+      "consulted_date": "2026-12-22",
+      "use": "Original title/authorship, six-topology scope, limitations and writing reference; no thesis rerun",
+      "prior_inspected_pdf_sha256": "1fcb6128fa2fc4a0e6d803198281844cecacd232ad0c6123d203c6f912d0f88d",
+      "prior_locator": "PDF pp. 18\u201320 and references on pp. 49\u201351",
+      "parameter_evidence": "Original baseline, caveats and sensitivity bands; no thesis reproduction undertaken.",
+      "local_source": "Author-supplied Thesis.pdf",
+      "pages_reconsulted": [
+        1,
+        2,
+        3,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "citation_key": "topologybench",
+      "url": "https://opg.optica.org/jocn/abstract.cfm?uri=jocn-17-1-7",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "full_author_field": "Robin Matzner and Akanksha Ahuja and Rasoul Sadeghi and Michael Doherty and Alejandra Beghelli and Seb J. Savory and Polina Bayvel"
+    },
+    {
+      "citation_key": "dataset",
+      "url": "https://zenodo.org/records/13921775",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger."
+    },
+    {
+      "citation_key": "lim",
+      "url": "https://arxiv.org/abs/1311.7129v1",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger."
+    },
+    {
+      "citation_key": "wiesemann",
+      "url": "https://quantum-journal.org/papers/q-2026-03-23-2037/",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "full_author_field": "Jerome Wiesemann and Jan Krause and Devashish Tupkary and Norbert L{\\\"u}tkenhaus and Davide Rusca and Nino Walenta"
+    },
+    {
+      "citation_key": "pirandola",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/184046/1/PhysRevResearch.3.043014.pdf",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger."
+    },
+    {
+      "citation_key": "mount",
+      "url": "https://arxiv.org/abs/2205.10142v2",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger."
+    },
+    {
+      "citation_key": "qosst",
+      "url": "https://arxiv.org/abs/2404.18637",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "e59211449cba77e5759ab21a834edc0171e53cc169ba2eb8438e00687de2a55f",
+      "prior_locator": "PDF Table 1; pp. 10\u201312, 17; Appendix B",
+      "parameter_evidence": "100 MBaud experiment; global efficiencies 0.554/0.413; clock is not sustained distilled throughput.",
+      "full_author_field": "Yoann Pi{\\'e}tri and Matteo Schiavon and Valentina Marulanda Acosta and Baptiste Gouraud and Luis Trigo Vidarte and Philippe Grangier and Amine Rhouni and Eleni Diamanti"
+    },
+    {
+      "citation_key": "wang",
+      "url": "https://ioe.sxu.edu.cn/lab10/papers/10.1364OE.27.013372.pdf",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "bf2f337848871797eb5bc5f6ecfbf8a5b060c4490bc4a986f679c5e52a9593b9",
+      "prior_locator": "PDF pp. 2, 9; Eq. 12; Table 2",
+      "parameter_evidence": "Source settings eta=0.6 and electronic noise=0.1; noise coefficients 0.005/0.0005 are simulation choices compared with measured totals."
+    },
+    {
+      "citation_key": "dixon",
+      "url": "https://inspirehep.net/files/cce3ff13878959b693e0f32c351e8013",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "73ab6f5f9c14506ceedc822a4110287c9342dd5a9b7c74fcd0f269dec85c0569",
+      "prior_locator": "PDF pp. 1, 4, 6",
+      "parameter_evidence": "1 GHz decoy BB84 field transmitter; APD receiver and fEC around 1.15\u20131.20.",
+      "full_author_field": "A. R. Dixon and J. F. Dynes and M. Lucamarini and B. Fr{\\\"o}hlich and A. W. Sharpe and A. Plews and S. Tam and Z. L. Yuan and Y. Tanizawa and H. Sato and S. Kawamura and M. Fujiwara and M. Sasaki and A. J. Shields"
+    },
+    {
+      "citation_key": "clason",
+      "url": "https://arxiv.org/abs/2606.06107v1",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "8316f624766d19d57996eea3329e6c9c7271a6179dabbf4d96c2a821d3ab1ae4",
+      "prior_locator": "PDF pp. 2, 8\u20139",
+      "parameter_evidence": "Reported detector pairs and observed QBER; 50 MHz three-state implementation.",
+      "full_author_field": "Martin Clason and Joakim Argillander and Didrik Bergstr{\\\"o}m and Daniel Spegel-Lexne and Giulio Foletto and Ashraf El Hassan and Mohamed Bourennane and Onur G{\\\"u}nl{\\\"u} and Katia Gallo and Rui Lin and Guilherme B. Xavier"
+    },
+    {
+      "citation_key": "duplinskiy",
+      "url": "https://arxiv.org/abs/1709.06655",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "13993a12214b56d3d4c95d9f6fc4e7a653e7d77e1dc2bc28d6a8d9bff188b0bf",
+      "prior_locator": "PDF pp. 1, 3, 9\u201311",
+      "parameter_evidence": "Approximately 2 dB receiver optics; proof-of-concept at 10 MHz."
+    },
+    {
+      "citation_key": "mueller",
+      "url": "https://arxiv.org/abs/2408.15758v1",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "daf61df41427db0a84ba238157faab8305608291e2a22cfcd5cdab13c72455cf",
+      "prior_locator": "PDF pp. 4, 20, 23",
+      "parameter_evidence": "Mean Cascade f=1.036; verification has separate accounting; not a GHz-throughput demonstration.",
+      "full_author_field": "Ronny M{\\\"u}ller and Claudia De Lazzari and Fernando Chirici and Ilaria Vagniluca and Leif Katsuo Oxenl{\\o}we and S{\\o}ren Forchhammer and Alessandro Zavatta and Davide Bacco"
+    },
+    {
+      "citation_key": "hajomer",
+      "url": "https://arxiv.org/abs/2305.08156",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "8c0e90fcbdddd74e301654d3a1ec8a7e5a68a3f6f604fe0bee5f470ba8334ff3",
+      "prior_locator": "Consulted manuscript PDF pp. 3\u20134, Table 1",
+      "parameter_evidence": "100 MBaud, trusted efficiency 0.68; observed beta/FER tradeoffs include 0.925/0.59.",
+      "full_author_field": "Adnan A. E. Hajomer and Ivan Derkach and Nitin Jain and Hou-Man Chin and Ulrik L. Andersen and Tobias Gehring"
+    },
+    {
+      "citation_key": "zhang",
+      "url": "https://arxiv.org/abs/1709.04618",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "9a7b34e2e6b8aaae87b531a31ad5549aa783c2b7ad54658898d2a08a8b3ee8cb",
+      "prior_locator": "Consulted PDF pp. 6\u20138, 15\u201316",
+      "parameter_evidence": "Beta near 0.95 and FER 0.1 operating pair; 5 MHz homodyne field system."
+    },
+    {
+      "citation_key": "pi",
+      "url": "https://arxiv.org/abs/2212.11534",
+      "consulted_date": "2026-12-22",
+      "use": "Bibliographic metadata and scoped source evidence; claims limited by the ledger.",
+      "prior_inspected_pdf_sha256": "ddd9743dfb81ee1e9c9d46ba072b44ec81c54f7f47ef12886ec847c374f3539a",
+      "prior_locator": "PDF pp. 1\u20133",
+      "parameter_evidence": "1 GHz modulation demonstration with eta=0.56 and electronic noise=0.16; not the baseline hardware or complete finite-key service.",
+      "full_author_field": "Yaodi Pi and Heng Wang and Yan Pan and Yun Shao and Yang Li and Jie Yang and Yichen Zhang and Wei Huang and Bingjie Xu"
+    },
+    {
+      "citation_key": "karavias",
+      "url": "https://opendl.ifip-tc6.org/db/conf/ondm2025/ondm2025/1571117952.pdf",
+      "consulted_date": "2026-12-22",
+      "use": "Primary PDF introduction and section II: cost comparisons at equal targets/relative prices; different protocols and trust model"
+    },
+    {
+      "citation_key": "code",
+      "url": "https://github.com/kasattack567/QKD-Simulations",
+      "consulted_date": "2026-12-22",
+      "use": "Local repository and PR inspection; scientific 0dc17fc and reproduction b647a8d; draft, not main or archived release"
+    },
+    {
+      "citation_key": "kish",
+      "url": "https://quantum-journal.org/papers/q-2024-06-20-1382/",
+      "consulted_date": "2026-12-22",
+      "use": "Primary journal metadata and paper scope (ideal devices, asymptotic channel estimation); no model/results transferred"
+    }
+  ],
+  "access_notes": [
+    "The Wang primary PDF initially failed to open through the web tool; primary-source indexed PDF text and the previously inspected parameter PDF supplied the checked metadata/provenance.",
+    "The Hajomer publisher page was inaccessible; the author arXiv manuscript was consulted and cited explicitly.",
+    "An MDPI resource-allocation search result was considered but its full primary page was inaccessible; it is not cited.",
+    "The Duplinskiy publisher page returned a waiting page; the author arXiv record and earlier inspected PDF are the evidence.",
+    "The writing-style app tools were unavailable; the user-supplied thesis was used as the writing reference."
+  ]
+}

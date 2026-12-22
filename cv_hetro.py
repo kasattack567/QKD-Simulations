@@ -18,36 +18,36 @@ from tno.quantum.communication.qkd_key_rate.quantum.bb84 import (
 
 
 # ============================================================
-# EVALUATION PARAMETERS — deployed baseline (see param.md)
+# EVALUATION PARAMETERS — composite engineering baseline (see param.md)
 # ============================================================
 ALPHA_DB_KM = 0.20         # SMF-28 at 1550 nm
 
-# DV (TNO decoy BB84) — Clason et al. 2026, ID281 SNSPD.
+# DV (TNO decoy BB84) — Clason 2026 detector anchor; separate optics/clock.
 # TNO's `efficiency_party` is Bob's TOTAL receiver efficiency, so a receiver
 # optical budget is applied before Clason's detector SDE enters the engine.
 DV_DETECTOR_ETA   = 0.92   # ID281 SNSPD SDE (Clason 2026)
-DV_RX_LOSS_DB     = 2.0    # lumped receiver insertion loss (cf. Kelsey 2026)
+DV_RX_LOSS_DB     = 2.0    # optical-loss assumption anchored to Duplinskiy 2017
 DV_EFFICIENCY     = DV_DETECTOR_ETA * 10**(-DV_RX_LOSS_DB/10.0)   # = 0.580
-DV_DARK_COUNT     = 3e-8   # per gate, per detector (Clason 2026)
-DV_QBER           = 0.005  # intrinsic QBER (Clason 2026)
+DV_DARK_COUNT     = 3e-8   # 30 counts/s x assumed 1 ns acceptance window
+DV_QBER           = 0.005  # observed-QBER proxy for alignment error (Clason 2026)
 DV_F_EC           = 1.036  # Cascade f_EC (Mueller 2024); applied post-hoc
                            # in dv_skr since TNO is at the Shannon limit
 
-# CV (qosst-skr GG02) — deployed homodyne
-CV_ETA            = 0.60   # homodyne efficiency (Lodewyck 2007, Zhang 2020)
-CV_VEL            = 0.10   # electronic noise, SNU
-CV_BETA           = 0.95   # Zhang et al. 2020 Table I
+# CV (qosst-skr GG02) — Wang 2019 settings transferred to each receiver model
+CV_ETA            = 0.60   # effective receiver setting (Wang 2019)
+CV_VEL            = 0.10   # electronic-noise setting, SNU (Wang 2019)
+CV_BETA           = 0.95   # Zhang 2019 field operating-level anchor; fixed here
 
 # CV excess noise, channel-input referred (Wang et al. 2019, Eq. 12):
 #   xi_r(T) = CV_XI_AL + CV_XI_B / (CV_ETA * T)
 CV_XI_AL          = 0.005   # Alice + fibre (SNU)
-CV_XI_B           = 0.0005  # Bob-side measurement (SNU)
+CV_XI_B           = 0.0005  # Bob-side residual simulation coefficient (SNU)
 
 # Idealised CV reference (Wang Fig. 8 fixed-noise line), for Figure 2.
 CV_XI_IDEAL       = 0.01    # SNU, constant
 INCLUDE_IDEALISED = True
 
-# Clock rates for Figure 4
+# Clock scenarios for Figure 4; not a jointly measured hardware pair
 DV_CLOCK_HZ       = 1e9
 CV_CLOCK_HZ       = 100e6
 

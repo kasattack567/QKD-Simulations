@@ -27,7 +27,7 @@ n is chosen to MINIMISE edge cost
 
 so each protocol picks its own cost-optimal relay spacing, and that optimum
 shifts with the site-to-system cost ratio q = c_site / c_sys. Hops must clear
-the suite's reachability floor (net_common.REACHABLE_BPS, 1 kbit/s) to count
+the suite's reachability floor (net_common.REACHABLE_BPS, 256 bit/s) to count
 at all — same validity floor as every other script.
 
 Dividing by c_sys, provisioning depends only on q, and
@@ -68,7 +68,7 @@ to carry c_min (per-edge service level, not routed end-to-end demands); relays
 sit mid-span per edge and are not shared between edges; fibre is assumed
 available with unlimited wavelengths (hardware + sites only — no fibre lease,
 no quantum-channel co-existence penalty); rates are the suite's asymptotic
-engines with the 1 kbit/s validity floor.
+engines with the 256 bit/s validity floor.
 """
 import math
 import os
@@ -105,7 +105,7 @@ def _add_candidates():
 
 _add_candidates()
 
-from net_common import REACHABLE_BPS                      # noqa: E402  1 kbit/s validity floor
+from net_common import REACHABLE_BPS                      # noqa: E402  256 bit/s validity floor
 from sens_common import dv_rate, cv_rate                  # noqa: E402  locked-baseline engines
 from topo_loader import (TOPOLOGY_FILES, load_topology,   # noqa: E402
                          edge_lengths)
@@ -140,8 +140,10 @@ def set_clocks(dv_hz=None, cv_hz=None):
 
 # ============================================================
 # RATE TABLES — one engine sweep per protocol, then interpolation.
-# The engines are deterministic, so a dense table + log-linear interpolation
-# reproduces them to well under the ceil() granularity the cost model sees.
+# Cached log-linear interpolation accelerates these legacy asymptotic sweeps.
+# It does not guarantee stable integer provisioning: the cost-resolution study
+# found nonconverged break-even tails. Validate rate/capacity decisions before
+# interpreting precise costs; the finite-key cost study uses direct capacities.
 # Hops shorter than the first grid point are credited the first grid point's
 # rate (conservative: short hops are never credited more than the 0.5 km rate).
 # ============================================================

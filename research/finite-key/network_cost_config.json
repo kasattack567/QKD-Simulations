@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "baseline_config": "workflow_config.json",
+  "optimisation_config": "optimisation_config.json",
+  "duration_seconds": 10,
+  "floor_bps": 256,
+  "network_failure_target_excluding_authentication": 1e-08,
+  "network_block_reserve": 10000000,
+  "max_design_hop_km": 200,
+  "setting_grid_steps_km": [
+    1.0,
+    0.5
+  ],
+  "demand_log10_bps": [
+    4,
+    8,
+    13
+  ],
+  "site_cost_cv_system_units": [
+    0,
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "system_price_ratios": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "parallel_caps": [
+    0,
+    8
+  ],
+  "break_even_bracket": [
+    0.0001,
+    10000.0
+  ],
+  "break_even_relative_tolerance": 1e-05,
+  "cost_resolution_relative_tolerance": 0.01,
+  "rate_audit_per_deployment": 24,
+  "scope": "Nominal per-physical-edge service, independent parallel transmitter-receiver pairs on separate fibres, trusted sites, free installed fibre and no traffic contention. Zero parallel cap means uncapped. Prices are dimensionless scenarios, not market estimates.",
+  "incumbent_spans_km": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    30,
+    40,
+    50,
+    75,
+    100,
+    150,
+    200
+  ]
+}

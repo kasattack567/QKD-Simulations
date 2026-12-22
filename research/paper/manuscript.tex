@@ -1,0 +1,586 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper,left=18mm,right=18mm,top=18mm,bottom=20mm,columnsep=6mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,array,microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[font=small,labelfont=bf]{caption}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{11pt plus 2pt minus 2pt}
+\input{assets/facts.tex}
+\newcommand{\BB}{\text{BB84}}
+\newcommand{\CV}{\text{GG02}}
+\title{Finite-block performance, trusted infrastructure and provisioning cost\newline in decoy-state BB84 and GG02 networks}
+\author{Qasim Bedford}
+\date{22 December 2026 --- manuscript draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+Comparing quantum key distribution protocols by link rate alone leaves the
+resources required to serve a network unspecified. We compare decoy-state BB84
+and trusted-heterodyne GG02 using finite-block, expected-data models on all
+\TopologyCount{} real optical topologies in Topology Bench. Shared fibre and
+service conditions are matched, while receiver, reconciliation and security
+assumptions remain explicit and protocol specific. With ten-second acquisition
+and matched 1 GHz clocks, direct mean pair rates favour BB84 in
+\DirectMatchedBB{} topologies and GG02 in \DirectMatchedCV{}, with
+\DirectMatchedTie{} zero ties. Minimum-reach relaying makes GG02 faster in all
+\RelayMatchedCV{}, but requires more physical systems and trusted sites.
+Provisioning at an equal nominal per-edge target changes the comparison again:
+at 100 Mbit/s and equal system prices, GG02 is cheaper across all topologies at
+the tested site-price endpoints under matched clocks, whereas BB84 is cheaper
+under the 1 GHz/100 MHz scenario. At 10 kbit/s BB84 is cheaper at those endpoints
+under both clock conventions. Numerical refinement, parameter sensitivity,
+parallel-channel limits and duplicate-row interpretation are reported. A fresh
+environment reproduces 49 final outputs exactly. The results support conditional
+resource and price trade-offs, not universal protocol superiority or measured
+operational throughput.
+\end{abstract}
+
+\section{Introduction}
+A network operator inherits fibre lengths, connection patterns and constraints
+on where equipment can be installed. A high key rate over a short laboratory
+link does not by itself identify the better protocol for that network. Long
+edges may require trusted relays; a high service target may require parallel
+systems; and each additional site changes the trust assumptions as well as the
+bill of resources. A useful comparison therefore needs to carry link predictions
+through to the service being purchased.
+
+Decoy-state BB84 and Gaussian-modulated coherent-state GG02 use different
+receivers and post-processing. Their technology maturity cannot be made equal
+by assigning the same detector efficiency or reconciliation number to both.
+Here fairness means matching quantities with the same physical or service
+meaning, justifying the quantities that differ, and exposing the assumptions
+that change a conclusion. The objective is a reproducible engineering
+comparison of specified configurations rather than a ranking of protocol
+families independently of implementation.
+
+This study develops the six-topology, asymptotic comparison in the author's MSc
+thesis~\cite{bedford2026}. It uses the full real-network collection of Topology
+Bench~\cite{topologybench,dataset}, finite-block models for both protocols, a
+numerical accuracy audit and an explicit parallel-system budget for costs.
+The original thesis results are preserved. They are not used as paired controls
+for a finite-size penalty: finite and asymptotic implementations also differ in
+decoy, sampling and post-processing conventions. A change from a thesis ranking
+cannot consequently be attributed to finite size alone.
+
+We compare three units: one link block; an independently served pair on each
+topology; and a topology provisioned for the same nominal capacity per edge.
+This separates finite-block behaviour, coverage and trusted infrastructure from
+equal-target cost. A high-rate, heavily relayed network is not automatically an
+equal-resource advantage.
+
+Finite-key bounds and data-processing constructions already exist for both
+families~\cite{lim,wiesemann,pirandola,mount}. Our contribution is their documented
+use in a common network-planning workflow, with checks of the implemented
+arithmetic and explicit limits on its interpretation. Cost comparisons at a
+declared target and relative component prices have methodological precedent in
+other QKD architectures~\cite{karavias}; those architectures and their numerical
+prices are not imported here. The resulting evidence distinguishes physical
+assumptions, numerical choices and network geometry rather than assigning every
+observed difference to the protocol name.
+
+Related DV/CV comparisons isolate different questions. Kish et al.~\cite{kish}
+study phase noise in a thermal-loss channel with ideal devices and asymptotic
+parameter estimation. Their conditions and protocol variants differ from this
+finite-block network study. The present results extend neither their noise
+model nor their security scope; they examine how a stated link configuration
+translates into trusted resources and equal-target bills.
+
+\section{Comparison design}
+\subsection{Physical baseline and fairness}
+Both models use the same channel transmittance
+\begin{equation}
+ T(L)=10^{-\alpha L/10},\qquad \alpha=0.2\ \mathrm{dB/km},
+ \label{eq:loss}
+\end{equation}
+where $L$ is fibre length in kilometres. The protocol-specific values in
+Table~\ref{tab:parameters} form a literature-anchored composite scenario. They
+are not a jointly demonstrated pair of devices. This preserves a traceable
+continuation of the thesis baseline while allowing targeted alternative
+conditions to be examined without retuning either protocol to win.
+
+The BB84 effective efficiency combines a detector component anchor with a
+separate 2 dB receiver-optics assumption~\cite{clason,duplinskiy}. The component
+source operates at 50 MHz; the 1 GHz clock is supported by a different field
+system~\cite{dixon}. Likewise, the low reconciliation leakage factor is an
+efficiency anchor, not evidence of sustained GHz post-processing~\cite{mueller}.
+The dark probability assumes a 1 ns gate; a counts-per-second specification is
+not itself a probability per optical state. The alignment parameter is a
+modelled error floor motivated by observed QBER, not an isolated measurement of
+alignment noise.
+
+For GG02, efficiency and electronic noise follow the source modelling baseline
+of Wang et al.~\cite{wang}. Input-referred excess noise is
+\begin{equation}
+ \xi(L)=0.005+\frac{0.0005}{\eta_{\CV}T(L)}.
+ \label{eq:noise}
+\end{equation}
+These two coefficients are modelling choices, not independent measured noise
+components. The second term remains untrusted even though its origin is at the
+receiver; it is not transferred into trusted electronics. Receiver calibration
+is otherwise assumed known. A reconciliation/success operating pair near the
+baseline is motivated by a different CV receiver~\cite{zhang}; holding both
+quantities constant over every distance is still an assumption. Coupled
+alternatives from an experimental decoder are treated separately~\cite{hajomer}.
+
+\begin{table*}[t]
+\centering\small
+\caption{Frozen baseline and comparison rules. SNU denotes shot-noise units.
+Sources motivate components or modelling choices, not the full composite device.
+The supplementary material records conventions and sensitivity ranges.}
+\label{tab:parameters}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.25\textwidth}>{\raggedright\arraybackslash}p{.19\textwidth}>{\raggedright\arraybackslash}p{.19\textwidth}>{\raggedright\arraybackslash}p{.27\textwidth}}
+\toprule
+Quantity & BB84 & GG02 & Meaning / provenance\\
+\midrule
+Fibre attenuation & \multicolumn{2}{l}{$0.2$ dB/km, same native lengths} & Shared engineering baseline\\
+Effective receiver efficiency & $0.92\times10^{-2/10}=0.58048$ & $0.6$ & Component plus optics / source model~\cite{clason,duplinskiy,wang}\\
+Receiver noise & $3\times10^{-8}$ dark probability/gate & $V_{\rm el}=0.1$ SNU & 1 ns gate assumption / trusted electronics\\
+Other error/noise terms & $e_d=0.005$ & Equation~\eqref{eq:noise} & Error-floor proxy / untrusted excess noise\\
+Reconciliation & $f_{\rm EC}=1.036$ & $\beta=0.95$ & Different information-accounting quantities~\cite{mueller,zhang}\\
+Nominal success weight & $p=0.9$ & $p=0.9$ & Controlled assumption; actual yield not simulated\\
+Operating variables & $\mu\in[0.4,0.8]$, $\nu\in[0.1,0.2]$; $q_X\in[0.7,0.95]$, $p_\mu\in[0.6,0.8]$ & $V_A\in[0.01,10]$ SNU; PE fraction $f_{\rm PE}\in[0.05,0.2]$ & Fixed search domains; vacuum decoy $0$; pair alphabet $D=1024$\\
+Matched / asymmetric clocks & 1 GHz / 1 GHz & 1 GHz / 100 MHz & Engineering scenarios~\cite{dixon,qosst}; not matched maturity\\
+Network acquisition & \multicolumn{2}{l}{10 s; emitted states $N=f\tau$} & Same duration; not first-key latency\\
+Availability / service target & \multicolumn{2}{l}{256 bit/s / $10^4$--$10^8$ bit/s per edge} & Availability criterion is separate from demand\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{States, clocks and reported rates}
+The equal-state link study uses $N=10^8,10^{10},10^{12}$ and nine declared
+distances between 0 and 250 km. For a modelled key length $\ell$ conditional on
+successful processing, the nominal rates are
+\begin{equation}
+ r=\frac{p\ell}{N}\quad\text{bits/state},\qquad
+ R=fr=\frac{p\ell}{\tau}\quad\text{bits/s}.
+ \label{eq:rate}
+\end{equation}
+The supplied $p$ is not a measured or simulated acceptance probability.
+Expected counts choose a planning point; they do not average every possible
+transcript, parameter-estimation rejection or decoder outcome. We therefore
+call $R$ an acquisition-normalised nominal rate throughout.
+
+The matched-clock network scenario sets both signal clocks to 1 GHz. The
+asymmetric scenario sets BB84 to 1 GHz and GG02 to 100 MHz, giving respectively
+$10^{10}$ and $10^9$ emitted states in ten seconds. QOSST provides a 100 MBaud
+experimental anchor~\cite{qosst}; faster CV modulation demonstrations show why
+100 MHz is not a fundamental protocol limit~\cite{pi}. Neither clock convention
+represents an entire verified hardware combination. Unlike multiplying a fixed
+asymptotic curve by a clock, changing $f$ at fixed $\tau$ here also changes $N$
+and the finite-block terms. Equal states and equal time thus answer different
+questions. Neither fixes energy consumption, hardware price or processing work.
+
+\section{Finite-block and network models}
+\subsection{BB84 and GG02 calculations}
+BB84 uses phase-randomised weak coherent signals, an ideal vacuum decoy,
+independent basis/intensity choices and basis-independent single-photon
+detection. The analytic three-intensity bounds follow the consulted first
+version of Lim et al.~\cite{lim}. With lower vacuum/single-photon counts
+$s_{X,0}^{L},s_{X,1}^{L}$ and upper phase-error bound $\phi_X^U$, the implemented
+key has the form
+\begin{align}
+ \ell_{\BB}=\max\{0,\lfloor&s_{X,0}^{L}+s_{X,1}^{L}[1-h(\phi_X^U)]\nonumber\\
+ &-\lambda_{\rm EC}-\Delta_{\BB}\rfloor\},
+ \label{eq:bb}
+\end{align}
+where $h$ is binary entropy, saturated at one for a phase upper bound at least
+$1/2$. Leakage is rounded up and the final key down. Correctness and secrecy
+each receive half the block target; the retained v1 overhead uses 21, not the
+later 19-term convention. A conservative single-photon Serfling sampling bound
+replaces the original phase term.
+
+The fixed-round interpretation is made explicit using the acceptance framework
+of Wiesemann et al.~\cite{wiesemann}. A plan fixes acquisition length, sifted
+subset quotas, bound thresholds, disclosure limit and output length before
+observations. Better observations cannot increase that length; failed tests
+abort. The mapping and arithmetic checks are documented, but actual uniform
+subset sampling, authenticated communications and data processing are assumed
+operations. No new security theorem or extension to imperfect sources is claimed.
+
+GG02 uses Gaussian modulation, reverse reconciliation and a calibrated trusted
+heterodyne receiver. Its retained-symbol calculation is
+\begin{equation}
+ \ell_{\CV}=\max\{0,\lfloor n(\beta I_{AB}-\chi_{BE})
+             -\sqrt n\,\Delta_{\rm AEP}+\Theta\rfloor\},
+ \label{eq:cv}
+\end{equation}
+with $n=N-\lfloor Nf_{\rm PE}\rfloor$. The information terms use the conservative
+parameter-estimation corner, and the finite corrections retain the original
+larger AEP convention of Pirandola~\cite{pirandola}. A 1024-symbol pair alphabet
+represents two nominal five-bit quadratures; actual ADC clipping and code
+performance are not modelled~\cite{mount}.
+
+Parameter estimation uses the zero-intercept Gaussian regression
+$y=\sqrt{\eta T}\,x+z$, with $\operatorname{Var}(x)=V_A$ and
+$\operatorname{Var}(z)=2+2V_{\rm el}+\eta T\xi$. There are two quadrature samples
+per sacrificed state. Student-$t$ and chi-square quantiles bound gain and output
+noise under fixed design and independent Gaussian residuals. Their expected-data
+inputs are not observed confidence intervals. Unknown offsets, correlated noise
+and calibration drift are outside this model.
+
+The BB84 theorem assumptions and the GG02 collective-Gaussian scope differ;
+the comparison makes no coherent-attack claim for GG02. Authentication is
+assumed but its consumption is excluded. A common scalar model-failure budget
+does not equalise source, receiver or trust assumptions, or certify a deployed
+network.
+
+\subsection{Topology, paths and trusted relays}
+All \TopologyCount{} real workbooks are used at native scale. SHA256 fingerprints
+identify every input. The retained collection has \EdgeCount{} edge rows; its
+longest edge is \LongestEdge{} km. Original lengths are retained without
+geographic rescaling. The known Oxford zero-length self-loop is removed.
+Nonzero parallel rows are preserved as distinct installed resources; exact
+duplicates receive a separate sensitivity check. All input graphs are connected,
+but the protocol-available subgraphs need not be.
+
+Direct edges with $R<256$ bit/s are unavailable. For an original pair $(u,v)$,
+the path metric is
+\begin{equation}
+ R_{uv}=\max_{P:u\leadsto v}\min_{e\in P}R_e,
+ \qquad \bar R=\binom{|V|}{2}^{-1}\sum_{u<v}R_{uv},
+ \label{eq:paths}
+\end{equation}
+with $R_{uv}=0$ if no usable path exists. Coverage is the fraction of original
+pairs with a usable path; inserted relay vertices do not enlarge the denominator.
+Equation~\eqref{eq:paths} represents an independently served pair under the
+existing steady-state buffering abstraction. It is neither simultaneous
+all-pairs throughput nor the probability that every hop succeeds in one block.
+
+The minimum-reach relay design divides each original edge equally into the
+smallest integer number of usable hops. It counts one physical system per hop
+and one new trusted site per internal subdivision. Rates are evaluated directly
+at the actual hop lengths. Every original and inserted node is trusted. Relay
+placement is a reproducible geometric rule, not globally optimal or guaranteed
+geographically feasible siting.
+
+For these nonparallel network designs, a common $10^{-8}$ batch target is divided
+over a predeclared 375,625-block reserve, giving
+$2.66223\times10^{-14}$ per system. The reserve derives from the largest
+topology's sum of 0.5 km subdivisions. Actual resources must fit it. The budget
+describes one declared collection of blocks and excludes authentication; it does
+not provide an unlimited-lifetime network guarantee.
+
+\subsection{Equal-target provisioning and relative cost}
+The cost experiment purchases the same nominal target $Q$ on every retained
+physical edge. For edge length $L$, $k$ equal hops and $m$ parallel systems per
+hop, the bill is
+\begin{equation}
+ C_e=k m c_{\rm sys}+(k-1)c_{\rm site},\qquad
+ m=\left\lceil\frac{Q}{R(L/k)}\right\rceil .
+ \label{eq:cost}
+\end{equation}
+Every physical system must also clear the 256 bit/s floor. Parallel systems use
+independent fibre channels and add their nominal capacities linearly. Original
+sites are common to both designs; the bill counts added sites and transmitter--
+receiver pairs. All required fibre channels are assumed available without added
+construction cost. Authentication, operating costs,
+shared cooling, switching and traffic contention are not priced.
+
+We set the GG02 system price to one, define $\rho=c_{\BB}/c_{\CV}$, and express
+site price $s$ in the same units. The sweep has 13 targets from $10^4$ to $10^8$
+bit/s, six site prices $s\in\{0,1,2,5,10,20\}$ and sampled system ratios
+$\rho\in\{0.1,1,10\}$. A continuous bracketed parity ratio $R^*$ solves
+$C_{\BB}(R^*,s,Q)=C_{\CV}(1,s,Q)$ after reoptimising the resource choice as
+price changes. BB84 is cheaper for $\rho<R^*$ and GG02 for $\rho>R^*$.
+These are relative-price scenarios, not quotations or procurement advice.
+
+The cost study uses a larger common reserve of $10^7$ system blocks and
+$10^{-15}$ per block within a $10^{-8}$ target. Every parallel system therefore
+carries both a price and a model-failure contribution. This differs from the
+nonparallel network allocation; the two result sets must not be overlaid as if
+they used identical link-security budgets.
+
+Protocol settings are interpolated between bounded-search anchors at 1 or
+0.5 km spacing; each candidate capacity is evaluated directly. For a feasible
+incumbent using $S$ systems, any candidate with more than $S$ hops is dominated
+when system prices are positive and site prices nonnegative. Enumerating all
+admissible integer hop counts through this bound avoids assuming monotone rates.
+The optimisation is exhaustive for the declared setting policy and objective,
+not globally continuous protocol optimisation. An eight-channel-per-hop limit
+tests a specific resource constraint alongside the uncapped baseline.
+
+\section{Numerical validation and reproducibility}
+The refined link/network search retains the original literal-grid incumbents,
+uses bounded deterministic Powell optimisation, and is challenged by nested
+fixed-domain grids and independent starts. Standard and tighter settings are
+compared at all 8,501 unique physical hop distances. Declared tolerances are
+$\max(0.5\%,10^{-9}\ \mathrm{bits/state})$ for rates,
+$\max(0.5\%,1\ \mathrm{bit/s})$ for network means and 0.01 km for reach.
+Wider parameter domains are a separate sensitivity and are not adopted defaults.
+
+Validation is layered. Analytic limits and independent QOSST information-term
+comparisons check components. Fixed BB84 plans satisfy the mapped key caps for
+27 designs. Pinned, unmodified author functions~\cite{mount} check the 12 positive
+GG02 benchmark cases at the same parameter-estimation corner, after an explicit
+AEP-convention conversion; the maximum discrepancy is
+$\AuthorDifference{}$ bits/state. This does not independently validate the
+parameter estimator or reproduce the author's full decoder. A separate earlier
+trusted-receiver figure comparison remained inconsistent and is retained as a
+negative result, not counted as a successful benchmark.
+
+There are 59 passing scientific tests and zero solver failures among 17,896
+status records. An independent maximum-spanning-forest calculation matches all
+840 refined network cases. Cost checks cover capacities, resources, budgets,
+analytic zero-site price crossings and reconstruction of the limited-channel
+cases. The component coverage experiment uses seed 20261218, 100,000 Gaussian
+sufficient-statistic draws and exact binomial 95\% intervals at an ordinary
+$0.01$ tail target. It cannot empirically establish the much rarer failure
+probabilities used in the key calculations.
+
+A clean checkout and freshly installed, hash-locked Python 3.12.12 environment
+reproduce 49 final output targets exactly: file bytes for tables and figures,
+decompressed bytes for gzip candidate frontiers. All zero and tie rows remain.
+Seven reproduction guards include rejecting a deliberately deleted zero-key
+row. The eleven-stage pipeline took 1,449.40 s on an Intel two-core, 8 GiB macOS
+host using two workers and one BLAS thread per worker. This includes imports;
+it excludes installation, final digest checks and documentation. It establishes
+same-platform reproducibility, not an HPC speedup or independent human review.
+
+\section{Results}
+\subsection{Finite blocks and numerical choices}
+Figure~\ref{fig:links} compares both protocols at equal emitted states and a
+$10^{-10}$ block target. The tight fixed-domain selection retains six BB84 and
+fifteen GG02 zero-key points out of 27 per protocol. The plotted grid identifies
+block-size dependence at those distances; connecting segments are guides, not
+estimates of a continuous crossover. Larger blocks also imply longer acquisition
+and stronger stationarity requirements. At 100 MHz, $10^{12}$ states require
+10,000 s, rather than the ten seconds used for network scenarios.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{assets/link_rates.pdf}
+\caption{Equal-state link predictions at block target $10^{-10}$ and the tight
+fixed-domain search. The symmetric-log scale retains exact zeros (linear only
+below $10^{-7}$ bits/state). All 54 cases are shown; connecting segments only
+guide the eye. Network reaches use a different, explicitly composed budget.}
+\label{fig:links}
+\end{figure}
+
+Refining the original grid within its fixed domains raises positive link rates
+by at most \BBGridGain\% for BB84 and \CVGridGain\% for GG02. Standard-to-tight
+changes meet every declared tolerance and change no network winner, coverage,
+system count or topology ordering. Nevertheless, the original grid was not
+adequate for every conclusion: ANS changes from a GG02 lead to a BB84 lead in
+the asymmetric relay scenario. The matched direct comparison on SPIRALIGHT
+remains numerically close and is not interpreted as a strong advantage.
+
+Relay geometry also prevents a monotone link improvement from guaranteeing a
+monotone network improvement. The largest observed decrease occurs in
+HIBERNIACANADA: the revised BB84 reach removes one system (98 to 97), and
+the new spacing lowers the nominal mean pair rate by
+about 60.29\%. This is a placement effect, not deterioration of the rate on a
+fixed link. Expanding operating domains gives larger changes than refinement,
+including two BB84 zero-to-positive points, but those wider domains have not been
+validated over all topologies.
+
+\subsection{Coverage, rate and trusted infrastructure}
+The ten-second network reaches are \ReachBB{} km for BB84 and
+\ReachCVMatched{} / \ReachCVAsymmetric{} km for matched/asymmetric GG02.
+BB84's clock and block count are unchanged between scenarios. Direct pair
+coverage is often sparse even though every original graph is connected
+(Fig.~\ref{fig:networks}a). The median pair coverage is approximately 3.03\% for
+BB84 and zero for either GG02 clock; these medians describe this fixed dataset,
+not a population confidence interval.
+
+\begin{table}[t]
+\centering\small
+\caption{Topologies with the larger nominal mean pair rate, including zero
+pairs in each mean. All rows contain the same \TopologyCount{} topologies.
+Direct ties are zero ties; matched-direct SPIRALIGHT is a close case.}
+\label{tab:winners}
+\begin{tabular}{llrrr}
+\toprule
+Clock & Design & BB84 & GG02 & Tie\\
+\midrule
+Matched & Direct & \DirectMatchedBB & \DirectMatchedCV & \DirectMatchedTie\\
+Asymmetric & Direct & \DirectAsymmetricBB & \DirectAsymmetricCV & \DirectAsymmetricTie\\
+Matched & Relays & \RelayMatchedBB & \RelayMatchedCV & \RelayMatchedTie\\
+Asymmetric & Relays & \RelayAsymmetricBB & \RelayAsymmetricCV & \RelayAsymmetricTie\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:winners} shows why coverage and rate need separate reporting.
+Matched-clock direct rates favour BB84 in \DirectMatchedBB{} topologies and
+GG02 in \DirectMatchedCV{}, despite GG02's lower coverage distribution. In the
+asymmetric case BB84 leads in \DirectAsymmetricBB{}, with no GG02 leads and
+\DirectAsymmetricTie{} zero ties. The mean can favour high rates on a small
+connected subset; it is not a statement that every pair is served.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{assets/network_tradeoffs.pdf}
+\caption{All 105 topologies, with no removal of zero direct-coverage cases.
+(a) Empirical cumulative distributions; faster accumulation near zero means
+poorer direct coverage. (b) Each point is one topology's ratio of GG02 to BB84
+mean pair rate and physical-system count under minimum-reach relaying. Some
+points overlap. All relayed cases have full pair coverage; the horizontal line
+marks rate parity. Rates and resources belong to the same scenario.}
+\label{fig:networks}
+\end{figure*}
+
+Both protocols attain full pair coverage under the ideal relay rule. Matched
+GG02 then leads in all \RelayMatchedCV{} nominal mean pair rates; asymmetric
+GG02 leads in \RelayAsymmetricCV{} against BB84's \RelayAsymmetricBB{}.
+That advantage carries a resource difference (Fig.~\ref{fig:networks}b).
+Median physical systems are \BBMatchedSystems{} for BB84,
+\CVMatchedSystems{} for matched GG02 and \CVAsymmetricSystems{} for asymmetric
+GG02. Median added trusted sites are \BBMatchedSites{}, \CVMatchedSites{} and
+\CVAsymmetricSites{}, respectively. These are separate medians over the same
+collection, not a ratio of totals or a claim that a median topology exists.
+More, shorter GG02 hops can operate farther up their link-rate curve. The higher
+relayed rate is therefore not an equal-infrastructure protocol advantage.
+
+\subsection{Capacity, relative prices and constraints}
+The provisioning sweep contains \CostCases{} paired cost cases and
+\PriceCases{} sampled price cases. Figure~\ref{fig:cost} reports the median
+parity ratio across all topologies at each tested target/site-price combination.
+It compresses the full collection without treating the median as the result of
+every individual network. Per-cell minimum and maximum and every topology's
+cost records accompany the manuscript.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{assets/cost_surface.pdf}
+\caption{Median cost-parity ratio $R^*$ across all 105 topologies, using the
+fine setting policy and uncapped parallel channels. Each cell is an executed
+scenario; site-price rows are the six stated values, not evenly spaced monetary
+increments. At equal system prices, $R^*>1$ favours BB84 (blue) and $R^*<1$
+favours GG02 (orange). A reader's actual ratio must be compared with $R^*$;
+no measured price is assumed. Median cells do not establish unanimity.}
+\label{fig:cost}
+\end{figure*}
+
+At 10 kbit/s and site prices 0 and 20, BB84 is cheaper at equal system prices in
+every topology under both clocks. The median matched parity ratios are
+\CostMatchedLowFree{} and \CostMatchedLowPriced{}; the asymmetric values are
+\CostAsymmetricLowFree{} and \CostAsymmetricLowPriced{}.
+At 100 Mbit/s the matched endpoint cases instead favour GG02 in all topologies,
+with median ratios \CostMatchedHighFree{} and \CostMatchedHighPriced{}.
+Asymmetric clocks favour BB84 throughout those same endpoint cases, with
+medians \CostAsymmetricHighFree{} and \CostAsymmetricHighPriced{}.
+Thus the result depends jointly on required capacity, clocks and prices.
+It cannot be reduced to a single protocol-switching distance.
+
+Halving setting-anchor spacing changes parity ratios by at most
+\CrossingShift\%, below the declared 1\% diagnostic threshold, with no
+equal-price winner changes. At the three sampled system-price ratios no
+resolution-induced winner changes occur either. This does not guarantee the
+same decision at an arbitrary price near a moved crossing. The evidence
+explicitly lists \CloseCases{} near-parity or tied fine-grid comparisons.
+
+The eight-channel constraint changes \ChannelFlips{} equal-price outcomes:
+seven BB84 leads become GG02 leads and one becomes a tie. Collapsing the five
+exact duplicate rows changes some bills, but no tested equal-price winner.
+Differing-length parallel routes are not removed in that sensitivity. Both
+findings show why a provisioning conclusion needs its channel and input-row
+interpretation alongside the rate model. The largest recorded model-failure
+union is $1.45912\times10^{-10}$, below the reserved target, with every parallel
+physical system charged.
+
+\subsection{Sensitivity to physical and processing assumptions}
+The parameter study contains 74 deterministic link cases: 62 at fixed
+$N=10^{10}$ and 12 clock checks. Figure~\ref{fig:sensitivity} shows every
+nonbaseline, nonclock case at 25 km relative to its own protocol baseline.
+These use the study's original fixed search grids, separately from the refined
+headline network calculation. Consequently they establish controlled responses
+within that sensitivity design, not all-topology robustness at a continuous
+optimum.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{assets/parameter_sensitivity.pdf}
+\caption{Parameter responses at 25 km and $N=10^{10}$, using the original
+within-study search grids and block target $10^{-10}$. All declared variations
+at that distance are shown. Hatched bars are coupled component/decoder cases,
+not independent extreme choices. Detector pairs give intrinsic efficiency and
+dark-count rate before the common optical-loss/gate assumptions; decoder pairs
+give $(\beta,p)$. The x-axis is a deterministic relative change, not uncertainty
+or a probability distribution. The 75 km zeros remain in the supplementary data.}
+\label{fig:sensitivity}
+\end{figure*}
+
+The coupled CV decoder alternatives lower the 25 km nominal rate by about
+16.5\%, 62.1\% and 80.9\%, despite improvements in one component of the
+information-processing description. A reconciliation efficiency should not be
+transferred independently of its success probability. The BB84 dark-count
+stress produces little change at this distance, whereas receiver efficiency and
+the error-floor proxy have appreciable effects. These null and unequal
+responses are evidence about the declared operating point, not a general claim
+that detector noise is unimportant.
+
+At 75 km the baseline GG02 zero-key case becomes positive under three separate
+changes: attenuation 0.19 dB/km, efficiency 0.68, or residual-noise numerator
+0.0001. The other specified cases remain zero. A robust conclusion therefore
+cannot simply assert that all parameter variation leaves the deployment
+boundary unchanged. Nor can these link checks establish how every topology or
+cost ranking would respond to a joint hardware uncertainty distribution.
+
+\section{Discussion and limitations}
+The comparison supports three distinct readings. For direct operation, coverage
+and the acquisition-normalised rate must both be examined. For ideal trusted
+relaying, full coverage can be bought with either protocol, but the resulting
+resource counts differ. For equal nominal per-edge capacity, relative system
+and site prices determine which bill is smaller. Moving between those readings
+changes the question being answered; it is not contradictory for GG02 to have
+higher relayed rates while BB84 has a lower provisioning bill.
+
+Matched clocks isolate one modelling choice while receivers, reconciliation and
+noise conventions remain different. A future clock upgrade need not retain the
+same efficiency, noise, success or price. The matched scenario is a controlled
+reference, not a forecast of a price-neutral technology improvement.
+
+Trusted infrastructure is a further dimension that the monetary model cannot
+absorb. Every relay location must satisfy the stated physical and administrative
+trust requirements. Assigning a larger site price can represent installation
+expense, but it cannot make two different trust structures equivalent. The
+system and site counts should remain visible even where one protocol is cheaper.
+Similarly, preserving a native fibre map does not make every equal subdivision
+a buildable relay location; site access and node insertion losses could change
+both absolute resources and cost ordering.
+
+The rate models omit actual acquisition variability, calibration drift, pilot
+duty cycle, detector saturation and finite processing throughput. The nominal
+success factor does not establish the acceptance yield of plans chosen near
+mean observations. Neither a bottleneck of nominal link rates nor a ten-second
+acquisition is a latency or availability guarantee. No simultaneous routed
+traffic, energy use, operating expenditure or service-level distribution is
+computed. These omissions limit the claim to planning comparisons under the
+specified abstractions.
+
+Using the entire dataset removes six-network selection but does not create an
+unbiased sample of deployed networks. Native lengths and parallel rows remain
+properties of this collection; long edges are not rescaled or removed to improve
+coverage. Its empirical distributions are descriptive, without artificial
+confidence intervals over deterministic results.
+
+Finally, numerical reproducibility is necessary but does not certify the
+scientific assumptions. The independent-author comparison holds parameter
+estimation common, the earlier figure mismatch remains unresolved, and the
+whole adaptation has not received independent human security review. Parameter
+sensitivity is targeted rather than a calibrated joint uncertainty model.
+Global continuous optimisation, compatible paired asymptotic controls and
+cross-platform reproduction remain outside the validated evidence. Those
+boundaries prohibit a claim that finite size alone explains changes from the
+thesis or that these configurations establish a universal allocation rule.
+
+\section{Conclusion}
+Across all \TopologyCount{} topologies, BB84 leads more direct mean-rate
+comparisons; matched GG02 leads every minimum-reach relayed comparison while
+requiring more systems and sites. Equal-target cost ordering depends on clocks,
+demand, prices and channel constraints. Numerical refinement and zero-case
+retention matter. These are reproducible, conditional trade-offs that connect
+link predictions to declared network resources and service targets.
+
+\paragraph{Data and code availability.}
+The repository~\cite{code} contains source, parameter provenance, complete
+topology results, price/channel sensitivities, hash-locked dependencies and
+reproduction receipts. Scientific code is frozen at \texttt{0dc17fc};
+\texttt{b647a8d} records fresh reproduction. The supplement provides the result
+index, claim ledger and build instructions. The working branch is a draft;
+archival release, authorship details and independent final review remain to be
+settled before submission.
+
+\begingroup\raggedright
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

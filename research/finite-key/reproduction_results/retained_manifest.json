@@ -1,0 +1,29 @@
+{
+  "source_commit": "0dc17fcf7d83b3c5727ef3511478d3a10a1bc012",
+  "retained_sha256": {
+    "comparisons.csv": "e43d1e85f89f8e39837442e33d9643e5d19392e2b49273a2dac428010c4f1d81",
+    "environment.json": "1d03ee912125faf0d56f40d7b35477bb6c3d1068722a9344befc2a70efc776bd",
+    "execution.json": "41fcd8e4b0350b2a0b765463c669a012dc7458614fc413579a966fa1969aa50a",
+    "input-acquisition.json": "b506e98cba9ba7c339a81fddcb2baa4ef8274c96233ac0b68ec47effcccb448c",
+    "lint.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "negative-checks.json": "606c7b88c3c7609da1e20db321537bb0d7c58c1a2850f5dea375ab6012001b52",
+    "preparation.json": "85e14c61e629526c2681927a9edf7412d1bf530b43b93c593006369da3c927f3",
+    "status.json": "3ca3342a028c1cb168e0bcee7de85f4b600208d3bd502f7af91550a3457eaf68",
+    "summary.json": "b9777f6bc982267e2832b56a75fd441ae767325a5bef41e7d5fb1f4d583bd7aa",
+    "task2_manifest.json": "dde940714d6ebfe3334bec4b0fc63c6f2ee4d9f390cd4214440d19ab83640932",
+    "task3_manifest.json": "ce4ab0cd9ae7e7e47ff14bb7b09b3f8fba1f136d4769ef7cd896d28d6849ea89",
+    "task4_analysis_manifest.json": "9959664f7ba352ccf1509622b6ebec5ba26fd87ef4d4742aec1934f173d5e7ec",
+    "task4_run_manifest.json": "90b7e1e0026eff9199efd16266538c02b0925a57be3c89a6f784b5f868a57c45",
+    "task4_verify.log": "eac7ec4dc284b850d0ce410d6ca8e5e05fbd15a473e963267781b7be1dcee14c",
+    "task5_analysis_manifest.json": "d7543b0e4c78dd5555ab34c08f0cd864ef86e986d5c05aea0522bae186f1442e",
+    "task5_run_manifest.json": "6b59fd010bed24cac9448f4170b104b9f755548774179c06211e3030ab43c837",
+    "task5_verification.json": "14595063eb30bde645744c1280c57e4279c7cf3fb329f5a39358372e1570e001",
+    "task5_verify_package.log": "0812aa4e580a9952e4e067fd7b0e0abf6efbb81492e4b71e057c9e1886d291e3",
+    "tests.log": "afcf480ae921a0963f789d71c659a0cb5d89b553f2cbd8ef9e70a39e1fd6a91d",
+    "validation_manifest.json": "299a60c376598f802f5fc36258be864c958c80fff72209da22010e07678cdc22"
+  },
+  "scientific_tests": 59,
+  "reproduction_guard_checks": 7,
+  "reproduction_outputs": 49,
+  "local_document_links_checked": 100
+}

@@ -1,0 +1,44 @@
+{
+  "numerical_source_commit": "0dc17fcf7d83b3c5727ef3511478d3a10a1bc012",
+  "evidence_commit": "b647a8dd83e7387d92e3c88ddae18d934f29e2da",
+  "python": "3.12.12",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "build_assets.py": "1132f9981d7b354fa18550ca46b9eb16a55754d2cc8a43a76055ea07e79ef052",
+    "figure_config.json": "9d2120beb169255f086bf381fa5c938e61ffdfc57bbf26104686ba4f0d2bd563"
+  },
+  "input_sha256": {
+    "optimisation_results/links.csv": "c7c0428e2322265e5b5ab894cae5d5f813a7a691be80c06102d6fb6394f64fbd",
+    "optimisation_results/networks.csv": "1290add0a297f4a95f87dfb44003dc928545978fa2b8bfe56c487267adb0652b",
+    "optimisation_results/reaches.csv": "a59d65067aa90a4b4c0de517c2649b33d9857923353760f1c88b2c698922534e",
+    "optimisation_results/summary.json": "5c271dc6d2c27fcf5d8e7b76413b43c398f7f2c0bf7674464718746d3f1273d4",
+    "network_cost_results/primary_costs.csv": "de52a397e7c5fcc11711b621bb8dca38e1755333e9484e6fcbe23d75bc28fd89",
+    "network_cost_results/summary.json": "ed8112863f1c26c6054f9eb8dcd2a8a1785ae839345de0207f5bd21c77f4273d",
+    "network_cost_results/close_or_policy_sensitive_cases.csv": "0c2abf3e15184171cc3b0ce8bce826e3c495162da9bb94c59c786e08ab33030d",
+    "network_cost_results/topology_inventory.csv": "5a45bfe3f67333a8192ea9a057a31e5a3e642b2bcd3a4c8d0e6032dbfc946344",
+    "parameter_review_results/links.csv": "8fe80437125631a52530c9023e1626b285e7ce65dba70f4c642e1e0cf34b8fc2",
+    "task2_validation_results/summary.json": "7934da6512b49edb50f940283bfc30081badea7f5da9b6c181b3e400097095f9"
+  },
+  "output_sha256": {
+    "cost_surface.csv": "f9c06579c5db698ac2eb0713a3f309df88c6d34eab5ad600ff524a451d768463",
+    "cost_surface.pdf": "f922ed5fc9a69d6af8624a6852dc0d6ccec5ace8d8a43775bff5fcc81f61fab4",
+    "cost_surface.svg": "60de145ff64bb502b0dec2da78a69ab2ecc6919bd5a089bbc7a0f5f815462634",
+    "facts.json": "e8f0b62582b572974e96576a173f86bde96a454d7fb2b1c95759a3f8873d3de6",
+    "facts.tex": "d71333b3be1707a899010bbe12614c9fd7b6087f68ba2df2dc3449da9ac796e9",
+    "link_points.csv": "99a8080de1a10eeae8af590fe905ce547ba8ff809894399bb4d2b67efa07d944",
+    "link_rates.pdf": "8f3a87600eb16fb36c32a719733ca5782b44acf09b4304e2611efa768dc1b69d",
+    "link_rates.svg": "8e6d5e06ebbc5bd379c68d6056959a87a9f4229121d3cfbe4b1d643c269b4bf9",
+    "network_tradeoffs.pdf": "d61bdc2c094ca49d2462d4ac8a87e6276f657020766b21827ce2efa0faa1bd7d",
+    "network_tradeoffs.svg": "3023274e17f8ef9bdccd40db99eafb3339e1b227a9b145cc5f3a424fbbc4233a",
+    "parameter_sensitivity.pdf": "39faf42171495155cbe34636f9ed1dc7ba8c90f336eddc01b90a08f9ec722af8",
+    "parameter_sensitivity.svg": "a152c8df2e6078e598195bf3ec7639091a1d92dbf314f90ea6b392f98576f647",
+    "relay_ratios.csv": "fa7d8796b1217028027def74d3cb55a586e7e5eba633da2addffc316fd8e6986",
+    "resource_summary.csv": "4ba7640b0d1cd0885ab87812485e7555dcad7377923c10a94ba62dc571367ff3",
+    "sensitivity_points.csv": "8f1e17597642487740fe56a9849dffb33193a5cc2157e6f0e099c72d6915b823"
+  },
+  "scope": "Presentation and deterministic aggregation only; no new model run; no sampling or confidence intervals over topologies."
+}

@@ -1,0 +1,260 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=22mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,longtable,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[font=small,labelfont=bf]{caption}
+\input{assets/facts.tex}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\title{Supplementary material: finite-block BB84/GG02 network comparison}
+\author{Qasim Bedford}
+\date{22 December 2026 --- manuscript draft}
+\begin{document}
+\maketitle
+
+\section{Scope, versions and data hierarchy}
+This supplement indexes the frozen finite-key evidence. Manuscript preparation
+only aggregates and plots it. The pinned commits are~\cite{code}:
+\begin{quote}
+Scientific source: \texttt{0dc17fcf7d83b3c5727ef3511478d3a10a1bc012}\\
+Fresh reproduction: \texttt{b647a8dd83e7387d92e3c88ddae18d934f29e2da}.
+\end{quote}
+Full source and configuration hashes distinguish the
+scientific version from the later manuscript-building code.
+
+Headline link and topology results use the \texttt{tight} fixed-domain selections
+in the numerical review. The cost study is a separately budgeted provisioning
+experiment with its own setting policy. The parameter study retains its original
+within-study grids. Historical coarse-grid workflow data remain comparison
+references and must not be relabelled as the final refined results. Neither the
+original six-topology thesis nor pending asymptotic branches supply a matched
+finite/asymptotic control.
+
+All 105 real workbooks come from Topology Bench~\cite{topologybench,dataset}.
+The archive is \texttt{real\_topologies.zip}. Publisher MD5 and
+fresh-download SHA256 are in \path{reproduction_results/input-acquisition.json};
+all 105 workbook SHA256 values are retained in the execution receipt.
+The data licence is CC-BY-4.0. The recipe verifies the complete workbook set and
+fingerprints before generation; the original thesis is not rerun.
+
+\section{Model conventions and security interpretation}
+\subsection{BB84 planning contract}
+Expected counts are used to choose a fixed plan before communication, not as a
+substitute for observed acceptance statistics. Signal, weak-decoy and vacuum
+intensities are $(\mu,\nu,0)$ with probabilities
+$(p_\mu,0.75(1-p_\mu),0.25(1-p_\mu))$. Independent basis selection gives the
+squared matching-basis probability. The key basis is labelled $X$ in the code;
+this corresponds to the key-basis convention in the mapped fixed-round
+framework~\cite{wiesemann}.
+
+The contract fixes sifted-subset quotas, photon-count lower thresholds, a
+test-error upper threshold, maximum disclosure and key length. If enough matched
+detections occur, uniform subsets of the fixed quotas are required. The helper
+returns the fixed length or aborts; it cannot increase output after seeing
+favourable observations. Actual random subset selection, authenticated
+communications and error correction are assumed rather than executed by this
+planning calculation. A caller must supply valid observed bounds to use the
+acceptance helper operationally.
+
+The production calculation retains the v1 allocation of Lim et al.~\cite{lim}.
+With $e=\epsilon_{\rm sec}/21$, the recorded mapping charges at most $17e$ to
+the relevant secrecy terms and retains the larger legacy overhead rather than
+taking the improvement allowed by the mapped theorem. Integer sampling counts
+are conservatively floored; disclosure is rounded up and the final key down.
+The validation record contains 27 fixed designs, including six zero outputs;
+the 21 positive designs are at least 78 bits below the mapped key cap. These
+checks support the documented implementation and assumptions, not a new theorem
+or an independent security certification.
+
+\subsection{GG02 conventions and independent benchmark}
+The model uses two quadratures per sacrificed optical state, a known zero
+intercept and independent Gaussian residuals. For $m$ sacrificed states the
+regression has $2m-1$ residual degrees of freedom. Expected-design inputs set
+$S_{xx}=2mV_A$ and the residual variance to its model value; unknown offsets and
+calibration uncertainty are not inferred. The gain/noise corner is common to
+both information-term implementations in the benchmark.
+
+The author code of Mountogiannakis et al.~\cite{mount} is pinned at
+\href{https://github.com/softquanta/hetCVQKD/tree/4e79f1865e6442f7f3bd22652b20b55d3c73ed26}{\texttt{4e79f1865e64}} (full pin in the validation configuration). Source fingerprints precede
+execution of selected, unmodified information and theoretical finite-rate
+functions; unrelated decoder/JIT routines are not executed. Author modulation
+$\mu=V_A+1$, electronic-noise variable $v_{\rm el}=2V_{\rm el}$ and five bits
+per quadrature map to pair alphabet $D=1024$. The known difference between the
+improved author AEP coefficient and the larger retained
+coefficient~\cite{pirandola} is converted analytically, not fitted. All twelve
+positive stored cases agree within $\AuthorDifference{}$ bits/state against a
+$10^{-5}$ tolerance reflecting the reference eigenvalue precision; a separate
+zero-information control is retained.
+
+An earlier six-point comparison with a published figure matched its two
+untrusted-receiver points but not its four trusted-receiver points. Those
+discrepancies remain unresolved and excluded from validating evidence. The
+author-function check is a distinct benchmark, conditional on common PE inputs;
+it does not reproduce a measured-data or full-decoder experiment.
+
+\begin{table}[ht]
+\centering\small
+\caption{Budgets refer to the stated block collection and exclude authentication.
+They do not make the protocols' physical/trust assumptions equivalent.}
+\begin{tabular}{llll}
+\toprule
+Experiment & Duration / states & Common target & Allocation\\
+\midrule
+Link and parameter studies & Declared $N$ & $10^{-10}$ per block & Protocol-specific internal split\\
+Nonparallel topology study & 10 s per system & $10^{-8}$ per batch & $10^{-8}/375625$ per system\\
+Parallel cost study & 10 s per system & $10^{-8}$ per batch & $10^{-15}$; $10^7$-block reserve\\
+\bottomrule
+\end{tabular}
+\end{table}
+GG02's elementary labels are $\epsilon/(2p+3)$, with $p=0.9$ at baseline.
+BB84 splits correctness and secrecy equally. Rate success weights remain
+nominal assumptions for both. The authenticated-channel assumption does not
+account for authentication-key consumption, and a batch target is not a
+lifetime or service-availability guarantee.
+
+\section{Optimisation and parameter sensitivity}
+The original BB84 grid has 36 configurations. The GG02 grid has 16 logarithmic
+modulation values and three PE fractions, hence 48 configurations. The refined
+study keeps original incumbents and searches normalised coordinates with bounded
+Powell optimisation; modulation is normalised logarithmically. Standard settings
+use $x$ tolerance 0.002, function tolerance $10^{-5}$ and 1200 evaluations;
+tight settings use $2\times10^{-5}$, $10^{-8}$ and 2400. Nested grids and a
+centre start challenge the fixed-domain answer. These controls establish
+empirical numerical adequacy, not a proof of global optimality.
+
+The rate tolerance is the larger of 0.5\% and $10^{-9}$ bits/state; the network
+mean tolerance is the larger of 0.5\% and 1 bit/s. Reach tolerance is 0.01 km,
+with bisection refined to $10^{-4}$ km. Discrete geometry is also checked under
+$\pm10$ m perturbations. Wider bounds---BB84 $\mu\in[0.3,0.9]$,
+$\nu\in[0.05,0.25]$, $q_X\in[0.6,0.975]$, $p_\mu\in[0.5,0.9]$; GG02
+$V_A\in[0.005,20]$ and $f_{\rm PE}\in[0.025,0.3]$---are a separate link
+sensitivity. They are not used in the headline topology/cost results.
+
+The parameter provenance CSV records all 39 baseline configuration leaves and
+four derivation inputs. Its source register contains the inspected PDF hashes
+and locators. Source component values and engineering stress points are labelled
+separately. Detector efficiency/dark-count pairs are transferred together;
+decoder pairs vary reconciliation and success jointly. The original fixed
+search grids are retained inside this sensitivity experiment, so a relative
+change is always against its own within-study baseline.
+
+\begin{table}[ht]
+\centering\small
+\caption{Declared physical/processing sensitivity scope. These are scenario
+ranges, not independent probabilistic priors or measured confidence intervals.}
+\begin{tabular}{p{.39\textwidth}p{.51\textwidth}}
+\toprule
+Quantity & Tested range or coupled alternatives\\
+\midrule
+Shared attenuation & 0.19--0.23 dB/km\\
+BB84 optical loss / error-floor proxy / EC & 2--3.5 dB; 0.005--0.018; 1.036--1.20\\
+Intrinsic detector efficiency and dark rate & $(0.80,1)$, $(0.90,20)$, $(0.81,2)$ in (fraction, s$^{-1}$), with common 2 dB optics and 1 ns gate\\
+BB84 dark-count engineering stress & 70 s$^{-1}$; not a claimed specification from the detector source\\
+GG02 receiver efficiency / electronics & 0.413--0.68; 0.01--0.27 SNU\\
+GG02 constant excess term / residual numerator & 0.002--0.007 / 0.0001--0.002 SNU\\
+GG02 reconciliation / common nominal success & 0.90--0.96 / 0.5, 0.9, 0.99\\
+Coupled GG02 $(\beta,p)$ & $(0.9091,1)$, $(0.925,0.41)$, $(0.931,0.20)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+There are 62 fixed-state cases at 25/75 km and twelve clock checks, totalling 74.
+No all-topology propagation of these hardware variations is claimed. Acquisition
+duration variation from 1 to 100 s was discussed as a candidate future study,
+but was not executed and is not part of the paper's evidence. Initial
+security-target/alphabet/success diagnostics remain historical model-design
+checks, not substituted hardware confidence bounds.
+
+\section{Network and cost accounting}
+All 105 native input graphs are connected and have no isolated nodes, missing
+length fallbacks or orphan endpoints under the recorded loader audit. Retained
+edge rows total \EdgeCount{} after removing Oxford's known zero loop. Seven
+additional parallel rows occur in six workbooks; five exact endpoint/length
+duplicates occur across five graphs. Different-length routes remain separate.
+Collapsing only exact duplicates is an interpretation sensitivity, not a change
+to baseline input processing.
+
+The independently served pair mean includes zeros in the denominator over
+original nodes. A maximum-spanning-forest implementation independently verifies
+the widest-path bottlenecks and all 840 refined network rows. Physical systems
+are transmitter--receiver pairs; inserted trusted sites are counted separately.
+Full coverage after relaying assumes all equal subdivisions can be built, with
+no additional node insertion loss or site restrictions.
+
+Cost demand applies to each retained physical edge, not simultaneous routed
+traffic. A $k$-hop design with $m$ parallel channels uses $km$ systems,
+$k-1$ new sites and $mL$ quantum-fibre kilometres. Fibre is recorded as a
+resource but all required channels are assumed available at no extra
+construction price. The illustrative eight-channel cap limits $m$, without
+introducing a measured channel-availability distribution.
+
+The setting grids are 1 and 0.5 km over a maximum candidate hop of 200 km.
+Settings, not rates, are interpolated; capacities are directly evaluated at
+each exact candidate hop. Every $m$ must satisfy the nominal target after
+integer rounding. A feasible-incumbent dominance bound exhausts the relevant
+integer hop choices for this declared policy, positive system costs and
+nonnegative site costs. It would require reconsideration for fibre pricing,
+site sharing, nonlinear hardware costs or another service abstraction.
+
+Parity roots are bracketed on $\rho\in[10^{-4},10^4]$ to relative tolerance
+$10^{-5}$, with resource choices reoptimised at each price. The figure uses the
+arithmetic midpoint of each root bracket before taking the topology median.
+The full root brackets and per-topology records remain available. Halving
+setting-grid spacing moves parity ratios by at most \CrossingShift\%.
+All zero-site roots enclose the analytic system-count ratio; 3360 independent
+loop/vector bill checks also pass. The cost result is conditional on this
+policy and objective, not a continuous global optimum or a market forecast.
+
+\section{Evidence index and reproducibility}
+Paths below are relative to \path{research/finite-key/} in the repository unless
+stated otherwise. The full per-topology and sensitivity tables are machine-readable
+supplementary data; reproducing them as hundreds of PDF rows would conceal their
+scenario dimensions rather than improve auditability.
+
+\begin{longtable}{p{.47\textwidth}p{.45\textwidth}}
+\caption{Authoritative data and receipts.}\\
+\toprule File or directory & Contents and interpretation\\\midrule\endfirsthead
+\toprule File or directory & Contents and interpretation\\\midrule\endhead
+\path{parameter-provenance.csv} & Units, source IDs, evidence type and fairness rationale\\
+\path{task2_validation_results/} & Fixed BB84 plans; independent-author GG02 benchmarks and limits\\
+\path{parameter_review_results/links.csv} & All 74 parameter/clock cases, including zero outputs\\
+\path{optimisation_results/links.csv} & All 378 link rows; select \texttt{tight} for headline figure\\
+\path{optimisation_results/networks.csv} & All 1680 rows; 840 tight network scenarios across 105 topologies\\
+\path{optimisation_results/rankings.csv} & Original/standard/tight comparisons and close cases\\
+\path{network_cost_results/primary_costs.csv} & All 16,380 fine-grid uncapped paired cost cases, budgets and root brackets\\
+\path{network_cost_results/eight_channel_changes.csv} & Verified overlay reconstructing limited-channel primary fields\\
+\path{network_cost_results/price_summary.csv} & Winners at three declared hardware price ratios\\
+\path{network_cost_results/close_or_policy_sensitive_cases.csv} & All \CloseCases{} near-parity/tied fine comparisons\\
+\path{network_cost_results/duplicate_row_sensitivity.csv} & Exact-duplicate interpretation sensitivity at equal system prices\\
+\path{reproduction_results/} & Fresh-run commands, timings, environment, hashes, seed/interval records and guards\\
+\path{REPRODUCIBILITY.md} & Full scientific rebuild recipe and failed-attempt record\\
+\path{../paper/assets/facts.json} & 42 generated manuscript numbers with exact source and selection rule\\
+\path{../paper/assets/cost_surface.csv} & Median, minimum, maximum and count for all 156 cost-figure cells\\
+\path{../paper/claim-ledger.csv} & Manuscript claims, evidence classification and exclusions\\
+\bottomrule
+\end{longtable}
+
+The computational study is deterministic except for the recorded component
+coverage check. At seed 20261218 and 100,000 repetitions, the slope/noise/union
+failure counts are 1018/977/1982. The 95\% Clopper--Pearson intervals are
+$[0.0095671,0.0108216]$, $[0.0091696,0.0103991]$ and
+$[0.0189651,0.0207029]$, respectively, at bounds 0.01/0.01/0.02.
+These intervals concern repeated sufficient-statistic draws under the stated
+Gaussian model, not uncertainty over networks or empirical certification at
+$10^{-15}$.
+
+The scientific recipe pins Python 3.12.12 and 32 packages, with two workers and
+one numerical-library thread per worker. Its 24 min 9 s runtime is host-specific.
+The manuscript builder verifies frozen input fingerprints and retains four vector
+PDF/SVG figures. Typesetting uses Tectonic 0.17.0; the README records build
+commands. Temporary paths are provenance, not archival storage.
+
+Different-platform numerical changes require investigation, not silent tolerance
+widening. Figure rebuilding does not rerun the science. Submission metadata,
+independent review and an archival version remain the separate final
+review/release task.
+
+\begingroup\raggedright
+\bibliographystyle{unsrt}
+\bibliography{references}
+\endgroup
+\end{document}

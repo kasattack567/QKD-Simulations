@@ -1,0 +1,70 @@
+{
+  "status": "reproduced",
+  "outputs": 49,
+  "mismatches": [],
+  "source_commit": "0dc17fcf7d83b3c5727ef3511478d3a10a1bc012",
+  "topologies": 105,
+  "link_rows": 378,
+  "zero_key_link_rows_by_protocol": {
+    "BB84": 40,
+    "GG02": 105
+  },
+  "tight_zero_key_link_rows_by_protocol": {
+    "BB84": 6,
+    "GG02": 15
+  },
+  "network_rows": 1680,
+  "zero_mean_network_rows": 324,
+  "partial_or_zero_pair_coverage_rows": 798,
+  "solver_status_records": 17896,
+  "solver_failures": 0,
+  "unique_exact_hops": 8501,
+  "cost_rows": 65520,
+  "price_rows": 196560,
+  "cost_outcomes_R1": {
+    "BB84": 56724,
+    "GG02": 8738,
+    "tie": 58
+  },
+  "seeded_validation": {
+    "seed": 20261218,
+    "repetitions": 100000,
+    "method": "exact Gaussian sufficient statistics; Clopper-Pearson 95% intervals",
+    "coverage": [
+      {
+        "bound": "slope_lower",
+        "failures": "1018",
+        "repetitions": "100000",
+        "failure_fraction": "0.01018",
+        "ci95_lower": "0.009567081611464577",
+        "ci95_upper": "0.010821572818928997",
+        "analytic_bound": "0.01"
+      },
+      {
+        "bound": "variance_upper",
+        "failures": "977",
+        "repetitions": "100000",
+        "failure_fraction": "0.00977",
+        "ci95_lower": "0.009169625634305852",
+        "ci95_upper": "0.010399058944795522",
+        "analytic_bound": "0.01"
+      },
+      {
+        "bound": "union",
+        "failures": "1982",
+        "repetitions": "100000",
+        "failure_fraction": "0.01982",
+        "ci95_lower": "0.0189650693176456",
+        "ci95_upper": "0.02070293887075205",
+        "analytic_bound": "0.02"
+      }
+    ],
+    "rare_security_tail_validation": false
+  },
+  "elapsed_seconds": 1449.404162218998,
+  "raw_output_directory": "/private/tmp/qkd-task6-20261222/run",
+  "execution_receipt_sha256": "41fcd8e4b0350b2a0b765463c669a012dc7458614fc413579a966fa1969aa50a",
+  "comparison_targets_sha256": "3eb22d2184068e173bc7914318c2cad57245d9583b191e8f3e7790243796ec79",
+  "verifier_sha256": "a5125d6875e68f9ccb8e7ca4eb540bbe99871aeee4cb4b581b475a431a675f9c",
+  "scope": "Same-platform fresh-environment reproduction. No changed model assumptions, universal protocol advantage, operational yield or causal finite-size claim."
+}

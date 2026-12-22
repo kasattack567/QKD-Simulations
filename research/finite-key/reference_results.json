@@ -1,0 +1,90 @@
+{
+  "purpose": "Arithmetic and sampling audit only; no secure-key rates",
+  "python": "3.12.12",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "parent_commit": "3f1ed71a485a993d64132be350ca305afa24c43b",
+  "sha256": {
+    "reference.py": "a2cdc4a4f3ad1af75209cb7ce36dcf6b50d4ee0cde776198faf16f9a59602338",
+    "audit_reference.py": "f2bc3b535f05ffcd01adb251cd32c478b6be58d2ac2cefc06fb6666c54fd22f9",
+    "reference_config.json": "2edc80bb9fa127013ecafdc480b4af8c0b1b7d8c5f61d766197077fc5562259c",
+    "test_reference.py": "8d1afee196401d7325385f0f2401239d154508bd836094dbb35f8779aeb66353"
+  },
+  "allocated": 1.960237527853792e-16,
+  "residual": 6.92154666914746e-16,
+  "total_failure_excluding_authentication": 1.7763568394002505e-15,
+  "privacy_verification_bits": 371.7195101275553,
+  "sampling_cases": [
+    {
+      "label": "small_single_photon_population",
+      "retained": 10000,
+      "sampled": 1000,
+      "deviation": 0.14480952655871623,
+      "phase_entropy": 0.62174640997114
+    },
+    {
+      "label": "reference_population",
+      "retained": 1000000,
+      "sampled": 100000,
+      "deviation": 0.014480235902650398,
+      "phase_entropy": 0.16590571973951063
+    },
+    {
+      "label": "large_population",
+      "retained": 100000000,
+      "sampled": 10000000,
+      "deviation": 0.001448022873493902,
+      "phase_entropy": 0.0902466311842606
+    }
+  ],
+  "exact_population_cases_checked": 188,
+  "exact_tails": [
+    {
+      "retained": 5,
+      "sampled": 5,
+      "failure": 0.1,
+      "maximum_exact_tail": "1/42"
+    },
+    {
+      "retained": 5,
+      "sampled": 5,
+      "failure": 0.01,
+      "maximum_exact_tail": "0"
+    },
+    {
+      "retained": 10,
+      "sampled": 5,
+      "failure": 0.1,
+      "maximum_exact_tail": "8/429"
+    },
+    {
+      "retained": 10,
+      "sampled": 5,
+      "failure": 0.01,
+      "maximum_exact_tail": "2/1001"
+    },
+    {
+      "retained": 5,
+      "sampled": 10,
+      "failure": 0.1,
+      "maximum_exact_tail": "8/429"
+    },
+    {
+      "retained": 5,
+      "sampled": 10,
+      "failure": 0.01,
+      "maximum_exact_tail": "1/3003"
+    },
+    {
+      "retained": 30,
+      "sampled": 20,
+      "failure": 0.1,
+      "maximum_exact_tail": "18380212/665290969"
+    },
+    {
+      "retained": 30,
+      "sampled": 20,
+      "failure": 0.01,
+      "maximum_exact_tail": "1382660/665290969"
+    }
+  ]
+}

@@ -267,24 +267,10 @@ def pair_rates(users, protocol):
 # A link counts as REACHABLE if SKR >= REACHABLE_BPS. One definition, used
 # everywhere, so coverage figures across the suite mean the same thing.
 #
-# WHY 1 kbps, NOT ZERO. The engines are asymptotic and return positive rates
-# down to the rate-distance limit, including a few bits/s that no finite-size
-# analysis would certify. A non-zero floor is the honest reading of "works".
-# 1 kbps sits below every deployed system in the literature:
-#   - CN-QCN backbone: 9.75-360 kbps across 64 links over 10 weeks (npj QI 11, 2025)
-#   - Tokyo metro: 2.8-141 kbps; Shanghai CV metro: 0.25-10 kbps (ACM CSUR 53, 2020)
-#   - Application demand: 7.4 kbps for quantum-safe IPsec at 46 km (arXiv:2405.04415);
-#     DCI trial 2.392 kbps (arXiv:2410.10245). At 1 kbps ~4 fresh AES-256 keys/s.
-#   - Finite-size: no key from fewer than ~10^5-10^6 signals (Scarani, arXiv:1010.0521);
-#     Wang 2019 shows finite-size reach ~200 km vs asymptotic ~500 km.
-#
-# ASYMMETRY. A positive floor costs DV more than CV (Wang Eq. 12's 1/(eta*T)
-# makes CV's rate fall vertically at its limit while DV's tail decays gently),
-# but the effect is small: DV reach moves ~279.1 km -> ~265 km. Not a large
-# correction. Sensitivity runs:
-#     QKD_REACHABLE_BPS=256    # one AES-256 key/s
-#     QKD_REACHABLE_BPS=1e3    # default
-#     QKD_REACHABLE_BPS=1e4    # carrier-grade
+# The thesis uses 256 bit/s as an operational availability convention.
+# This threshold is separate from a declared service demand and is not a
+# substitute for finite-key analysis or a certificate of secure operation.
+# Any environment override is a separate scenario and must be recorded.
 
 REACHABLE_BPS = float(os.environ.get("QKD_REACHABLE_BPS", 256))
 

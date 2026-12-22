@@ -1,0 +1,28 @@
+{
+  "python": "3.12.12 (main, Oct 31 2025, 23:14:57) [Clang 21.1.4 ]",
+  "platform": "macOS-14.7.8-x86_64-i386-64bit",
+  "sys_path": [
+    "",
+    "/Users/qasimbedford/.local/share/uv/python/cpython-3.12.12-macos-x86_64-none/lib/python312.zip",
+    "/Users/qasimbedford/.local/share/uv/python/cpython-3.12.12-macos-x86_64-none/lib/python3.12",
+    "/Users/qasimbedford/.local/share/uv/python/cpython-3.12.12-macos-x86_64-none/lib/python3.12/lib-dynload",
+    "/tmp/qkd-task6-20261222/venv/lib/python3.12/site-packages"
+  ],
+  "user_site_enabled": false,
+  "module_paths": {
+    "numpy": "/tmp/qkd-task6-20261222/venv/lib/python3.12/site-packages/numpy/__init__.py",
+    "scipy": "/tmp/qkd-task6-20261222/venv/lib/python3.12/site-packages/scipy/__init__.py",
+    "pandas": "/tmp/qkd-task6-20261222/venv/lib/python3.12/site-packages/pandas/__init__.py",
+    "matplotlib": "/tmp/qkd-task6-20261222/venv/lib/python3.12/site-packages/matplotlib/__init__.py"
+  },
+  "numpy_build": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: /usr/local/include\n    lib directory: /usr/local/lib\n    name: openblas64\n    openblas configuration: USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS=\n      NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= SANDYBRIDGE MAX_THREADS=3\n    pc file directory: /usr/local/lib/pkgconfig\n    version: 0.3.23.dev\n  lapack:\n    detection method: internal\n    found: true\n    include directory: unknown\n    lib directory: unknown\n    name: dep4446405792\n    openblas configuration: unknown\n    pc file directory: unknown\n    version: 1.26.4\nCompilers:\n  c:\n    args: -fno-strict-aliasing\n    commands: clang\n    linker: ld64\n    linker args: -fno-strict-aliasing\n    name: clang\n    version: 14.0.0\n  c++:\n    commands: clang++\n    linker: ld64\n    name: clang\n    version: 14.0.0\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.0.8\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: darwin\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: darwin\nPython Information:\n  path: /private/var/folders/24/8k48jl6d249_n_qfxwsl6xvm0000gn/T/cibw-run-1u8_zq6s/cp312-macosx_x86_64/build/venv/bin/python\n  version: '3.12'\nSIMD Extensions:\n  baseline:\n  - SSE\n  - SSE2\n  - SSE3\n  found:\n  - SSSE3\n  - SSE41\n  - POPCNT\n  - SSE42\n  - AVX\n  - F16C\n  - FMA3\n  - AVX2\n  not found:\n  - AVX512F\n  - AVX512CD\n  - AVX512_KNL\n  - AVX512_SKX\n  - AVX512_CLX\n  - AVX512_CNL\n  - AVX512_ICL\n\n",
+  "hardware": {
+    "hw.physicalcpu": "2",
+    "hw.logicalcpu": "4",
+    "hw.memsize": "8589934592",
+    "machdep.cpu.brand_string": "Intel(R) Core(TM) i5-8210Y CPU @ 1.60GHz"
+  },
+  "uv_version": "uv 0.9.9 (Homebrew 2025-11-12)",
+  "package_check": "Using Python 3.12.12 environment at: /tmp/qkd-task6-20261222/venv\nChecked 32 packages in 1ms\nAll installed packages are compatible\n",
+  "environment_scope": "Fresh virtualenv; package installation used --require-hashes --no-cache. Same host and existing base interpreter, not an independently provisioned OS."
+}

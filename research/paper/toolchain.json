@@ -1,0 +1,13 @@
+{
+  "version": "Tectonic 0.17.0",
+  "url": "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.17.0/tectonic-0.17.0-x86_64-apple-darwin.tar.gz",
+  "archive_sha256": "7c90ef5b6ddb1eb1937e4337add5237b79338e4b9676459fa91187d24d6cdf80",
+  "release_digest": "sha256:7c90ef5b6ddb1eb1937e4337add5237b79338e4b9676459fa91187d24d6cdf80",
+  "binary_sha256": "0d888b4cb5607830f33e4ede37e613c1d0b9251644c209ce78ae807c976637e4",
+  "installation_scope": "Temporary standalone binary; no system LaTeX installation or scientific-environment mutation",
+  "tex_resources": "Default Tectonic bundle fetched into its cache; not vendored or claimed independently archived",
+  "review_python": "3.12.12",
+  "pymupdf": "1.26.7",
+  "source_date_epoch": 1797938516,
+  "source_date_epoch_provenance": "Git committer timestamp of evidence commit b647a8d"
+}

@@ -1,0 +1,21 @@
+{
+  "scenario_rows": 65520,
+  "topologies": 105,
+  "price_rows": 196560,
+  "independent_bill_checks": 3360,
+  "maximum_model_failure_union": 1.45912e-10,
+  "resolution": {
+    "max_relative_cost_change_BB84": 0.0,
+    "max_relative_cost_change_GG02": 0.0031645569620253333,
+    "max_relative_break_even_change": 0.0056810758631909986,
+    "winner_changes": 0,
+    "break_even_changes_above_tolerance": 0
+  },
+  "parallel_cap_eight_winner_changes": 8,
+  "duplicate_row_winner_changes": 0,
+  "maximum_rate_policy_deficit": 1.0232421061342566e-07,
+  "rate_policy_diagnostic_cases": 72,
+  "unbracketed_break_even_cases": 0,
+  "zero_site_identity": "verified in every zero-site scenario",
+  "scope": "Exact integer provisioning for the declared interpolated-settings control policy, not global continuous protocol optimisation; capacities evaluated directly; costs normalised, nominal and conditional."
+}

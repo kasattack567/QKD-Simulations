@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "source_commit": "0dc17fcf7d83b3c5727ef3511478d3a10a1bc012",
+  "python": "3.12.12",
+  "topology_archive": "https://zenodo.org/api/records/13921775/files/real_topologies.zip/content",
+  "topology_archive_md5": "bcb92010a9116f575851781436528eb0",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1"
+  },
+  "comparison": "Exact SHA256 of deterministic numerical outputs against frozen receipts; metadata times, paths and parent commits are recorded separately. No tolerance widening.",
+  "scope": "Tasks 2-5 final conditional experiments and the original seeded component validation. No thesis rerun or causal finite-versus-asymptotic claim."
+}
