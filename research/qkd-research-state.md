@@ -3,9 +3,9 @@
 - Branch `finite-key`, separate worktree, from main `940607f`; draft
   [PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8). Nothing merged.
 - Latest instruction: finish one publication task at a time and report back.
-  **Tasks 1–6 are complete** for the documented conditional simulation scope;
+  **Tasks 1–7 are complete** for the documented conditional simulation scope;
   see [scope](publication-scope.md), [tracker](publication-checklist.md) and
-  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 7 automatically.
+  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 8 automatically.
 - Fairness means justified protocol-specific choices, not equal technology maturity.
 - Entire 55-page thesis read in preceding work. Historical code/results preserved;
   floor stays 256 bit/s. No thesis reproduction PR reopened (#5 remains closed).
@@ -50,7 +50,7 @@
   choose acceptance plans before a run; actual acceptance/decoding yield is not
   measured. Legacy expected-rate fields are nominal planning predictions, not
   unconditional realised throughput or device certificates.
-- Tasks 7–8 remain open. Next recommended task is conclusions and manuscript.
+- Task 8 remains open. Next recommended task is final review and release.
   The earlier wider-grid study changed domains and resolution simultaneously.
   Finite-key costs, optimisation convergence and publication conclusions are not
   established by Task 2. PR #8 stays draft; nothing merged.
@@ -197,3 +197,35 @@
 - Branch `finite-key`, draft PR #8; #7/#9 still separate unmerged drafts. Persistent
   Memory unavailable; these notes remain authoritative. Task 7 is the next
   increment, only when requested; Task 8 final review/release remains open.
+
+- Task 7: [manuscript package](paper/README.md), eight-page main PDF and four-page
+  supplement (including references), four PDF/SVG figures and editable LaTeX/BibTeX.
+  Generic A4 two-column 10 pt format; no target journal assumed. Qasim Bedford's
+  authorship is from the thesis; no coauthors/current affiliation/declarations
+  invented. These submission details remain for Task 8.
+- Presentation code imports no rate model and checks ten inputs against Task 6's
+  fingerprints. All 15 generated assets (figures, CSVs, facts) repeat exactly;
+  42 numeric macros have source/selection records. A 21-row claim ledger and
+  19 consulted bibliography records distinguish conditional findings, engineering
+  observations, assumptions, negative findings and unsupported hypotheses.
+- Figures: all 54 tight equal-state link cases including 6/15 BB84/GG02 zeros;
+  direct coverage and 210 topology/clock relay ratios; all 156 median cost cells
+  with 105 inputs each (min/max in CSV); all 29 declared nonbaseline 25-km physical
+  sensitivity cases. The latter use their original within-study grids; 75-km
+  zeros and all 74 cases remain in the source data. No all-topology hardware
+  robustness or causal finite/asymptotic finding is inferred.
+- Final PDF checks: 8/4 pages, zero overfull boxes/unresolved references, all text
+  within page bounds; 14/5 underfull justification warnings retained and visually
+  reviewed. All pages inspected in contact sheets; principal tables/figures and
+  references checked at full size. This is agent self-review, not independent
+  human scientific review. Unchanged main PDF repeated byte-identically with a
+  fixed source timestamp. Scientific models/results and 256 bit/s floor unchanged.
+- Tectonic 0.17.0 installed as a checksum-verified temporary binary; no system
+  toolchain or scientific venv changed. PyMuPDF 1.26.7 reviews PDFs. Actual build
+  commands, hashes, dependency/tool provenance and failed formatting/API attempts
+  are recorded. No scientific rerun or new performance claim in Task 7.
+- Draft PR #8 remains the active finite-key PR; #7/#9 stay separate drafts, not
+  main. Persistent Memory is unavailable; repository records are authoritative.
+  Next only when requested: Task 8, independent scientific review where feasible,
+  manuscript/result cross-check, author/journal/declaration confirmation and
+  identified archival release. No automatic merge or submission.

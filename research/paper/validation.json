@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "scope": "Manuscript presentation/evidence checks; independent scientific review remains Task 8.",
+  "command": [
+    "research/paper/verify_manuscript.py",
+    "/tmp/qkd-task7/build-reviewed",
+    "--asset-repeat",
+    "/tmp/qkd-task7/assets-repeat",
+    "--report",
+    "research/paper/validation.json"
+  ],
+  "python": "3.12.12",
+  "pymupdf": "1.26.7",
+  "numerical_source_commit": "0dc17fcf7d83b3c5727ef3511478d3a10a1bc012",
+  "evidence_commit": "b647a8dd83e7387d92e3c88ddae18d934f29e2da",
+  "checked_evidence_inputs": 10,
+  "exactly_repeated_assets": 15,
+  "figures": 4,
+  "numeric_fact_records": 42,
+  "claim_records": 21,
+  "consulted_citations": 19,
+  "zero_link_cases": {
+    "BB84": 6,
+    "GG02": 15
+  },
+  "presentation_data_rows": {
+    "link_points.csv": 54,
+    "relay_ratios.csv": 210,
+    "resource_summary.csv": 4,
+    "cost_surface.csv": 156,
+    "sensitivity_points.csv": 29
+  },
+  "pdfs": {
+    "manuscript": {
+      "pages": 8,
+      "words_per_page": [
+        691,
+        819,
+        742,
+        715,
+        845,
+        518,
+        606,
+        548
+      ],
+      "pdf_sha256": "e071636d08834f0cb679ccfe534548e02051acb7021398493d023017a968d4ca",
+      "extracted_text_sha256": "55fa30ee006d40db2adffdea6c9468c704f1c72ac8f70f9935c9ff6e11a3cb1a",
+      "log_sha256": "531341688beafe7a568e2e982094e14fbbca9b5991085204ede5975a9d8e881e",
+      "overfull_boxes": 0,
+      "unresolved_references": 0,
+      "underfull_warnings": 14,
+      "text_within_pages": true
+    },
+    "supplement": {
+      "pages": 4,
+      "words_per_page": [
+        535,
+        596,
+        553,
+        412
+      ],
+      "pdf_sha256": "cb582a5719bbbe7dc07032da76391b6ad1048a15bec577bf82dd3060491ffc80",
+      "extracted_text_sha256": "458205293a6649c2eaffc83cd48f3208249b34bad4ba814c6e00d2e9d18705a2",
+      "log_sha256": "08ee084cd2f9cb8d1f149836660847d042f0eb6b31358917fab1f186a41a47f1",
+      "overfull_boxes": 0,
+      "unresolved_references": 0,
+      "underfull_warnings": 5,
+      "text_within_pages": true
+    }
+  },
+  "source_sha256": {
+    "manuscript.tex": "7079a6d81ccb841c0a47a4b9f8a9b448ae49828f82e600c1efd43bcf37cc33c4",
+    "supplement.tex": "1ffa79e860a0139ec74444f4e8e848140a5a7706fd481d4dc1a1b10907fd935e",
+    "references.bib": "bcafff3449baf1bffafe36e2a6060da227b68e0b42cd4e171326de8d87d3d9d4",
+    "claim-ledger.csv": "ef8a473171d565cbde0e006612555cd765855e132a3439835c3f96ef9d773fdc",
+    "sources-consulted.json": "754bded7a05304731e3dad9ffa00f1ae11a2ef14b46f145a0e9c716b51ec746a",
+    "build_assets.py": "1132f9981d7b354fa18550ca46b9eb16a55754d2cc8a43a76055ea07e79ef052",
+    "verify_manuscript.py": "5cc68a7cc86e7b9199e313a1a8fb4f54ae8e04cf382f8afafa6dc85c6724468f",
+    "figure_config.json": "9d2120beb169255f086bf381fa5c938e61ffdfc57bbf26104686ba4f0d2bd563",
+    "toolchain.json": "0a0f3bf828c30118962cb92922a9e9f61a283b85286e3d1c1ca8edc4c846b0ac"
+  },
+  "visual_review": "Separate human-readable review record in README; this program checks bounds, not visual semantics."
+}

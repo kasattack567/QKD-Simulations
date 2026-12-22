@@ -16,6 +16,7 @@
 | [Task 4 numerical review](finite-key/OPTIMISATION_REVIEW.md) | Link blocks and all 105 trusted topologies | 54 × seven link variants, 8,501 unique exact hops, 1,680 network rows; 51 tests; declared numerical tolerances pass; one original-grid winner flips, one comparison close; wider domains separate |
 | [Task 5 network/cost review](finite-key/NETWORK_COST_REVIEW.md) | Trusted topology and nominal per-edge provisioning | 840 independent network checks; 65,520 cost / 196,560 price cases; direct capacities; 59 tests; parallel budgets, price/channel/input sensitivity; no market or global-optimum claim |
 | [Task 6 final reproduction](finite-key/REPRODUCIBILITY.md) | Frozen link, topology and provisioning experiments | Fresh checkout/environment/inputs; 32 hash-locked dependencies; 49 exact output matches; all 105 topologies; 59 tests and seven guard checks; 24 min 9 s pipeline; same-platform conditional evidence |
+| [Task 7 manuscript](paper/README.md) | Presentation and interpretation of frozen evidence | Eight-page main/four-page supplement; four vector figures; 42 traceable numeric facts; 21 claim records/19 sources; 15 assets repeat exactly; no new simulation or model changes |
 
 
 
@@ -37,3 +38,10 @@ tables plus seeded component validation. [New receipts](finite-key/reproduction_
 record actual commands, environment, zero/failure/tie cases and source/output
 hashes; numerical cubes are not duplicated. It adds no new asymptotic model or
 causal comparison with the thesis. Task 7 is next, not started automatically.
+
+Task 7 is now complete. Its [validation](paper/validation.json) covers source/data
+hashes, scenario counts, zero retention, repeated assets, citations and PDF
+layout. The [claim ledger](paper/claim-ledger.csv) distinguishes conditional
+findings, engineering observations, assumptions and excluded hypotheses. The
+paper includes the final all-105 results without repeating the scientific run.
+Task 8 remains the independent review/submission-metadata/archive step.

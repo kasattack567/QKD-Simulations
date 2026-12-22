@@ -95,3 +95,18 @@ These repetitions do not strengthen the underlying model assumptions into a
 device guarantee or operational service promise. There is no controlled evidence
 that finite size alone explains changes from the thesis. Task 7 must keep that
 claim excluded and use the recorded within-model comparisons. Tasks 7–8 remain.
+
+Task 7 now supplies the [eight-page manuscript](paper/manuscript.pdf),
+[four-page supplement](paper/supplement.pdf) and [rebuild instructions](paper/README.md).
+Use its [21-row claim ledger](paper/claim-ledger.csv) as the manuscript-level map;
+[42 generated facts](paper/assets/facts.json) identify exact files/selections for
+headline values. Four figures use the complete declared datasets, with explicit
+zero cases, cost aggregation and sensitivity-study boundaries. Exceptional named
+networks diagnose exhaustive-audit results rather than represent a selected sample.
+
+The [presentation validation](paper/validation.json) verifies all 15 generated
+assets repeat byte-identically, their ten numerical input fingerprints, citation
+coverage and PDF page/text bounds. These are engineering checks, not stronger
+security or operational claims. No scientific configuration/result was changed.
+The thesis contrast stays historical; the older reference mismatch remains
+negative evidence. Task 8's independent review and archival release remain open.

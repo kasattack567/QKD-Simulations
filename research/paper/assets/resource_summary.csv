@@ -1,0 +1,5 @@
+clock_regime,protocol,median_systems,median_sites,median_pair_bps,all_full_pair_coverage
+deployed,BB84,95.0,66.0,60960.637479772246,True
+deployed,GG02,283.0,270.0,170480.9057142857,True
+matched,BB84,95.0,66.0,60960.637479772246,True
+matched,GG02,213.0,192.0,1491749.2585714287,True

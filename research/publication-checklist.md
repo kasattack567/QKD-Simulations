@@ -45,9 +45,12 @@ different technologies, not guaranteed technological equivalence.
   guard checks pass. The eleven-stage pipeline takes 24 min 9 s on the recorded
   two-core host. Seeded component validation and confidence intervals reproduce.
   Same-platform evidence; no causal finite/asymptotic claim or device certification.
-- [ ] **7. Conclusions and manuscript.** Map claims to evidence, separate protocol
-  and scenario effects, retain negative findings, prepare consistent figures and
-  the 7–8-page manuscript plus supplementary/reproducibility material.
+- [x] **7. Conclusions and manuscript.** The [manuscript package](paper/README.md)
+  contains an eight-page main paper, four-page supplement, four vector figures,
+  42 generated numerical facts, 21 claim records and 19 consulted references.
+  Fifteen assets reproduce exactly; PDF layout/citations/evidence checks pass.
+  Protocol/scenario effects, zeros, close cases and negative findings remain
+  explicit. No model or parameter changes; independent final review remains Task 8.
 - [ ] **8. Final review and release.** Cross-check manuscript/code/results; seek
   qualified independent review where feasible; resolve material findings, document
   limitations and identify/archive the publication version. No automatic merge.
@@ -60,7 +63,7 @@ GG02 author-code comparisons; benchmark tables repeat byte-identically. Existing
 snapshot key lengths/rates are unchanged; Task 4 adds separate refined results. See the [experiment index](experiment-index.md),
 [evidence map](paper-evidence-map.md) and [completion record](finite-key/TASK2_VALIDATION.md).
 
-Recommended next task: **7**, conclusions and manuscript. Tasks 7–8 remain
+Recommended next task: **8**, final review and release. Task 8 remains
 open. Task 3 provides parameter provenance and targeted link sensitivity,
 not all-topology robustness, operational-yield validation or cost conclusions.
 Its provenance table and source receipts supplement Task 2's formula checks.
@@ -123,3 +126,14 @@ preparation attempts are recorded. No compatible paired asymptotic control has
 been added, so finite-size attribution relative to the thesis remains unsupported
 and must be excluded from manuscript conclusions. Tasks 1–6 are complete within
 this conditional scope; Tasks 7–8 remain open. Do not start Task 7 automatically.
+
+Task 7 completion: [main PDF](paper/manuscript.pdf) and
+[supplement](paper/supplement.pdf) compile to eight/four pages. The source
+bibliography and claim ledger resolve; numerical facts are generated from frozen
+evidence. All four figures and derived data repeat exactly without importing a
+rate model. Layout checks find no overfull boxes, unresolved references or clipped
+text; 14/five underfull warnings are retained and visually reviewed. The original
+scientific source/configuration/results are unchanged. Qualified historical
+context is not presented as a causal finite/asymptotic contrast. Authorship,
+affiliation, funding/conflicts, journal format, independent review and archival
+release remain Task 8; no merge or submission. Do not start Task 8 automatically.

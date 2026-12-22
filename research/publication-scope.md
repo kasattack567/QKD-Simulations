@@ -35,25 +35,24 @@ represent the whole collection and per-topology tables remain available.
 
 | Scenario | Fixed comparison rule | Main paper | Supplementary evidence / current status |
 |---|---|---|---|
-| Finite block, equal emitted optical states | Same N and link distance; protocol-specific justified receivers and settings | Rate-versus-distance curves showing block-size effects | Existing N = 1e8, 1e10, 1e12 grid; full diagnostic tables; validation pending |
+| Finite block, equal emitted optical states | Same N and link distance; protocol-specific justified receivers and settings | Sampled rate-versus-distance plots showing block-size effects, including zeros | N = 1e8, 1e10, 1e12; Tasks 2/4/6 supply model, numerical and reproduction evidence |
 | Finite block, matched clock | Both protocols 1 GHz, 10 s acquisition, hence N = 1e10 | Controlled reference separating clock choice from modelled protocol behaviour | Idealised rate-normalisation scenario, not a claim that both selected devices operate at 1 GHz |
 | Finite block, deployment clocks | BB84 1 GHz, GG02 100 MHz, 10 s acquisition | Primary deployment scenario, subject to source justification in Task 3 | N = 1e10 and 1e9 respectively; acquisition duration is not measured service latency |
 | Direct networks | Original links and all 105 graphs, same availability rule | Coverage and pair-rate distributions | All per-topology results; zero/disconnected pairs retained |
 | Trusted-relay networks | Same declared relay-placement rule applied to each protocol's rate curve | Rate and coverage together with hop systems and trusted-site counts | More infrastructure is explicitly charged; current equal-edge subdivision is an abstraction, not globally optimal siting |
-| Asymptotic comparison | Same physical assumptions and compatible protocol parameterisation for the stated contrast | A compact reference alongside finite-block results | Full curves and matched-assumption controls; existing thesis and pending asymptotic research remain separately identified |
+| Asymptotic comparison | Compatible controls would be required for causal attribution | Qualified historical context only in the final manuscript | No paired compatible control exists; thesis and pending asymptotic work are not causal finite-size evidence |
 | Cost comparison | Same service target, topology and accounting boundary in each paired scenario | One compact cost/relative-price tradeoff figure covering all 105 topologies | Full demand/price sweeps and sensitivity; Task 5 now supplies conditional finite-key cost evidence |
 | Model and parameter sensitivity | Declare ranges before interpreting winners | Only changes that materially affect conclusions | Full grids, confidence/seed records where stochastic, benchmarks and failure cases |
 
-Baseline scenario values above reflect the existing configuration, not newly
-validated hardware claims. Task 3 may change them for evidence-based reasons,
-with the rationale and affected results recorded. Select any illustrative
+Baseline scenario values above reflect the existing configuration, not jointly
+validated hardware claims. Task 3 retained their numerical values and corrected
+their provenance/interpretation. Select any representative illustrative
 individual topology by an outcome-independent rule (for example size/length
 strata); keep the aggregate comparison on all 105.
 
-Cost demand and price ranges must be specified in a separate configuration and
-justified during Task 5 before drawing cost conclusions. They are not inferred
-from the availability floor. This is a remaining experiment-design parameter,
-not permission to choose scenarios after observing which protocol wins.
+Task 5 specifies and justifies cost demand/price ranges in a separate configuration.
+They are not inferred from the availability floor or selected after observing
+which protocol wins. Task 7 uses those frozen scenarios without changes.
 
 ## Definitions and accounting boundaries
 
@@ -116,8 +115,9 @@ operating costs without corresponding models/data. New implementations of these
 features would be separate scope, not prerequisites silently added during review.
 
 The finite-key cost comparison and justified security/formula mapping are within
-scope and are now documented in Tasks 5 and 2 respectively. Final reproduction,
-manuscript interpretation and review remain in Tasks 6–8. Exclusions do not excuse an incorrect result or
+scope and are documented in Tasks 5 and 2 respectively. Tasks 6 and 7 now supply
+final reproduction and the manuscript; independent final review/release remains
+Task 8. Exclusions do not excuse an incorrect result or
 an unstated assumption that materially changes a headline conclusion.
 
 ## Paper structure and completion evidence

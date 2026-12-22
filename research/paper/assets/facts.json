@@ -1,0 +1,296 @@
+{
+  "TopologyCount": {
+    "value": 105,
+    "display": "105",
+    "unit": "topologies",
+    "source": "network_cost_results/topology_inventory.csv",
+    "selection": "all rows"
+  },
+  "EdgeCount": {
+    "value": 3605,
+    "display": "3,605",
+    "unit": "edge rows",
+    "source": "network_cost_results/topology_inventory.csv",
+    "selection": "sum retained_edges"
+  },
+  "LongestEdge": {
+    "value": 19985.49230622196,
+    "display": "19,985.5",
+    "unit": "km",
+    "source": "network_cost_results/topology_inventory.csv",
+    "selection": "max maximum_edge_km"
+  },
+  "DirectAsymmetricBB": {
+    "value": 80,
+    "display": "80",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/deployed/direct; compare mean pair rates; all 105"
+  },
+  "DirectAsymmetricCV": {
+    "value": 0,
+    "display": "0",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/deployed/direct; compare mean pair rates; all 105"
+  },
+  "DirectAsymmetricTie": {
+    "value": 25,
+    "display": "25",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/deployed/direct; compare mean pair rates; all 105"
+  },
+  "RelayAsymmetricBB": {
+    "value": 21,
+    "display": "21",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/deployed/reach_relays; compare mean pair rates; all 105"
+  },
+  "RelayAsymmetricCV": {
+    "value": 84,
+    "display": "84",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/deployed/reach_relays; compare mean pair rates; all 105"
+  },
+  "RelayAsymmetricTie": {
+    "value": 0,
+    "display": "0",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/deployed/reach_relays; compare mean pair rates; all 105"
+  },
+  "DirectMatchedBB": {
+    "value": 43,
+    "display": "43",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/matched/direct; compare mean pair rates; all 105"
+  },
+  "DirectMatchedCV": {
+    "value": 37,
+    "display": "37",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/matched/direct; compare mean pair rates; all 105"
+  },
+  "DirectMatchedTie": {
+    "value": 25,
+    "display": "25",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/matched/direct; compare mean pair rates; all 105"
+  },
+  "RelayMatchedBB": {
+    "value": 0,
+    "display": "0",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/matched/reach_relays; compare mean pair rates; all 105"
+  },
+  "RelayMatchedCV": {
+    "value": 105,
+    "display": "105",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/matched/reach_relays; compare mean pair rates; all 105"
+  },
+  "RelayMatchedTie": {
+    "value": 0,
+    "display": "0",
+    "unit": "topologies",
+    "source": "optimisation_results/networks.csv",
+    "selection": "tight/matched/reach_relays; compare mean pair rates; all 105"
+  },
+  "BBMatchedSystems": {
+    "value": 95.0,
+    "display": "95",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/matched/BB84/reach_relays/median_systems"
+  },
+  "BBMatchedSites": {
+    "value": 66.0,
+    "display": "66",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/matched/BB84/reach_relays/median_sites"
+  },
+  "CVMatchedSystems": {
+    "value": 213.0,
+    "display": "213",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/matched/GG02/reach_relays/median_systems"
+  },
+  "CVMatchedSites": {
+    "value": 192.0,
+    "display": "192",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/matched/GG02/reach_relays/median_sites"
+  },
+  "BBAsymmetricSystems": {
+    "value": 95.0,
+    "display": "95",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/deployed/BB84/reach_relays/median_systems"
+  },
+  "BBAsymmetricSites": {
+    "value": 66.0,
+    "display": "66",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/deployed/BB84/reach_relays/median_sites"
+  },
+  "CVAsymmetricSystems": {
+    "value": 283.0,
+    "display": "283",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/deployed/GG02/reach_relays/median_systems"
+  },
+  "CVAsymmetricSites": {
+    "value": 270.0,
+    "display": "270",
+    "unit": "count",
+    "source": "optimisation_results/networks.csv",
+    "selection": "median tight/deployed/GG02/reach_relays/median_sites"
+  },
+  "ReachBB": {
+    "value": 175.1268768310547,
+    "display": "175.13",
+    "unit": "km",
+    "source": "optimisation_results/reaches.csv",
+    "selection": "tight/BB84/N=10000000000; lower bracket endpoint"
+  },
+  "ReachCVAsymmetric": {
+    "value": 52.64045715332031,
+    "display": "52.64",
+    "unit": "km",
+    "source": "optimisation_results/reaches.csv",
+    "selection": "tight/GG02/N=1000000000; lower bracket endpoint"
+  },
+  "ReachCVMatched": {
+    "value": 70.79292297363281,
+    "display": "70.79",
+    "unit": "km",
+    "source": "optimisation_results/reaches.csv",
+    "selection": "tight/GG02/N=10000000000; lower bracket endpoint"
+  },
+  "BBGridGain": {
+    "value": 6.943978553133196,
+    "display": "6.94",
+    "unit": "percent",
+    "source": "optimisation_results/summary.json",
+    "selection": "links/BB84/fixed_domain_max_positive_gain \u00d7 100"
+  },
+  "CVGridGain": {
+    "value": 1.412483909723416,
+    "display": "1.41",
+    "unit": "percent",
+    "source": "optimisation_results/summary.json",
+    "selection": "links/GG02/fixed_domain_max_positive_gain \u00d7 100"
+  },
+  "CostCases": {
+    "value": 65520,
+    "display": "65,520",
+    "unit": "cases",
+    "source": "network_cost_results/summary.json",
+    "selection": "scenario_rows"
+  },
+  "PriceCases": {
+    "value": 196560,
+    "display": "196,560",
+    "unit": "cases",
+    "source": "network_cost_results/summary.json",
+    "selection": "price_rows"
+  },
+  "CloseCases": {
+    "value": 106,
+    "display": "106",
+    "unit": "cases",
+    "source": "network_cost_results/close_or_policy_sensitive_cases.csv",
+    "selection": "all rows"
+  },
+  "ChannelFlips": {
+    "value": 8,
+    "display": "8",
+    "unit": "cases",
+    "source": "network_cost_results/summary.json",
+    "selection": "parallel_cap_eight_winner_changes"
+  },
+  "CrossingShift": {
+    "value": 0.5681075863190999,
+    "display": "0.568",
+    "unit": "percent",
+    "source": "network_cost_results/summary.json",
+    "selection": "resolution/max_relative_break_even_change \u00d7 100"
+  },
+  "AuthorDifference": {
+    "value": 4.509461363367412e-07,
+    "display": "4.51\\times10^{-7}",
+    "unit": "bits/use",
+    "source": "task2_validation_results/summary.json",
+    "selection": "max_author_rate_absolute_difference"
+  },
+  "CostMatchedLowFree": {
+    "value": 2.1249962517679677,
+    "display": "2.12",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; matched, Q=10000.0, site=0, uncapped; unanimous BB84 at R=1"
+  },
+  "CostMatchedLowPriced": {
+    "value": 24.62493917883858,
+    "display": "24.62",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; matched, Q=10000.0, site=20, uncapped; unanimous BB84 at R=1"
+  },
+  "CostMatchedHighFree": {
+    "value": 0.35337509623648367,
+    "display": "0.35",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; matched, Q=100000000.0, site=0, uncapped; unanimous GG02 at R=1"
+  },
+  "CostMatchedHighPriced": {
+    "value": 0.7040657723542538,
+    "display": "0.70",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; matched, Q=100000000.0, site=20, uncapped; unanimous GG02 at R=1"
+  },
+  "CostAsymmetricLowFree": {
+    "value": 2.8333415684855536,
+    "display": "2.83",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; deployed, Q=10000.0, site=0, uncapped; unanimous BB84 at R=1"
+  },
+  "CostAsymmetricLowPriced": {
+    "value": 39.51723403285294,
+    "display": "39.52",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; deployed, Q=10000.0, site=20, uncapped; unanimous BB84 at R=1"
+  },
+  "CostAsymmetricHighFree": {
+    "value": 2.9301432359230697,
+    "display": "2.93",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; deployed, Q=100000000.0, site=0, uncapped; unanimous BB84 at R=1"
+  },
+  "CostAsymmetricHighPriced": {
+    "value": 5.347959060929902,
+    "display": "5.35",
+    "unit": "BB84/CV price ratio",
+    "source": "network_cost_results/primary_costs.csv",
+    "selection": "median midpoint; deployed, Q=100000000.0, site=20, uncapped; unanimous BB84 at R=1"
+  }
+}
