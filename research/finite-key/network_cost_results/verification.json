@@ -1,0 +1,39 @@
+{
+  "svg_normalisation": "Trailing line whitespace removed; parsed SVG structure and data unchanged. The analysis receipt hashes the raw SVG; retained hashes describe this normalised copy.",
+  "price_resolution_at_declared_ratios": {
+    "paired_cases": 98280,
+    "winner_changes": 0,
+    "maximum_relative_cost_change_BB84": 0.0003058571647041042,
+    "maximum_relative_cost_change_GG02": 0.0031645569620253333
+  },
+  "cost_cases": 65520,
+  "price_cases": 196560,
+  "topologies": 105,
+  "independent_network_cases": 840,
+  "primary_cost_rows": 16380,
+  "eight_channel_overlay_rows": 8381,
+  "overlay_reconstruction_exact": true,
+  "close_or_policy_sensitive_cases": 106,
+  "within_one_percent_margin": 106,
+  "checks": "source/input/output hashes; unchanged physical baseline and legacy executable ASTs; case coverage; exact bills; nominal capacities; channel/budget constraints; zero-site analytic crossing; channel overlay reconstruction",
+  "raw_directory": "/tmp/qkd-task5-final",
+  "analysis_directory": "/tmp/qkd-task5-analysis-final",
+  "packaging_source_sha256": "99d61245c5e668852c1a36b97dc56b362793205c628544da4c5c7902d13b669a",
+  "retained_sha256": {
+    "analysis_manifest.json": "68d7ce9ae5150df3948a1a237e3c01842c00f3dee10d5f643fc95c821b6f726f",
+    "anchors.csv": "ffadb9d786da72e17e89e1ac1a2ec133ab71cd7f3f863b8ddcf465bc006ebf14",
+    "close_or_policy_sensitive_cases.csv": "0c2abf3e15184171cc3b0ce8bce826e3c495162da9bb94c59c786e08ab33030d",
+    "cost_tradeoffs.svg": "9b3b71351796b924a3e1c9dc9b901054a1cc681617af21167748e3d748f4f8d2",
+    "duplicate_row_sensitivity.csv": "5469300927b6fcf32f6be0d785560a767dcf83583b1402fb0b6e26eba254ca09",
+    "eight_channel_changes.csv": "78ede2e4b4db77480ee627f89359f45b9caf996464e74fb3b70879764321e57d",
+    "network_audit.csv": "8569bfdec6e4b8fe19bc7f5717419888e3ee89fe5a7cb0b064ba465bb5476084",
+    "price_summary.csv": "b403f2c0a75dd6d5dee00531616ffec06389975004932b9000c3c835cad41934",
+    "primary_costs.csv": "de52a397e7c5fcc11711b621bb8dca38e1755333e9484e6fcbe23d75bc28fd89",
+    "rate_policy_checks.csv": "f1bcddbae56eb77f18ed3bb8b9af50b91a6a5f6bc0bb551d8b922c777fb5d68f",
+    "resolution_changes.csv": "b0d2d3088ff691b9146439a2c5fa96f10c9659fb517376a2aa3671c42a4198da",
+    "run_manifest.json": "8d1be629210c4e7d316dd88a834db18b8ed8756f270bd8cd5b4d736254a541b0",
+    "scenario_summary.csv": "865925dbdbe17464c11ef9d499096a112d9ab83ce9e82a066367b35d111e4314",
+    "summary.json": "ed8112863f1c26c6054f9eb8dcd2a8a1785ae839345de0207f5bd21c77f4273d",
+    "topology_inventory.csv": "5a45bfe3f67333a8192ea9a057a31e5a3e642b2bcd3a4c8d0e6032dbfc946344"
+  }
+}

@@ -41,7 +41,7 @@ represent the whole collection and per-topology tables remain available.
 | Direct networks | Original links and all 105 graphs, same availability rule | Coverage and pair-rate distributions | All per-topology results; zero/disconnected pairs retained |
 | Trusted-relay networks | Same declared relay-placement rule applied to each protocol's rate curve | Rate and coverage together with hop systems and trusted-site counts | More infrastructure is explicitly charged; current equal-edge subdivision is an abstraction, not globally optimal siting |
 | Asymptotic comparison | Same physical assumptions and compatible protocol parameterisation for the stated contrast | A compact reference alongside finite-block results | Full curves and matched-assumption controls; existing thesis and pending asymptotic research remain separately identified |
-| Cost comparison | Same service target, topology and accounting boundary in each paired scenario | One compact cost/relative-price tradeoff figure covering all 105 topologies | Full demand/price sweeps and sensitivity; finite-key cost calculation remains unfinished |
+| Cost comparison | Same service target, topology and accounting boundary in each paired scenario | One compact cost/relative-price tradeoff figure covering all 105 topologies | Full demand/price sweeps and sensitivity; Task 5 now supplies conditional finite-key cost evidence |
 | Model and parameter sensitivity | Declare ranges before interpreting winners | Only changes that materially affect conclusions | Full grids, confidence/seed records where stochastic, benchmarks and failure cases |
 
 Baseline scenario values above reflect the existing configuration, not newly
@@ -116,7 +116,8 @@ operating costs without corresponding models/data. New implementations of these
 features would be separate scope, not prerequisites silently added during review.
 
 The finite-key cost comparison and justified security/formula mapping are within
-scope and still need completion. Exclusions do not excuse an incorrect result or
+scope and are now documented in Tasks 5 and 2 respectively. Final reproduction,
+manuscript interpretation and review remain in Tasks 6–8. Exclusions do not excuse an incorrect result or
 an unstated assumption that materially changes a headline conclusion.
 
 ## Paper structure and completion evidence

@@ -19,7 +19,7 @@ Underlying constructions: [Lim v1](https://arxiv.org/pdf/1311.7129v1) and
 Read [assumption/implementation differences](finite-key/WORKFLOW.md). Do not cite
 the initial TNO probe outputs as validated secure rates. Keep separate PR #7's
 asymptotic/cost evidence separate from finite-key predictions. Tasks 2–4 now supply conditional validation, parameter provenance and fixed-domain
-numerical assessment. Next is Task 5 network/cost interpretation; independent
+numerical assessment. Task 5 now supplies conditional network/cost evidence; independent
 human review remains part of the final publication review.
 
 Interpret claims under the [publication comparison rules](publication-scope.md).
@@ -60,6 +60,25 @@ conditional findings using the unchanged physical baseline:
 | Standard/tight refinement leaves tested rankings and resource counts stable | [Topology ordering](finite-key/optimisation_results/topology_ordering.csv), [geometry sensitivity](finite-key/optimisation_results/reach_geometry.csv) | Fixed bounds and tested settings only; ±10 m sensitivity can change discrete counts |
 | Wider operating domains can change rates much more than resolution | [Link comparisons](finite-key/optimisation_results/link_comparisons.csv) | Separate domain sensitivity; two BB84 zeros become positive; no all-topology robustness or adopted new baseline |
 
-For subsequent claims use the refined `tight` results, not historical coarse-grid
-values as if already numerically adequate. These findings do not establish an
+For link/network claims use Task 4’s refined `tight` results, not historical
+coarse-grid values as if already numerically adequate; use Task 5 below for cost. These findings do not establish an
 equal-cost advantage, unconditional operational yield or device security.
+
+Task 5 [network/cost review](finite-key/NETWORK_COST_REVIEW.md) establishes the
+following additional conditional findings:
+
+| Statement | Evidence | Boundary |
+|---|---|---|
+| All 105 workbook inputs and refined network aggregates verify independently | [Inventory](finite-key/network_cost_results/topology_inventory.csv), [840 forest checks](finite-key/network_cost_results/network_audit.csv) | Native source rows preserved; Oxford exception; explicit parallel-row interpretation; not geographic/buildability certification |
+| Finite-key costs can be compared at identical nominal per-edge targets with parallel blocks charged | [Primary cube](finite-key/network_cost_results/primary_costs.csv), [verification](finite-key/network_cost_results/verification.json) | 10 s, epsilon=1e-15 per system within common network reserve; trusted sites; hardware/site-only costs |
+| Tested cost conclusions are numerically adequate for the declared control policies | [Summary](finite-key/network_cost_results/summary.json), [close cases](finite-key/network_cost_results/close_or_policy_sensitive_cases.csv) | Maximum break-even shift 0.5681%; no resolution-induced equal-price winner flips; 106 near-parity/tied comparisons; not a global continuous optimum |
+| Cost ordering depends on clocks, demand and relative resources/prices | [Scenario summary](finite-key/network_cost_results/scenario_summary.csv), [price summary](finite-key/network_cost_results/price_summary.csv), [figure](finite-key/network_cost_results/cost_tradeoffs.svg) | At 100 Mbit/s equal-price endpoints matched clocks favour GG02/all 105; asymmetric clocks favour BB84/all 105; not observed market prices or unconditional yield |
+| Eight-channel availability can alter equal-price conclusions | [Changed-row overlay](finite-key/network_cost_results/eight_channel_changes.csv), [summary](finite-key/network_cost_results/summary.json) | Eight outcome changes in the tested grid; illustrative resource constraint, not a universal channel limit |
+| Exact duplicate-row interpretation changes bills but no tested equal-price winners | [Sensitivity](finite-key/network_cost_results/duplicate_row_sensitivity.csv) | Five exact duplicates; differing-length routes retained; no invariance claim at arbitrary prices |
+
+Asymptotic PR #9's precise break-even tails are **not** eligible quantitative
+paper evidence. This finite-key study does not fix that separate branch, and a
+finite/asymptotic contrast is not a causal finite-size result without compatible
+controls. Next is Task 6: freeze and reproduce the final experiment configuration
+and assemble compatible reference evidence. Market pricing, simultaneous service,
+lifetime costs and geographic relay siting remain outside the declared model.

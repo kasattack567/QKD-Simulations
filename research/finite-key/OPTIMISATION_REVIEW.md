@@ -1,5 +1,9 @@
 # Task 4 — optimisation and numerical accuracy
 
+Cost follow-up: [Task 5](NETWORK_COST_REVIEW.md) now supplies direct-capacity
+provisioning with an explicit parallel-block budget. Use that study for cost;
+Task 4 remains the fixed-domain link/network numerical reference.
+
 Research question: at unchanged physical assumptions and operating domains, is
 parameter-search resolution adequate for nominal link rates and conclusions
 across all 105 trusted topologies? Comparison units are a finite emitted-state

@@ -14,6 +14,7 @@
 | [Task 2 validation closure](finite-key/TASK2_VALIDATION.md) | Fixed BB84 design and trusted GG02 finite-rate functions | 43 tests; 27 mapped BB84 plans; 12 author-code cases; no nominal rate changes; older figure mismatch retained as limitation |
 | [Task 3 parameter review](finite-key/PARAMETER_REVIEW.md) | Source provenance and controlled link scenarios | 14 source records; 43 parameter rows; 74 link cases; unchanged baseline; coupled dependencies and limitations documented |
 | [Task 4 numerical review](finite-key/OPTIMISATION_REVIEW.md) | Link blocks and all 105 trusted topologies | 54 × seven link variants, 8,501 unique exact hops, 1,680 network rows; 51 tests; declared numerical tolerances pass; one original-grid winner flips, one comparison close; wider domains separate |
+| [Task 5 network/cost review](finite-key/NETWORK_COST_REVIEW.md) | Trusted topology and nominal per-edge provisioning | 840 independent network checks; 65,520 cost / 196,560 price cases; direct capacities; 59 tests; parallel budgets, price/channel/input sensitivity; no market or global-optimum claim |
 
 
 
@@ -21,6 +22,11 @@ Study-design record: [publication scope](publication-scope.md) completes Task 1
 of the [eight-task tracker](publication-checklist.md). No new experiment or
 validated scientific claim is attached to that documentation change.
 
-Task 4's refined fixed-domain outputs are the numerical baseline for subsequent
-paper/cost work. Earlier workflow snapshots remain historical evidence and are
+Task 4's refined fixed-domain outputs are the link/network numerical reference;
+Task 5 supplies the separately budgeted cost control policies. Earlier workflow snapshots remain historical evidence and are
 not overwritten. See the retained hashes and complete run commands in the report.
+
+Task 5 adds a separate conservative parallel-block budget and control-policy cost
+experiment. Its finite-key price evidence does not validate the pending asymptotic
+cost tail. Full commands, assumptions, compact reconstruction and raw-output
+references are in the review and receipts.

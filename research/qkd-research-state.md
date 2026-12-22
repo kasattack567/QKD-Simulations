@@ -3,9 +3,9 @@
 - Branch `finite-key`, separate worktree, from main `940607f`; draft
   [PR #8](https://github.com/kasattack567/QKD-Simulations/pull/8). Nothing merged.
 - Latest instruction: finish one publication task at a time and report back.
-  **Tasks 1–4 are complete** for the documented conditional simulation scope;
+  **Tasks 1–5 are complete** for the documented conditional simulation scope;
   see [scope](publication-scope.md), [tracker](publication-checklist.md) and
-  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 5 automatically.
+  [Task 2 evidence](finite-key/TASK2_VALIDATION.md). Do not start Task 6 automatically.
 - Fairness means justified protocol-specific choices, not equal technology maturity.
 - Entire 55-page thesis read in preceding work. Historical code/results preserved;
   floor stays 256 bit/s. No thesis reproduction PR reopened (#5 remains closed).
@@ -50,7 +50,7 @@
   choose acceptance plans before a run; actual acceptance/decoding yield is not
   measured. Legacy expected-rate fields are nominal planning predictions, not
   unconditional realised throughput or device certificates.
-- Tasks 5–8 remain open. Next recommended task is network and finite-key cost interpretation.
+- Tasks 6–8 remain open. Next recommended task is final reproducible experiments.
   The earlier wider-grid study changed domains and resolution simultaneously.
   Finite-key costs, optimisation convergence and publication conclusions are not
   established by Task 2. PR #8 stays draft; nothing merged.
@@ -104,10 +104,60 @@
 - New analysis initially failed when pandas merged adjacent binary64 distances.
   Round-trip CSV parsing and a regression test preserve all hop IDs. Raw data were
   not dropped or averaged. Original models/config/results remain unchanged.
-- Use `tight` selections in the new optimisation runner/results for subsequent
-  paper and cost work. Historical run_workflow.py still implements the original
+- Use Task 4 `tight` selections for the link/network reference. Task 5 below
+  supplies cost designs with its separate parallel-block budget. Historical run_workflow.py still implements the original
   coarse grid; do not accidentally use it as the refined numerical baseline.
   Raw final audit: /tmp/qkd-task4-final; link repeat: /tmp/qkd-task4-repeat.
 - Draft PR #8 remains the active finite-key PR. #7 and #9 were rechecked: both
   still open drafts, nothing merged. Memory remains unavailable; these notes,
-  experiment index and evidence map are the durable record. Next: Task 5 only.
+  experiment index and evidence map are the durable record. Task 5 is now completed below.
+
+- Task 5: [network/cost review](finite-key/NETWORK_COST_REVIEW.md),
+  [compact evidence](finite-key/network_cost_results), parent `774e8b5`. All 105
+  workbooks restored from the official archive and SHA-matched. 840 Task 4 network
+  cases independently match maximum-spanning-forest path/rate/resource accounting.
+- Seven parallel rows in six workbooks; five are exact endpoint/length repeats.
+  Keep all nonzero rows in baseline; collapse exact duplicates only as sensitivity.
+  Different-length routes remain distinct. Only Oxford's known zero loop removed.
+- New cost study: 10 s per-system blocks, unchanged physics/domains/clocks, 256 bit/s
+  floor, 13 equal per-edge targets 1e4–1e8 bit/s, six normalised site prices, R=.1/1/10
+  and continuous break-even. No simultaneous routed demands, market prices or TCO.
+  Uncapped and eight-channel scenarios are explicit independent-fibre resources.
+- Parallel blocks counted: 1e7 predeclared block reserve gives per-block epsilon
+  1e-15 at network target 1e-8, excluding authentication. Different from Task 4's
+  allocation; do not overlay as identical link-security configurations. Maximum
+  reported union 1.45912e-10. Trust assumptions/real processing yield remain outside.
+- Protocol settings interpolate between bounded-search anchors; every candidate
+  capacity is evaluated directly. A feasible-incumbent bound permits exhaustive
+  integer hop search for this control policy and hardware/site objective. It is
+  not global continuous protocol optimisation or a bound for priced fibre costs.
+- 65,520 cost and 196,560 price cases, 2,267,274 direct candidate evaluations;
+  59 tests pass. 1→0.5 km setting refinement changes no equal-price winner; max
+  break-even shift 0.5681%, below 1% diagnostic. 106 near-parity/tied cases retained.
+  3,360 independent loop/vector bill checks; all zero-site analytic crossings,
+  capacities, block budgets and source/input/output checks pass.
+- At equal hardware prices and 100 Mbit/s, matched-clock endpoint scenarios favour
+  GG02 on all 105; asymmetric endpoints favour BB84 on all 105. At 10 kbit/s,
+  both clocks' tested endpoint scenarios favour BB84. These are conditional
+  resource-price predictions, not procurement advice or universal protocol ranking.
+- Eight-channel limit changes eight equal-price outcomes (seven BB84→GG02, one
+  BB84→tie). Collapsing exact duplicate rows changes bills up to 6.81%/6.05% but no
+  tested equal-price winners; do not generalise this null result to other prices.
+- Direct generation/audit: 636.9 s; final analysis: 141.6 s (timers after imports).
+  Six numerical CSVs and summary repeat byte-identically after figure formatting.
+  Raw: /tmp/qkd-task5-final; analysis: /tmp/qkd-task5-analysis-final. About 4.5 MB
+  retained, with a verified changed-row overlay reconstructing all limited-channel
+  primary fields. Full candidate frontiers stay outside Git and regenerate.
+- Environment recovery was necessary: missing virtualenv descriptor/package files;
+  `uv pip ... --reinstall -r requirements-workflow.txt` restored pinned packages.
+  Old /tmp topology folder was empty; API download restored exact inputs at
+  /tmp/qkd-task5-topologies. Failed attempts are recorded. No clean-env claim yet.
+- Legacy cost/network comments wrongly referring to a 1 kbit/s default or guaranteed
+  interpolation precision were corrected; executable ASTs and floor unchanged.
+- Pending PR #9's asymptotic quantitative tail remains unvalidated and is excluded
+  from paper thresholds. This direct finite-block study neither repairs nor validates
+  that branch. Do not call finite/asymptotic differences causal finite-size effects
+  without compatible parameterisations/reference runs.
+- Active branch/PR remain `finite-key` / draft #8; no merge. Memory unavailable;
+  these repository notes are authoritative. Next: Task 6 only, final reproducibility
+  and compatible reference evidence, then manuscript and final review (Tasks 7–8).

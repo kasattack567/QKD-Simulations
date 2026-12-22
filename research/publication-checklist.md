@@ -30,10 +30,13 @@ different technologies, not guaranteed technological equivalence.
   cover all 105 topologies at two numerical settings. Declared tolerances pass,
   one old protocol winner changes, one comparison is close, and discrete relay
   effects are explicit. 51 tests pass; no global-optimality claim.
-- [ ] **5. Network and cost interpretation.** Verify all 105 inputs and exceptions,
-  paths/relays/denominators/budgets; finish finite-key cost scenarios with equal
-  declared service targets, resource bills and price sensitivity. Address existing
-  asymptotic cost-resolution sensitivity without silently transferring its results.
+- [x] **5. Network and cost interpretation.** See the
+  [review](finite-key/NETWORK_COST_REVIEW.md): independent input/path/resource
+  verification for all 105 topologies and 840 network cases; 65,520 nominal cost
+  and 196,560 price cases with parallel blocks budgeted. Direct capacities,
+  channel/duplicate-row sensitivity, complete bills and price crossings are
+  verified. Asymptotic PR #9's unresolved quantitative tail is excluded from
+  paper evidence rather than transferred. 59 tests pass.
 - [ ] **6. Final reproducible experiments.** Rerun affected scenarios after justified
   corrections, freeze configurations/commits, retain zero/failure cases, verify
   clean-environment reproduction and record actual runtime/environment. Use seeds
@@ -53,8 +56,8 @@ GG02 author-code comparisons; benchmark tables repeat byte-identically. Existing
 snapshot key lengths/rates are unchanged; Task 4 adds separate refined results. See the [experiment index](experiment-index.md),
 [evidence map](paper-evidence-map.md) and [completion record](finite-key/TASK2_VALIDATION.md).
 
-Recommended next task: **5**, network and finite-key cost interpretation. Tasks
-5–8 remain open. Task 3 provides parameter provenance and targeted link sensitivity,
+Recommended next task: **6**, final reproducible experiments. Tasks 6–8 remain
+open. Task 3 provides parameter provenance and targeted link sensitivity,
 not all-topology robustness, operational-yield validation or cost conclusions.
 Its provenance table and source receipts supplement Task 2's formula checks.
 
@@ -90,4 +93,18 @@ coverage, system count or topology ordering. The original grid did change resour
 counts and ordering, including a placement-driven throughput decrease; these are
 retained findings. Wider-domain topology robustness and equal-cost conclusions
 are not established. Final source/output checks pass and the link table repeats
-byte-identically across worker counts. Exactly Tasks 1–4 are complete; four remain.
+byte-identically across worker counts. At that stage Tasks 1–4 were complete
+and four tasks remained.
+
+Task 5 completion: all input hashes match and the only removed row is Oxford's
+known zero self-loop. Parallel-row interpretation is explicit; the five exact
+repeats have an equal-price sensitivity check. All 840 independent forest/path
+aggregate checks match. Every reported cost bill meets its nominal per-edge
+capacity, channel limit and model-failure reserve. Largest setting-resolution
+break-even movement is 0.5681% with no equal-price winner flips; 106 near-parity
+cases are labelled. The eight-channel constraint changes eight equal-price
+outcomes. All six numerical CSV tables and the summary repeat byte-identically;
+59 tests, source/data hashes, analytic crossings and resource accounting pass.
+Tasks 1–5 are complete within their stated conditional scope; three tasks remain.
+Task 6 should freeze/reproduce these configurations and use compatible references
+before attributing differences from the thesis/asymptotic work to finite size.

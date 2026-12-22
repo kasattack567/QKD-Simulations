@@ -1,5 +1,9 @@
 # Expected-data finite-key results — 18 December 2026
 
+Cost follow-up: [Task 5](NETWORK_COST_REVIEW.md) now supplies direct-capacity
+provisioning with an explicit parallel-block budget. Use that study for cost;
+Task 4 remains the fixed-domain link/network numerical reference.
+
 Latest numerical assessment: [Task 4 review](OPTIMISATION_REVIEW.md). It separates
 fixed-domain resolution from wider ranges and provides refined all-105 results.
 Use its `tight` selections for subsequent paper/cost work. The coarse-grid

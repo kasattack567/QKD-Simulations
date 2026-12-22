@@ -1,0 +1,5 @@
+topology,clock_regime,parallel_cap,demand_id,site_price_cv_units,BB84_relative_cost_change,BB84_system_count_changed,GG02_relative_cost_change,GG02_system_count_changed,relative_break_even_change,winner_changed
+TOP_2_ANS.xlsx,deployed,0,5,20,0.0,False,-0.0010050251256281673,True,-0.00175116616147164,False
+TOP_2_ANS.xlsx,deployed,8,5,20,0.0,False,-0.0010050251256281673,True,-0.00175116616147164,False
+TOP_40_GTSCZECHREPUBLIC.xlsx,matched,0,9,10,0.0,False,-0.0031645569620253333,True,-0.0056810758631909986,False
+TOP_40_GTSCZECHREPUBLIC.xlsx,matched,0,9,20,0.0,False,-0.00189753320683117,True,-0.0037377927011489342,False
